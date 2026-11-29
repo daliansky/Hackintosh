@@ -10,7 +10,14 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年11月27日
+更新日期：2026年11月29日
+
+- 新增机型（笔记本）：ThinkPad X13、Yoga 14s 2021 AMD、LOQ 15AHP10、HP Pavilion x360、ROG Strix G713PV、LG Gram 14Z970、HP 255 G7
+- 新增机型（AMD Radeon 参考）：MECHREVO 无界14XA (8745HS)、星耀14 (Ryzen AI 9 H 365 / 880M)
+- 新增台式机：OptiPlex 5070 MFF、Z790 Aorus Elite AX + 14900K + RX 6800 XT、Z390 + 9700K + RTX 3060、12700F + RX 6800 XT、COLORFIRE B650M + 9900X
+- 新增工具：OpCore-OneClick
+- 以下为 11月27日 更新
+
 
 - 新增机型：Lenovo IdeaPad 3 Gaming 15ACH6 / ThinkPad B490、华为 MateBook 14 2019、RedmiBook 14 (12700H)
 - 新增驱动：WTLLegionOpenCore（Legion 5 15IAX10 / 275HX）
@@ -257,6 +264,7 @@
 | Asus ROG Zephyrus S GX531GS       |                                                              |                                                              | 华硕玩家国度冰刃 3                                           |
 | Asus ROG-Zephyrus-G14-GA401(2020-2021) | [链接](https://github.com/PIut02/ROG-Zephyrus-G14-GA401-Hackintosh) | | 华硕幻14<br />AMD Ryzen 7 4800HS/5800HS |
 | Asus ROG Zephyrus G14 2022 (GA402RJ) | [链接](https://github.com/ttpro7/ZephyrusG14-2022-Hackintosh) | | i7-12700H + RTX 3060 / Tahoe 26.7.1 / Parallels |
+| ASUS ROG Strix G713PV | [链接](https://github.com/Tao0803nji/Asus-ROG-Strix-G713PV-Hackintosh) | | Ryzen 9 7845HX + RTX 4060 / macOS 26 |
 | Asus ZenBook 13 OLED UX325EA | [链接](https://github.com/AS2812/ZenBook-UX325EA-Hackintosh) | | i7-1165G7 / Sonoma + 修复黑屏的 WhateverXe |
 | Asus ROG GL703ge                  |                                                              |                                                              |                                                              |
 | ASUS ROG GL753VD | [链接](https://github.com/namxg6626/Asus-GL753VD-hackintosh-opencore) | | |
@@ -478,6 +486,7 @@
 | Dell Optiplex 5040                         | [链接](https://github.com/lsc1978/Optiplex-5040-EFI-OC) [链接](https://github.com/lsc1978/Optiplex-5040-EFI-CLOVER) |                                                              |                                                              |
 | Dell Optiplex 7020                         | [链接](https://github.com/zearp/optimac)                     |                                                              |                                                              |
 | Dell OptiPlex 7070 MFF                     | [链接](https://github.com/liaoyudong2/Dell-7070-mff-hackintosh) [链接](https://github.com/WT2072861996/DELL-OptiPlex-7070-OpenCore1.0) | [链接](https://github.com/webleon/Hackintosh-OptiPlex-7070-MFF)                                                              |  OC引导，支持 Big Sur / Monterey                                                           |
+| Dell OptiPlex 5070 MFF | [链接](https://github.com/amiter/opencore-dell-optiplex-5070-micro) | | 5070 / 7070 MFF / OpenCore |
 | Dell OptiPlex 7070 SFF                     | [链接](https://github.com/webleon/Hackintosh-OptiPlex-7070-SFF) |                                                              | OC引导，支持 Big Sur / Monterey                                                             |
 | Dell OptiPlex 9020                         | [链接](https://github.com/kyroschow/Dell-Optiplex-9020-Hackintosh-Clover-EFI) |                                                              |                                                              |
 | Dell OptiPlex 9020 USFF                    | [链接](https://github.com/Lorys89/DELL_OPTIPLEX_9020_USFF)   |                                                              |                                                              |
@@ -536,6 +545,7 @@
 | Gigabyte Aero 15W  | [链接](https://github.com/Errrneist/Hackintosh-Aero-15W) |                                                                             |      |
 | GIGABYTE B560M | [链接](https://github.com/krismint/GIGABYTE-B560M-11500-RX6800) |  | OpenCore | i5-11500 | AMD Radeon RX6800 |
 | GIGABYTE B650M-D3HP | [链接](https://github.com/akirakani-kei/7950X-6650XT-B650M-Hackintosh) |  | OpenCore | Ryzen 9 7950X |
+| COLORFIRE B650M | [链接](https://github.com/KawaiiHachimi/B650M-9900X-7800XT-hackintosh) | | Ryzen 9 9900X + RX 7800 XT / Tahoe 26.7.x |
 | Gigabyte Sabre 15K | [链接](https://github.com/gnehs/Sabre15KClover)          |                                                                             |      |
 | Gigabyte Z490 Visison | [链接](https://github.com/5T33Z0/Gigabyte-Z490-Vision-G-Hackintosh-OpenCore) |  | OpenCore | i9-10850K |
 | Gigabyte-Z390M-GAMING | [链接](https://github.com/BenjaminX/Hackintosh-Gigabyte-Z390M-GAMING)          |                                                                             |      |
@@ -660,6 +670,7 @@
 | HP EliteBook 1040 G4                            | [链接](https://github.com/AustinBoath/HP-EliteBook-1040-G4-Hackintosh) |                                                              |                                                              |
 | HP prodesk 600g1-DM/800g1-DM                    | [链接](https://github.com/LomotHo/Hackintosh-600g1-DM-4670t) |                                                              |                                                              |
 | HP Pavilion 14-al061nr                          | [链接](https://github.com/ipwndev/14-al061nr-hackintosh)     |                                                              |                                                              |
+| HP Pavilion x360 14-dw1036tu | [链接](https://github.com/omsoni-codes/HP-Pavilion-x360-14dw1036tu-EFI) | | Xe-LP / Metal 2 / Tahoe + Sequoia |
 | HP Pavilion 14-bf033tx                          | [链接](https://github.com/zo98/HP-Pavilion-14-bf033tx-efi)   |                                                              |                                                              |
 | HP Pavilion 14-CE2072NL                         | [链接](https://github.com/1alessandro1/HP-Pavilion-CE2072NL-macOS/blob/main/README.md) |                                                              |                                                              |
 | HP Pavilion Laptop 14-ce3xxx                    | [链接](https://github.com/MuziShaoxing/HP-Pavilion-Laptop-14-ce3xxx-1035G1) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)      |
@@ -761,6 +772,7 @@
 | Lenovo Legion R7000 2020 / Legion 5 15ARH05 | [链接](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H) | | Ryzen 7 4800H |
 | Lenovo IdeaPad Flex 5 14ITL05 | [链接](https://github.com/nerdjb/lenovo-flex5-14itl05-tahoe) | | i5-1135G7 / Iris Xe 80EU / Tahoe |
 | Lenovo Yoga 920 (80Y7) | [链接](https://github.com/isaacmateosv/OpenCoreTahoe26.7.3Lenovo80y7) | | Tahoe 26.7.3 / 触屏 / 自动旋转 |
+| Lenovo Yoga 14s 2021 AMD | [链接](https://github.com/iicto/Lenovo-Yoga-14s-2021-AMD-Hackintosh) | | Ryzen 7 4800H / Sequoia 增强套件 |
 | Lenovo IdeaPad 100-15IBY | [链接](https://github.com/BugsMover/Hackintosh_IdeaPad-100-15IBY) | |  |
 | Lenovo IdeaPad 300-15ISK           | [链接](https://github.com/reaink/lenovo-ideapad-300-15isk-hackintosh)         | [链接](https://github.com/reaink/lenovo-ideapad-300-15isk-hackintosh) |                                                              |
 | Lenovo Ideapad 310-14IKB           | [链接](https://github.com/29satnam/LenovoHackintosh)         | [链接](https://github.com/29satnam/LenovoHackintosh/blob/master/README.md) |                                                              |
@@ -859,6 +871,7 @@
 | ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) [链接](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[链接](https://github.com/bdragonh/T480S-BIGSUR-EFI) | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) <br /> | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | ThinkPad T480s<br />网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T490                      | [链接](https://github.com/yusifsalam/t490-macos) [链接](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) |                                                              | Sonoma ~ Tahoe |
+| ThinkPad X13 | [链接](https://github.com/lieInYourCloset/Thinkpad-X13-Hackintosh) | | i5-10210U / OpenCore |
 | ThinkPad T14 G2 (Intel) | [链接](https://github.com/itzfurizugg/T14G2-Intel-EFI) | | OpenCore / OpCore-Simplify |
 | ThinkPad T14 Gen 1 | [链接](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) | | i7-10510U / UHD 620 / Sequoia 15.8.3 |
 | ThinkPad T14 Gen 4 (Intel 13th) | [链接](https://github.com/chxnathanaels/T14g4-hackintosh) | | i7-1355U / Iris Xe / Tahoe 26.7.1 |
@@ -972,6 +985,7 @@
 | LG Gram 13z980         | [链接](https://github.com/suzuke/LG-Gram-13z980-Opencore)    |          | OC       |
 | LG 14U53               | [链接](https://github.com/vivzero/LG14u53-hackintosh)        |          |          |
 | LG Gram 14Z90N         | [链接](https://github.com/vivzero/LG-14Z90N-hackintosh)      |          |          |
+| LG Gram 14Z970 | [链接](https://github.com/eungyeol15/LG_Gram_14Z970_Hackintosh) | | OpenCore |
 | LG Gram 14z980         | [链接](https://github.com/ShiningXu/LG-Gram-macOS)           |          |          |
 | LG Gram14 Z990         | [链接](https://github.com/myd986/LG-gram-14z990)             |          |          |
 | LG Gram 15Z980-G.AA52C | [链接](https://github.com/ice-black-tea/LG-15Z980)           |          |          |
@@ -1240,6 +1254,7 @@
 | OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) | RTX 5060 | Ryzen 9 9955HX / Tahoe |
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
 | Dell G15 5530 | [rodgod-rr](https://github.com/rodgod-rr/Dell-G15-5530-Hackintosh) | RTX 4050 | i5-13450HX / Tahoe |
+| Dell G15 5511 | [Wetgoto](https://github.com/Wetgoto/Dell-G15-5511-macOS-15-EFI) | RTX 3060 | i7-11800H / Sequoia |
 | HP Victus 15 fa2xxx | [utsabzz](https://github.com/utsabzz/HP-Victus-15-EFI-Sequoia) | RTX 4050 | Muxless / Sequoia |
 | HP Victus 15 fa0xxx | [TrDiTu](https://github.com/TrDiTu/Hackintosh-victus-15-fa0xxx-i7-12650H) | RTX 3050 Ti | i7-12650H / Tahoe |
 | ASUS TUF A14 | [LiamZhaofor](https://github.com/LiamZhaofor/asus-tuf-a14-fa401uu-hackintosh) | RTX 4050 | Ryzen 7 8845H / Sequoia |
@@ -1596,6 +1611,8 @@
 | Gigabyte Z390 AORUS             | [链接](https://github.com/cmer/gigabyte-z390-aorus-master-hackintosh) |                                                              | **备注：**<br />如果不是 9900k/9700k/8500/8700k CPU，<br />需要打`Device RTC`补丁<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 AORUS ELITE       | [链接](https://github.com/liusming/hackintosh)               |                                                              | I9-9900K/Intel (Z380) HD 630 2G<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 Aorus Pro         | [链接](https://github.com/sarkrui/Hackintosh-Z390-Aorus-Pro-9700K-RX580) |                                                              | OpenCore/i7-9700K/蓝宝石 RX580 8G<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
+| Gigabyte Z390 AORUS PRO WIFI | [链接](https://github.com/artsbyankit/z390-rtx3060-sequoia-hackintosh) | | i7-9700K + RTX 3060 (NullMoth) / Sequoia |
+| i7-12700F + RX 6800 XT | [链接](https://github.com/Unreal-3D/hackintosh-i7-12700f-rx6800xt) | | iMacPro1,1 |
 | Gigabyte Z390 AORUS PRO         | [链接](https://pcpartpicker.com/product/L9YLrH/gigabyte-z390-i-aorus-pro-wifi-mini-itx-lga1151-motherboard-z390-i-aorus-pro-wifi) |                                                              | WIFI Mini ITX<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 AORUS PRO WIFI    | [链接](https://github.com/shiruken/hackintosh) [链接](https://github.com/FlopRe/hackintosh-Z390-gigabyte-aorus-pro-wifi-OpenCore-9600K-iGPU) |                                                              | i7-9700K + Radeon RX 5700 XT                                 |
 | Gigabyte Z390 Master            | [链接](https://github.com/felixyin/clover-z390master-i99900k-rx580-970pro) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
@@ -1627,6 +1644,7 @@
 | Gigabyte Z690I Aorus | [链接](https://github.com/glekner/Z690I-AORUS-OC-EFI) | | |
 | Gigabyte Z690 Gaming X          | [链接](https://github.com/bestplay9384/EFI-GIGABYTE-Z690-Gaming-X-DDR4-12700K-RX5700XT-Hackintosh) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com)      |
 | Gigabyte Z790 Aorus Elite | [链接](https://github.com/Xmingbai/Gigabyte-Z790-Aorus-Elite-13900KF-hackintosh) | | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
+| Gigabyte Z790 Aorus Elite AX | [链接](https://github.com/domiey/Gigabyte-Z790-Aorus-EliteAX-i9-14900K-RX6800XT-OpenCore-Hackintosh) | | i9-14900K + RX 6800 XT / Tahoe 26.7.3 |
 | Gigabyte Z790 Aorus Master | [链接](https://github.com/casstsai/13900k-z790-aorus-master) | | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Z890M AORUS ELITE WIFI7 ICE | [链接](https://github.com/7HE-W0R1D/Hackintosh-Z890M) [链接](https://github.com/kreactnative/hackintosh-tahoe-z890m-270k-plus) | |  |
 | Gigabyte Z77P D3                | [链接](https://github.com/cloverkits/GA-Z77P-D3-EFI)         |                                                              | GA-Z77P-D3                                                   |
@@ -1661,6 +1679,7 @@
 | HP Prodesk 400 G4 MT         |                                                              |          |                   |
 | HP Prodesk 400 G6            | [链接](https://github.com/duccnv-1684/OC_HP_Prodesk_400_G6)  |          |                   |
 | HP ProDesk 480 G4            | [链接](https://github.com/SummerEmber/HP-ProDesk-480-G4)     |          |                   |
+| HP 255 G7 | [链接](https://github.com/Bebrokbelok/OpenCore-Hackintosh-HP-255-G7) | | Ryzen 5 3500U |
 | HP Prodesk 600 G1 DM         | [链接](https://github.com/ZqinKing/EFI-HP-ProDesk-600-G1-DM) [链接](https://github.com/Mr-Zhang-1/600G1-DM-BigSur-OC) |          |                   |
 | HP Prodesk 600 G1 SFF        | [链接](https://github.com/kidddjh/HP-Prodesk-600-G1-SFF)     |          |                   |
 | HP ProDesk 600 G2 DM         | [链接](https://github.com/wcjxixi/HP-ProDesk-600G2-DM-Hackintosh) [链接](https://github.com/ningye2012/HP-600G2-DM-Hackintosh) |          |                   |
@@ -2052,6 +2071,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | Ryzen 5700U | [luuconghoangnam](https://github.com/luuconghoangnam/hckintosh_AMD_MacOS13) | Ryzen 7 5700U | 核显 | NootedRed |
 | MECHREVO 无界15XA | [QiRanChenk](https://github.com/QiRanChenk/MECHREVO-WUJIE15XA-8745HS-Hackintosh) | Ryzen 7 8745HS | 780M | macOS Tahoe |
 | MECHREVO 无界14X Pro | [gg723](https://github.com/gg723/Wujie-14X-Pro-Hackintosh) | Ryzen 7 H255 | 780M | macOS Tahoe |
+| MECHREVO 无界14XA (8745HS) | [jonnnnnny](https://github.com/jonnnnnny/WUJIE14XA-8745HS-Hackintosh-EFI) | 8745HS / 780M | Tahoe / 基于 15XA 8745HS 扩展 |
 | 同方 7840HS | [kevin8717](https://github.com/kevin8717/TongFang-7840HS-Hackintosh) | Ryzen 7 7840HS | 780M | macOS 26 |
 | 机械无界14 7840HS | [bbbbrt](https://github.com/bbbbrt/mechrevo-wujie14pro-7840hs-780m-hackintosh-efi) | Ryzen 7 7840HS | 780M | EFI |
 | Firebat U6C | [luuumi-dev](https://github.com/luuumi-dev/firebat-u6c-hackintosh-efi) | Ryzen 7 H 255 | 780M | Sonoma |
@@ -2077,6 +2097,8 @@ Metal / WindowServer / OpenGL / OpenCL
 | ThinkPad AMD | [ThinkDifferentInc](https://github.com/ThinkDifferentInc/ThinkPad-AMD) | Ryzen 全系 | 核显 | Tahoe 预烘焙 EFI |
 | 联想小新 Air 14 ARE 2020 | [链接](https://github.com/SilenceCheung/Lenovo-XiaoXin-Air-14-ARE-2020-Hackintosh) | | Ryzen 5 PRO 4650U / RTL8822CE | Sequoia Metal 3 |
 | ASUS ROG Zephyrus G14 2024 (GA403WM) | [链接](https://github.com/thanhndev/ga403wm-hackintosh) | | Ryzen AI 9 HX 370 / MT7925 | AMD xHCI USB 修复 |
+| MECHREVO 星耀14 (Ryzen AI 9 H 365) | [链接](https://github.com/Shrewdzl/MECHREVO-XingYao14-H365-macOS26-EFI) | | Ryzen AI 9 H 365 / Radeon 880M | macOS 26 |
+| Lenovo LOQ 15AHP10 | [链接](https://github.com/burugou05-wq/Lenovo-LOQ-15AHP10-Hackintosh) | | Ryzen 7 250 / RTX 5060 | Sequoia |
 | COLORFIRE B650M + 9900X + RX 7800 XT | [链接](https://github.com/KawaiiHachimi/B650M-9900X-7800XT-hackintosh) | | Ryzen 9 9900X / RX 7800 XT (Navi 32) | Tahoe 26.7.x |
 
 
@@ -2199,6 +2221,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | HackicLab | [SLEP-KOMP](https://github.com/SLEP-KOMP/HackicLab) | Windows 下 GUI 构建 OpenCore Hackintosh EFI（硬件扫描 + ocvalidate 校验） |
 | Hackintosh-for-All-Computers | [yusufklncc](https://github.com/yusufklncc/Hackintosh-for-All-Computers) | macOS 镜像 + 通用 OpenCore EFI 合集 |
 | Hackintosh-Toolkit-CN | [WenQiangStudio](https://github.com/WenQiangStudio/Hackintosh-Toolkit-CN) | 黑苹果工具包：办公/游戏/全能本/服务器四类机型完整教程（OpCore-Simplify + gibMacOS） |
+| OpCore-OneClick | [redpersongpt](https://github.com/redpersongpt/OpCore-OneClick) | 一键为兼容的笔记本/PC 生成 OpenCore Hackintosh |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh Touch-ID 支持 |
 
 #### 选购建议

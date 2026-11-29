@@ -1,4 +1,25 @@
 ## 更新日志：
+- 2026年 11月 29日
+   - 新增机型（笔记本）：
+     - Lenovo ThinkPad X13（i5-10210U）
+     - Lenovo Yoga 14s 2021 AMD（Ryzen 7 4800H / Sequoia）
+     - Lenovo LOQ 15AHP10（Ryzen 7 250 / RTX 5060 / Sequoia）
+     - HP Pavilion x360 14-dw1036tu（Xe-LP Metal 2 / Tahoe + Sequoia）
+     - ASUS ROG Strix G713PV（Ryzen 9 7845HX + RTX 4060 / macOS 26）
+     - LG Gram 14Z970
+     - HP 255 G7（Ryzen 5 3500U）
+   - 新增机型（AMD Radeon 参考）：
+     - MECHREVO 无界14XA（8745HS / 780M，jonnnnnny 版本）
+     - MECHREVO 星耀14（Ryzen AI 9 H 365 / Radeon 880M / macOS 26）
+   - 新增机型（台式机）：
+     - Dell OptiPlex 5070 MFF
+     - Gigabyte Z790 Aorus Elite AX（i9-14900K + RX 6800 XT / Tahoe 26.7.3）
+     - Gigabyte Z390 AORUS PRO WIFI（i7-9700K + RTX 3060 NullMoth / Sequoia）
+     - i7-12700F + RX 6800 XT（iMacPro1,1）
+     - COLORFIRE B650M（Ryzen 9 9900X + RX 7800 XT）
+   - 新增工具：
+     - OpCore-OneClick（一键生成 OC Hackintosh）
+
 - 2026年 11月 26日
    - 新增机型：
      - Lenovo IdeaPad 3 Gaming 15ACH6（AMD Ryzen / Tahoe）
