@@ -1,4 +1,17 @@
 ## 更新日志：
+- 2026年 11月 30日
+   - 新增机型（笔记本）：
+     - Dell Inspiron 15 3511
+     - HP EliteBook x360 1030 G3（macOS Sequoia + Kali 双系统）
+     - ASUS VivoBook FL8700JP / X509JP（i7-1065G7 Ice Lake）
+   - 补充链接：
+     - MSI GF63 Thin 10SC（+NullMoth GTX 1650 Max-Q / Metal 4 版本）
+   - 新增机型（台式机）：
+     - ASRock Z390 Extreme4
+     - Dell OptiPlex 3020 MT（最高 Monterey 12）
+   - 新增机型（迷你主机）：
+     - T8 Plus（Intel N100 / Sonoma）
+
 - 2026年 11月 29日
    - 新增机型（笔记本）：
      - Lenovo ThinkPad X13（i5-10210U）

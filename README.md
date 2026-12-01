@@ -10,7 +10,14 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年11月29日
+更新日期：2026年11月30日
+
+- 新增机型（笔记本）：Dell Inspiron 15 3511、HP EliteBook x360 1030 G3（Sequoia + Kali 双系统）、ASUS VivoBook FL8700JP (i7-1065G7)
+- 补充链接：MSI GF63 Thin 10SC（+NullMoth GTX 1650 / Metal 4）
+- 新增台式机：ASRock Z390 Extreme4、Dell OptiPlex 3020 MT
+- 新增迷你主机：T8 Plus（Intel N100）
+- 以下为 11月29日 更新
+
 
 - 新增机型（笔记本）：ThinkPad X13、Yoga 14s 2021 AMD、LOQ 15AHP10、HP Pavilion x360、ROG Strix G713PV、LG Gram 14Z970、HP 255 G7
 - 新增机型（AMD Radeon 参考）：MECHREVO 无界14XA (8745HS)、星耀14 (Ryzen AI 9 H 365 / 880M)
@@ -245,6 +252,7 @@
 | Asus K55VD                        | [链接](https://github.com/southernvevo/Asus-K55VD-HACKINTOSH) | [链接](https://github.com/southernvevo/Asus-K55VD-HACKINTOSH/blob/master/README.md) | Asus K55VD                                                   |
 | Asus K555LD                       | [链接](https://github.com/kongbg/asus-k555ld-4210U)          | [链接](https://github.com/kongbg/asus-k555ld-4210U/blob/master/README.md) | Asus K555LD                                                  |
 | Asus VivoBook M413IA | [链接](https://github.com/AppleOSX/M413IA) |  | R5-4500U |
+| Asus VivoBook FL8700JP (X509JP) | [链接](https://github.com/bilijp153/ASUS-VivoBook-FL8700JP-X509JP--icelake-i7-1065G7-Hackintosh) | | i7-1065G7 / Ice Lake |
 | Asus N550JK                       | [链接](https://github.com/AlirezaTheH/asus-n550jk-hackintosh) |                                                              |                                                              |
 | Asus N550JV                       | [链接](https://github.com/bakedpotato191/asusn550jv-hackintosh) |                                                              |                                                              |
 | Asus N551JK                       | [链接](https://github.com/basett1/Asus-N551JK-OC-EFI)        |                                                              |                                                              |
@@ -377,6 +385,7 @@
 | Dell Inspiron 15 7000 (i7-8550U)           | [链接](https://github.com/athlonreg/Dell-Inspiron-15-7000-i7-8550u) |                                                              |                                                              |
 | Dell Inspiron 3421                         | [链接](https://github.com/LocTran016/EFI)                    |                                                              |                                                              |
 | Dell Inspiron 3442                         | [链接](https://github.com/kkzzhizhou/Dell-3443-Hackintosh)   | [链接](https://github.com/kkzzhizhou/Dell-3443-Hackintosh/blob/master/README.md) | Dell 3443                                                    |
+| Dell Inspiron 15 3511 | [链接](https://github.com/aditdotid/Hackintosh-Dell-Inspiron-15-3511) | | OpenCore + 安装镜像 |
 | Dell Inspiron 3443                         | [链接](https://github.com/kkzzhizhou/Dell-3443-Hackintosh)   |                                                              |                                                              |
 | Dell Inspriron 3459 | [链接](https://github.com/DUr3n/Dell-3459-OC) | | |
 | Dell Inspriron 14 3467                     | [链接](https://github.com/b4iterdev/opencore-dell-inspriron-14-3467) |                                                              |                                                              |
@@ -479,6 +488,7 @@
 | Dell Latitude 7420 | [链接](https://github.com/log1cs/opencore-latitude7200) |  | OpenCore |
 | Dell OptiPlex 780 | [链接](https://github.com/Lost-Entrepreneur439/optiplex-780-mt-hackintosh) |  | OpenCore |
 | DELL Optiplex 3040 | [链接](https://github.com/Sanqing678/DELL-Optiplex-3040-Hackintosh) |  | OpenCore | i5-6600T | Intel HD Graphics |
+| Dell OptiPlex 3020 MT | [链接](https://github.com/mokk731/Dell-Optiplex-3020MT-OpenCore-EFI) | | 最高支持 Monterey 12 |
 | Dell Latitude 7480 | [链接](https://github.com/agmonetti/Hackintosh-Dell-Latitude-7480) |  | OpenCore | i7-7600U | Intel HD Graphics |
 | Dell OptiPlex 3050                         | [链接](https://github.com/Leif160519/Dell-OptiPlex-3050-EFI) [链接](https://github.com/superleeyom/Hackintosh-Dell-OptiPlex-3050-OpenCore)<br />[链接](https://github.com/Xhichn/Hackbook_MECHREVO_Umi_Pro_II) | [链接](https://github.com/Leif160519/Dell-OptiPlex-3050-EFI/blob/master/README.md) |                                                              |
 | Dell OptiPlex 3060                         | [链接](https://github.com/Drovosek01/hackintosh_DELL_OptiPlex_3060_i5-8500) |                                                              |                                                              |
@@ -607,6 +617,7 @@
 | HP ZBook Power G10 | [链接](https://github.com/EnormousKnob/zbook-g10-hackintosh) | | i7-13700H / Tahoe / eDP 内屏修复 |
 | HP ENVY x360 13-bf0xxx | [链接](https://github.com/lamjiidii1/HP-Envy-X360-13bf0xxx-EFI) | | Sequoia 15.8.2 / Tahoe 26.7.1 |
 | HP EliteBook 830 G7 (Tahoe) | [链接](https://github.com/reyaansh-mishra/HP-Elitebook-G7-830-Hackintosh) | | macOS Tahoe 实测 |
+| HP EliteBook x360 1030 G3 | [链接](https://github.com/Spgtx/hp-elitebook-1030-g3-hackintosh) | | macOS Sequoia + Kali 双系统 / 自定义 ACPI 补丁 |
 | HP ProBook 450 | [链接](https://github.com/ksajolaer/HP-ProBook-450-G1-EFI) |  | OpenCore |
 | Galaxy-Book-5-Ultra-7-NT750XHD | [链接](https://github.com/NiSeullent/EFI-Galaxy-Book-5-Ultra-7-NT750XHD) |  | OpenCore |
 | c1073d | [链接](https://github.com/br3zil/HP-Pavilion-Gaming-15-ec1073dx-EFI) |  | OpenCore | Ryzen 5 4600H | NVIDIA GTX 1650 |
@@ -1087,7 +1098,7 @@
 | Dell Latitude 7280 | [链接](https://github.com/amane1234/Latitude-7280-EFI-opencore) | | i5-8250U / UHD 630 / OpenCore |
 | Acer Aspire 7 A715-59G | [链接](https://github.com/ZarXD/Acer-Aspire-7-A715-59G-Hackintosh-EFI) | | i5-13420H / Iris Xe + RTX 4050 |
 | Lenovo ThinkBook 16p 2025 G6 ADR | [链接](https://github.com/Yangcheng811/ThinkBook-16p-2025-G6-ADR-Hackintosh) | | Ryzen 9 8945HX + RTX 5060 + MT7925 |
-| MSI GF63 Thin 10SCSR | [链接](https://github.com/p3perLTU/MSI-GF63-Thin-10SCSR-Hackintosh) | | i5-1035G7 / LSPCON HDMI / Tahoe |
+| MSI GF63 Thin 10SCSR | [链接](https://github.com/p3perLTU/MSI-GF63-Thin-10SCSR-Hackintosh) | | i5-1035G7 / LSPCON HDMI / Tahoe | [链接](https://github.com/pablo-biasco-411953/gf63-thin-10sc-tahoe-efi) GTX 1650 Max-Q / NullMoth Metal 4 |
 | Acer Nitro Lite 16 NL16-71G | [链接](https://github.com/mrgoba5/Acer-Nitro-Lite-16-Hackintosh-Tahoe) | | i7-13620H + RTX 3050 / Tahoe 26 |
 | One-Netbook OneNetbook 4 / OneMix 4 | [链接](https://github.com/shengchichill/OneNetbook4-Hackintosh) | | i5-1130G7 / Iris Xe 9A40 |
 | ASUS TUF Gaming A15 FA507UU | [链接](https://github.com/Winston-zzx/ASUS-FA507UU-Tahoe-EFI) | | Ryzen 7 8845H + RTX 4050 / Tahoe |
@@ -1423,6 +1434,7 @@
 | ASRock Z370 Pro4                   | [链接](https://github.com/athlonreg/ASRock-Z370-Pro4-Hackintosh) [链接](https://github.com/apure123/asrock-z370pro4-hackintosh) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com)      |
 | ASRock Z390M-ITX/ac                | [链接](https://github.com/chinalichen/ASRock_Z390M_ITX_Clover_EFI) [链接](https://github.com/jjrccop/ASRockZ390M-ITX-acHackintosh) |                                                              |                                                              |
 | ASRock Z390M Pro4                  | [链接](https://github.com/XiongMing/ASRock-Z390M-Pro4-EFI)   |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com)      |
+| ASRock Z390 Extreme4 | [链接](https://github.com/teslia/hackintosh-opencore-efi-for-asrock-z390-extreme4) | | OpenCore |
 | ASRock Z390 Phantom Gaming itx     | [链接](https://github.com/haiyang1992/Hackintosh-Opencore-Asrock_Z390_Phantom_Gaming_ITX) [链接](https://github.com/icyleaf/EFI-ASRock-Z390-Phantom-Gaming-ITX) [链接](https://github.com/bydavy/EFI-ASRock-Z390-Phantom-Gaming) <br />[链接](https://github.com/kcunanan/Jared-PC/) [链接](https://github.com/befuture/EFI-ASRock-Z390-Phantom-Gaming) [链接](https://github.com/ansonliao/EFI-ASRock-Z390-Phantom-Gaming-ITX) |                                                              | 华擎 Z390 Phantom Gaming itx/ac                              |
 | ASRock Z390 Phantom ITX            | [链接](https://github.com/zanderzhng/EFI_Asrock_Z390_Phantom_ITX) [链接](https://github.com/seanzhang98/ASRock-Z390-Phantom-ITX-OpenCore-Hackintosh-2020) |                                                              |                                                              |
 | ASRock Z490M ITX/ac                | [链接](https://github.com/Lorys89/ASROCK_Z490M-ITX-AC) [链接](https://github.com/Old-Black-Dog/Hackintosh-ASRock-Z490M-ITX-ac) [链接](https://github.com/huijiewei/ASRock-Z390m-ITX-ac-Opencore)<br />[链接](https://github.com/ruibeard/OpenCore-ASRock-Z490M-ITX-ac) |                                                              |                                                              |
@@ -1831,6 +1843,7 @@
 | **Soarsea P310S**            | [链接](https://github.com/daliansky/SoarSea-P310S-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z3](https://hackintosher.taobao.com) |
 | CM238 i7-8950H UHD630 ALC269 | [链接](https://github.com/kkzzhizhou/S200H_I7-8750H_Hackintosh) |                                                          | S200H_I7-8750H 小主机                                        |
 | I7-8850H 迷你主机            | [链接](https://github.com/n0jack/i78850h-minipc-hackintosh)  |                                                          |                                                              |
+| T8 Plus (Intel N100) 迷你主机 | [链接](https://github.com/udonsari0101/t8plus-n100-hackintosh) | | Intel N100 / Sonoma |
 | DQ77KB                       | [链接](https://github.com/siwilizhao/DQ77KB-I7-3770S-Hackintosh) |                                                          |                                                              |
 | morefine S500                | [链接](https://github.com/daliansky/morefine-S500-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z3](https://hackintosher.taobao.com) |
 | morefine S500+ (5900HX) | [链接](https://github.com/xinzhangsw/MoreFine-S500Plus-5900HX-Hackintosh-OpenCore) | | Ryzen 9 5900HX / Sequoia |
