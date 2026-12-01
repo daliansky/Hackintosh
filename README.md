@@ -10,7 +10,11 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年11月30日
+更新日期：2026年12月1日
+
+- 新增机型：Lenovo Yoga Pro 14s IRH8（i9-13900H / WhateverXe / Tahoe）
+- 以下为 11月30日 更新
+
 
 - 新增机型（笔记本）：Dell Inspiron 15 3511、HP EliteBook x360 1030 G3（Sequoia + Kali 双系统）、ASUS VivoBook FL8700JP (i7-1065G7)
 - 补充链接：MSI GF63 Thin 10SC（+NullMoth GTX 1650 / Metal 4）
@@ -784,6 +788,7 @@
 | Lenovo IdeaPad Flex 5 14ITL05 | [链接](https://github.com/nerdjb/lenovo-flex5-14itl05-tahoe) | | i5-1135G7 / Iris Xe 80EU / Tahoe |
 | Lenovo Yoga 920 (80Y7) | [链接](https://github.com/isaacmateosv/OpenCoreTahoe26.7.3Lenovo80y7) | | Tahoe 26.7.3 / 触屏 / 自动旋转 |
 | Lenovo Yoga 14s 2021 AMD | [链接](https://github.com/iicto/Lenovo-Yoga-14s-2021-AMD-Hackintosh) | | Ryzen 7 4800H / Sequoia 增强套件 |
+| Lenovo Yoga Pro 14s IRH8 (82Y7) | [链接](https://github.com/Lanye-z/Yoga-Pro-14s-IRH8-Hackintosh) | | i9-13900H / Iris Xe (WhateverXe) / Tahoe |
 | Lenovo IdeaPad 100-15IBY | [链接](https://github.com/BugsMover/Hackintosh_IdeaPad-100-15IBY) | |  |
 | Lenovo IdeaPad 300-15ISK           | [链接](https://github.com/reaink/lenovo-ideapad-300-15isk-hackintosh)         | [链接](https://github.com/reaink/lenovo-ideapad-300-15isk-hackintosh) |                                                              |
 | Lenovo Ideapad 310-14IKB           | [链接](https://github.com/29satnam/LenovoHackintosh)         | [链接](https://github.com/29satnam/LenovoHackintosh/blob/master/README.md) |                                                              |

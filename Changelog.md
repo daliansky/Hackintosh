@@ -1,4 +1,8 @@
 ## 更新日志：
+- 2026年 12月 1日
+   - 新增机型（笔记本）：
+     - Lenovo Yoga Pro 14s IRH8（i9-13900H / Iris Xe WhateverXe / macOS Tahoe）
+
 - 2026年 11月 30日
    - 新增机型（笔记本）：
      - Dell Inspiron 15 3511
