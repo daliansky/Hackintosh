@@ -1,4 +1,8 @@
 ## 更新日志：
+- 2026年 12月 2日（补充）
+   - 新增工具：
+     - ocboot EFI 合集（40+ 个品牌/系列仓库，覆盖 ThinkPad / Lenovo 天逸/昭阳/小新/Legion / HP 战星 / MSI / 华为等）
+
 - 2026年 12月 2日
    - 新增机型（小米）：
      - RedmiBook Pro 14 2024（Core Ultra 5 125H）

@@ -12,6 +12,10 @@
 
 更新日期：2026年12月2日
 
+- 新增工具：ocboot EFI 合集（40+ 品牌/系列仓库）
+- 以下为 12月2日 更新
+
+
 - 新增机型（小米）：RedmiBook Pro 14 2024 (125H)、RedmiBook 16 2024 TM2305 (i5-13500H)
 - 新增 AMD Radeon 参考：天钡 G-FLIP (8945HS / 780M / nullarc)
 - 补充链接：Intel NUC8 BEH/BEK (+HaloRage)
@@ -2243,6 +2247,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | AWDL 开关面板 | [Microburo](https://github.com/Microburo/awdl-toggle) | 控制 AirDrop 延迟 |
 | FeatureUnlock-Tahoe | [kgp-macPro](https://github.com/kgp-macPro/FeatureUnlock-Tahoe) | 解锁 AirPlay 屏幕镜像（芯片无关） |
 | OpenKext CLI | [openkext](https://github.com/openkext/cli) | 从 OpenKext 目录查找/校验/安装 kext 到 OpenCore |
+| ocboot EFI 合集 | [ocboot](https://github.com/ocboot) | 按品牌/系列拆分的 OpenCore EFI 配置仓库（ThinkPad X1/T/E/P/W、Lenovo Legion/天逸/昭阳/小新/YOGA、HP 战/星/ZBook、MSI、华为 等 40+ 个系列） |
 | HackMate | [hackmatelabs](https://github.com/hackmatelabs/hackmate) | 自动创建可启动 OpenCore Hackintosh U 盘，无需手动编辑 config.plist |
 | OCforge | [kevinisgoated24](https://github.com/kevinisgoated24-spec/OCforge) | CLI + 桌面 GUI，按描述生成 OpenCore EFI |
 | HackicLab | [SLEP-KOMP](https://github.com/SLEP-KOMP/HackicLab) | Windows 下 GUI 构建 OpenCore Hackintosh EFI（硬件扫描 + ocvalidate 校验） |
