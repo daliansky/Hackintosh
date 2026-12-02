@@ -1,4 +1,13 @@
 ## 更新日志：
+- 2026年 12月 2日
+   - 新增机型（小米）：
+     - RedmiBook Pro 14 2024（Core Ultra 5 125H）
+     - 小米 RedmiBook 16 2024 TM2305（i5-13500H / Iris Xe Metal 2）
+   - 新增机型（AMD Radeon 参考）：
+     - 天钡 G-FLIP（Ryzen 9 PRO 8945HS / 780M / 4K HiDPI / nullarc）
+   - 补充链接：
+     - Intel NUC8 BEH/BEK（+HaloRage 版本）
+
 - 2026年 12月 1日
    - 新增机型（笔记本）：
      - Lenovo Yoga Pro 14s IRH8（i9-13900H / Iris Xe WhateverXe / macOS Tahoe）

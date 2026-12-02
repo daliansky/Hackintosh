@@ -10,7 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月1日
+更新日期：2026年12月2日
+
+- 新增机型（小米）：RedmiBook Pro 14 2024 (125H)、RedmiBook 16 2024 TM2305 (i5-13500H)
+- 新增 AMD Radeon 参考：天钡 G-FLIP (8945HS / 780M / nullarc)
+- 补充链接：Intel NUC8 BEH/BEK (+HaloRage)
+- 以下为 12月1日 更新
+
 
 - 新增机型：Lenovo Yoga Pro 14s IRH8（i9-13900H / WhateverXe / Tahoe）
 - 以下为 11月30日 更新
@@ -1173,10 +1179,12 @@
 | 红米 G               | [链接](https://github.com/Xhichn/Hackbook_Redmi_G)                                                                                      |                                                                                                             |                                                                                                             |
 | Redmibook14 增强版   | [链接](https://github.com/haoey/-)                                                                                                      |                                                                                                             |                                                                                                             |
 | RedmiBook 14 (i7-12700H) | [链接](https://github.com/lipangza/Hackintosh-RedmiBook14-12700H) | | macOS 26.7.3 Tahoe |
+| RedmiBook Pro 14 2024 | [链接](https://github.com/TingFeng121/redmibook-pro14-2024-hackintosh-efi) | | Core Ultra 5 125H / 启动+WiFi+BT 正常 |
 | RedmiBook14II | [链接](https://github.com/codeMauguin/RedmiBook14II-i5-1035G1-EFI) | | i5-1035G1 |
 | Xiaomi Redmibook 16  | [链接](https://github.com/elishevatavori/Xiaomi-Redmibook-16-Hackintosh)                                                                |                                                                                                             | i7-1065G7                                                                                                   |
 | Redmibook 14 XMA1901-AI | [链接](https://github.com/THLIVSQAZ/Redmibook14-XMA1901-AI-OpenCore) |            | i5-8250u|
 | 小米RedmiBook16      | [链接](https://github.com/XingKong746/RedmiBook16_I5-1035G1_Hackintosh)                                                                 |                                                                                                             | `i5-1035G1`、`i7-1065G7`也支持RedmiBook14II(因为配置一样)                                                    |
+| 小米 RedmiBook 16 2024 (TM2305) | [链接](https://github.com/Mou7s/RedmiBook-16-2024-Hackintosh-EFI) | | i5-13500H / Iris Xe Metal 2 / OpenCore 1.0.8 |
 
 ### Intel 英特尔
 
@@ -1719,7 +1727,7 @@
 | **NUC9QNX** | [链接](https://github.com/daliansky/Intel-NUC9-Hackintosh) | [链接](https://item.taobao.com/item.htm?id=732931461537) [链接](https://blog.daliansky.net/Intel-NUC9-Hackintosh-and-macOS-Sonoma-Installation-Tutorial.html) | 小兵长期维护机型<br />网卡推荐：[BCM94360Z3](https://hackintosher.taobao.com) |
 | NUC5I5RYH                 | [链接](https://github.com/rangerwill/nuc5i5ryh-hackintosh-efi-catalina-10.15.7)                                                                                                  |                                                                                                                                   |                                                 |
 | NUC6I5SYH                 | [链接](https://github.com/AnhTu6610/EFI-intel-nuc6i5syh)                                                                                                                         |                                                                                                                                   |                                                 |
-| NUC8-BEH/BEK            | [链接](https://github.com/Lorys89/Intel-NUC8-Hackintosh)                                                                                                                                                         |                                                                                                                                 |                                        |
+| NUC8-BEH/BEK            | [链接](https://github.com/Lorys89/Intel-NUC8-Hackintosh) [链接](https://github.com/HaloRage/nuc8-hackintosh-efi)                                                                                                                                                         |                                                                                                                                 |                                        |
 | NUC8I5BEH                 | [链接](https://github.com/dongyubin/nuc8i5beh) [链接](https://github.com/csrutil/NUC8I5BEH)                                                                                      | [链接](https://chengxuxiaohei.cn/mac-anzhuang.html) [链接](https://osy.gitbook.io/hac-mini-guide/)                                |                                                 |
 | NUC8i5BEK                 | [链接](https://github.com/Hyejeongdd/NUC8i5BEK-Hackintosh)                                                                                                                       |                                                                                                                                   |                                                 |
 | NUC8i7BEH                 | [链接](https://github.com/sarkrui/NUC8i7BEH-Hackintosh-Build) [链接](https://github.com/wilsonnkwan/Hackintosh-NUC8i7BEH-Catalina) [链接](https://github.com/honglov3/NUC8I7BEH) | [链接](https://osy.gitbook.io/hac-mini-guide/)                                                                                    | 链接 3 为`OC`                                   |
@@ -2110,6 +2118,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | AMD Athlon PRO 300U | [lorzzn](https://github.com/lorzzn/300u-hackintosh-15) | Athlon PRO 300U | Vega | 迷你主机 / NootedRed |
 | K8 迷你主机（Ryzen 7 H 255） | [izerok](https://github.com/izerok/k8-tahoe-hackintosh) | 780M | Zen4 xHCI 修复 | Tahoe |
 | 天钡 GEM12 | [pcdgck](https://github.com/pcdgck/gem12-tahoe-hackintosh) | Ryzen 7 8845HS / 780M | nullarc 780M + AX210 | Tahoe |
+| 天钡 G-FLIP | [BreakHash](https://github.com/BreakHash/g-flip-8945hs-hackintosh) | Ryzen 9 PRO 8945HS / 780M | 4K HiDPI / nullarc |
 | MECHREVO 无界S 迷你 (F7BSC) | [sfyyy](https://github.com/sfyyy/mechrevo-f7bsc-hackintosh) | Ryzen 7 7840H | macOS 26 + 驱动补丁 |
 | MECHREVO 无界14 2023 (R7-7735H) | [zhengyun21](https://github.com/zhengyun21/MECHREVO-WUJIE-14-2023-R7-7735H-Hackintosh-OpenCore) | Ryzen 7 7735H / 680M | AX210 / Sequoia |
 | ThinkPad AMD | [ThinkDifferentInc](https://github.com/ThinkDifferentInc/ThinkPad-AMD) | Ryzen 全系 | 核显 | Tahoe 预烘焙 EFI |
