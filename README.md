@@ -10,7 +10,11 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月2日
+更新日期：2026年12月3日
+
+- 新增机型：Asus ROG Zephyrus G14 2021 GA401QM（5800HS + RTX 3060 / Tahoe）
+- 以下为 12月2日 更新
+
 
 - 新增工具：ocboot EFI 合集（40+ 品牌/系列仓库）
 - 以下为 12月2日 更新
@@ -286,6 +290,7 @@
 | Asus ROG Zephyrus S GX531GS       |                                                              |                                                              | 华硕玩家国度冰刃 3                                           |
 | Asus ROG-Zephyrus-G14-GA401(2020-2021) | [链接](https://github.com/PIut02/ROG-Zephyrus-G14-GA401-Hackintosh) | | 华硕幻14<br />AMD Ryzen 7 4800HS/5800HS |
 | Asus ROG Zephyrus G14 2022 (GA402RJ) | [链接](https://github.com/ttpro7/ZephyrusG14-2022-Hackintosh) | | i7-12700H + RTX 3060 / Tahoe 26.7.1 / Parallels |
+| Asus ROG Zephyrus G14 2021 (GA401QM) | [链接](https://github.com/abelendeshaw/Hackintosh-EFI) | | Ryzen 7 5800HS + RTX 3060 / Tahoe 排障指南 |
 | ASUS ROG Strix G713PV | [链接](https://github.com/Tao0803nji/Asus-ROG-Strix-G713PV-Hackintosh) | | Ryzen 9 7845HX + RTX 4060 / macOS 26 |
 | Asus ZenBook 13 OLED UX325EA | [链接](https://github.com/AS2812/ZenBook-UX325EA-Hackintosh) | | i7-1165G7 / Sonoma + 修复黑屏的 WhateverXe |
 | Asus ROG GL703ge                  |                                                              |                                                              |                                                              |

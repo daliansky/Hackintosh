@@ -1,4 +1,8 @@
 ## 更新日志：
+- 2026年 12月 3日
+   - 新增机型：
+     - Asus ROG Zephyrus G14 2021 GA401QM（Ryzen 7 5800HS + RTX 3060 / macOS Tahoe 排障指南）
+
 - 2026年 12月 2日（补充）
    - 新增工具：
      - ocboot EFI 合集（40+ 个品牌/系列仓库，覆盖 ThinkPad / Lenovo 天逸/昭阳/小新/Legion / HP 战星 / MSI / 华为等）
