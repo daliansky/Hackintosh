@@ -1,4 +1,21 @@
 ## 更新日志：
+- 2026年 12月 4日
+   - 新增机型（笔记本）：
+     - Razer Blade 16 2023（i9-13950HX + RTX 4090 Laptop / macOS Tahoe 26.7.1 / 重新提取核对 2026-12-02）
+     - Lenovo Lecoo Pro 14 2025 N155A（AMD Ryzen 7 H 255 / Radeon 780M / macOS Tahoe 26.6.2 / OC 1.0.8）
+     - Panasonic Let's Note CF-SV9（Comet Lake-U62 / Ventura 13.7.8 / OpenCore 1.0.8 / CflCdClkFix.kext 冷启动 675MHz HDMI + 原生 VGA/CRT 修复）
+     - Asus TUF Gaming FX504（GE 实测 / GD/GM/FX80/FX86 可用 / i7-8750H / UHD 630 / macOS Tahoe 26 / OC 1.0.8）
+     - Asus TUF Gaming F15 FX507ZC4（i7-12700H / WhateverXe 0.8.7 + WhateverXe-Graphics 0.4.6 / Metal 2 1080p 144Hz / macOS Sequoia 15.8.3 / OC 1.0.9）
+     - Asus TUF Gaming F15 FX506LHB（i5-10300H / UHD 630 / Intel AX210 升级 / macOS Tahoe 26.7.1 / OpenCore）
+     - MSI GF63 Thin 9RCX（i5-1035G7 / UHD 630 / Wi-Fi / 蓝牙 / AirDrop / Handoff / macOS Tahoe 26.7.3 / OC 1.0.8）
+     - Hasee 战神 K670D G4E6（Clevo W650KJ1/KK1 准系统 / i5-9500 / UHD 630 / macOS Tahoe 26.7.3 / 亮度+USB 可用、Fn 亮度键无效 / OC 1.0.8 RELEASE）
+     - Kodlix GD70（i7-12650H / macOS Tahoe 26.7.2 / OC 1.0.8 / 实验性 GPU 挂起+唤醒问题 / 神舟定制）
+     - Asus ROG Flow X13 2023（AMD Ryzen / macOS Sequoia+Tahoe / OCAT 手动调整 / 双模触控）
+   - 新增机型（迷你主机）：
+     - Intel NUC13VYKi5（i5-1340P Raptor Lake-P / macOS Tahoe / OpenCore 1.0.8 / SMBIOS iMac20,2 / 显卡+有线+音频+睡眠+USB 可用，无线蓝牙走 Intel 原生）
+   - 补充链接：
+     - ThinkPad X1 Carbon Gen 6（rattawat007 / OpenCore / macOS Monterey / SMBIOS 占位符需自行生成）
+
 - 2026年 12月 3日
    - 新增机型：
      - Asus ROG Zephyrus G14 2021 GA401QM（Ryzen 7 5800HS + RTX 3060 / macOS Tahoe 排障指南）

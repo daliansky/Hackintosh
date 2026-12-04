@@ -10,7 +10,12 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月3日
+更新日期：2026年12月4日
+
+- 新增机型：Razer Blade 16 2023 (i9-13950HX + RTX 4090 / Tahoe)、Asus TUF F15 FX507ZC4 (i7-12700H / Sequoia)、Asus TUF F15 FX506LHB (i5-10300H / Tahoe)、MSI GF63 Thin 9RCX (Tahoe)、Asus TUF FX504 (i7-8750H / Tahoe)、Acer Nitro V15 (RTX 4050 + NullMoth / AMD)、Hasee 战神 K670D (i5-9500 / Tahoe 测试)、Lenovo Lecoo N155A (Ryzen 7 H 255 / 780M / Tahoe)、Intel NUC13VYKi5 (i5-1340P / Tahoe)、Panasonic Let's Note CF-SV9 (CFLCdClkFix / Ventura)、Kodlix GD70 (i7-12650H / Tahoe 实验)、Asus ROG Flow X13 2023 (Ryzen / Sequoia+Tahoe)
+- 补充链接：ThinkPad X1 Carbon Gen 6（rattawat007 OC / Monterey 公共版）
+- 以下为 12月3日 更新
+
 
 - 新增机型：Asus ROG Zephyrus G14 2021 GA401QM（5800HS + RTX 3060 / Tahoe）
 - 以下为 12月2日 更新
@@ -202,6 +207,7 @@
 | Acer F5-573G-55PJ           |                                                              |                                                              |                                                  |
 | Acer F5-573g-75A3           | [链接](https://github.com/vinicioslc/HACKINTOSH-ACER-F5-573G-75A3) |                                                              |                                                  |
 | Acer Nitro 5 AN515-44-R99Q | [链接](https://github.com/myusernameisvista/Acer-Nitro-5-AN515-44-Ryzentosh-EFI) | | AMD Ryzen 5 4600H |
+| Acer Nitro V15 (RTX 4050) | [链接](https://github.com/ravaloot/Acer-Nitro-V15-Hackintosh) | | RTX 4050 + NullMoth 2.5.4 Metal / AMD Ryzen |
 | Acer Nitro 5 AN515-50U2     | [链接](https://github.com/Lojhan/EFI-ASPIRE-5-NITRO-AN515-50U2) |                                                              |                                                  |
 | Acer Nitro 5 AN515-52       | [链接](https://github.com/tien191web/Acer-Nitro5-AN515-52-EFIhackintosh) |                                                              |                                                  |
 | Acer Nitro 5 AN515-52-593F | [链接](https://github.com/ezyway/EFI-AN515-52-593F) | | |
@@ -305,8 +311,12 @@
 | Asus TP300LD                      | [链接](https://github.com/danang-id/ASUS-TP300LD-ESP)        |                                                              |                                                              |
 | Asus TP412FA | [链接](https://github.com/danang-id/ASUS-TP412FA-ESP) | | |
 | Asus TUF Gaming FX504             | [链接](https://github.com/PoomSmart/Asus-FX504GE-Hackintosh) [链接](https://github.com/angeljavan/AUSU-FX80GE-FX504Ge-efi) | [链接](https://github.com/PoomSmart/Asus-FX504GE-Hackintosh/blob/master/README.md) | 华硕 FX80GE FX504GE                                          |
+| Asus TUF FX504 (GE/GD/GM) | [链接](https://github.com/aelbassuony/ASUS-TUF-FX504-Hackintosh) | | i7-8750H / UHD 630 / macOS Tahoe / OC 1.0.8 |
+| Asus ROG Flow X13 (2023) | [链接](https://github.com/DrLinjiu/ROG-Flow-X13-2023-Hackintosh) | | AMD Ryzen / macOS Sequoia+Tahoe / 双模触控 / OCAT 手动调整 |
 | Asus TUF 505GE                    | [链接](https://github.com/SonHai32/TUF_505GE_EFI_OC_0.6.6_SP_BigSur) |                                                              |                                                              |
 | Asus TUF 15 FX506L                | [链接](https://github.com/VGerris/asus-tuf-15-opencore)      |                                                              |                                                              |
+| Asus TUF F15 (FX506LHB) | [链接](https://github.com/burakceyy/ASUS-TUF-F15-FX506LHB-macOS-Tahoe-EFI) | | i5-10300H / UHD 630 / AX210 / macOS Tahoe |
+| Asus TUF F15 (FX507ZC4) | [链接](https://github.com/Anakagung24/efi-hackintosh-asus-tuf-f15-fx507zc4) | | i7-12700H / WhateverXe Metal 2 / Sequoia / OC 1.0.9 |
 | Asus UX32VD | [链接](https://github.com/rafaelmaeuer/Asus-UX32VD-Hackintosh) | | |
 | Asus UX461UA                      | [链接](https://github.com/UdaraWanasinghe/Asus-UX461UA-OpenCore-EFI) |                                                              |                                                              |
 | Asus UX501JW                      | [链接](https://github.com/firefly917/Hackintosh_Asus-UX501JW_Mojave) |                                                              |                                                              |
@@ -589,6 +599,7 @@
 | 战神 K650D-SL5S1                          | [链接](http://bbs.pcbeta.com/forum.php?mod=viewthread&tid=1800662) | [链接](https://blog.nyaasu.top/front-end/111.html) | EFI 文件部分有效，无线网卡和电池无法驱动                     |
 | 战神 K650D-i5D2                           | [链接](https://github.com/ivothgle/Hackintosh)               |                                                    |                                                              |
 | 战神 K670C-g6a1                           | [链接](https://github.com/nitokris/nb50tg-opencore)          |                                                    | 蓝天 nb50tg                                                  |
+| 战神 K670D (Clevo W650KJ1/KK1) | [链接](https://github.com/celeron633/HASEE-K670D_Hackintosh) | | i5-9500 / UHD 630 / Tahoe 26 测试中 / OC 1.0.8 |
 | 战神 K680E-G6D1                           | [链接](https://github.com/Vnzen/Hackintosh_hasee_k680e-g6d1_clover) [链接](https://github.com/zhboat/k680e-g6d1_Hackintosh) |                                                    |                                                              |
 | 战神 K770E-i7D1                           | [链接](https://github.com/Gitawake/Hasee-K770e-i7-D1-Clover) |                                                    | 准系统型号：蓝天 P170SM-A                                    |
 | 战神 Z6-SL5D1                             | [链接](https://github.com/Measureless/Hackintosh_Hasee_Z6-SL5D1) |                                                    | 准系统型号： 蓝天 N151RD-HM170                               |
@@ -608,6 +619,7 @@
 | 战神 Z7(M)-CT7/5VH                        | [链接](https://github.com/kirainmoe/hasee-tongfang-macos)    | [链接](https://www.bilibili.com/video/av81263778)  | 准系统型号：同方 GK5CP6V, GK5CP5V                            |
 | 战神 G7-CT7VK                             | [链接](https://github.com/kirainmoe/hasee-tongfang-macos)    | [链接](https://www.bilibili.com/video/av81263778)  | 准系统型号：同方 GK7CP6R                                     |
 | 战神 G7-CT7RA                             | [链接](https://github.com/kirainmoe/hasee-tongfang-macos)    | [链接](https://www.bilibili.com/video/av81263778)  | 准系统型号：同方 GK7CP6R                                     |
+| Kodlix GD70（神舟定制） | [链接](https://github.com/stefanospin7/kodlix-gd70-hackintosh-tahoe) | | i7-12650H / macOS Tahoe 26.7.2 / OC 1.0.8 / 实验性（GPU 挂起+唤醒问题） |
 | 战神 Z7(M)-CT7/5NA                        | [链接](https://github.com/bufsnake/Z7-CT7NA-HackIntosh)      |                                                    | 准系统型号： 蓝天 NH50Rx                                     |
 | 战神 Z7(M)-CT7/5NA (NK/NT)                | [链接](https://github.com/a328661276/Clevo-NH50-NH70-Hackintosh-macOS10.15.3) [链接](https://github.com/MichaelPan1026/Clevo-NH50-NH70-Hackintosh) |                                                    | 准系统型号：蓝天 NH5xRD/RC/RA/RH(Q)                          |
 | 战神 G7-CT7NA (NK/NT)                     | [链接](https://github.com/a328661276/Clevo-NH50-NH70-Hackintosh-macOS10.15.3) [链接](https://github.com/MichaelPan1026/Clevo-NH50-NH70-Hackintosh) |                                                    | 准系统型号：蓝天 NH70RD_RC_RA_RH(Q)                          |
@@ -740,6 +752,7 @@
 | HP-ProDesk-400-G5-SFF | [链接](https://github.com/Sanqing678/HP-ProDesk-400-G5-SFF-Hackintosh) |  | OpenCore | i3-8100 | Intel UHD Graphics |
 | HP-Elite-X2-1012-G2 | [链接](https://github.com/Sanqing678/HP-Elite-X2-1012-G2-Hackintosh) |  | OpenCore | i5-7200U | Intel HD Graphics |
 | PANASONIC-CFLV8-1T | [链接](https://github.com/Sanqing678/PANASONIC-CFLV8-1T-Hackintosh) |  | OpenCore | i5-8365U | Intel UHD Graphics |
+| Panasonic Let's Note CF-SV9 | [链接](https://github.com/BA4RQZ/Panasonic-CF-SV9-Hackintosh-EFI) | | Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / 冷启动 675MHz HDMI + 原生 VGA/CRT 修复 |
 | Ideapad-330 for-Tahoe | [链接](https://github.com/lucmsilva651/Ideapad-330-Hackintosh-EFI-for-Tahoe) |  |  |
 | ryzen-7-5700u | [链接](https://github.com/pietrovieira/hackintosh-ryzen-7-5700u-opencore-efi) |  | OpenCore | Ryzen 7 5700U | AMD Radeon Radeon Vega |
 | HP-DV6 | [链接](https://github.com/hackintosh-user/HP-DV6-EFI) |  | OpenCore |
@@ -790,7 +803,7 @@
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | I2000 | [链接](https://github.com/runofftheearth/lenovo-xiaoxinI2000-hackintosh-Catalina) |  | i7-5500U |
 | i510210u | [链接](https://github.com/unknxwnwxrld/Thinkpad-e15-i510210u-hackintosh) |  | i510210u |
-| Lenovo B50-80 80EW | [链接](https://github.com/moneaalhad/LenovoB50.80_Hackintosh) |  |  |
+| Lenovo Lecoo Pro 14 2025 (N155A) | [链接](https://github.com/iicto/Lecoo-N155A-2025-AMD-Hackintosh) | | AMD Ryzen 7 H 255 / Radeon 780M / macOS Tahoe 26.6.2 / OC 1.0.8 |
 | Lenovo ThinkPad B490 | [链接](https://github.com/sardax40-debug/Lenovo-B490-Hackintosh-Sonoma-NWL) | | Sonoma / Wi-Fi 白名单移除 |
 | Lenovo Flex 15                     | [链接](https://github.com/aytic/Lenovo-Flex-15-Hackintosh)   | [链接](https://github.com/aytic/Lenovo-Flex-15-Hackintosh/blob/master/README.md) | Lenovo Flex 15                                               |
 | Lenovo Ideapad S145-15IWL          | [链接](https://github.com/boffik/LenovoS145-15IWL_OpenCore) [链接](https://github.com/Ninjacornix/Lenovo-S145-15IWL-Big-sur-OC-EFI) |                                                              |                                                              |
@@ -939,7 +952,7 @@
 | ThinkPad X1 Carbon 2015            | [链接](https://github.com/transtone/hackintosh/tree/master/x1c-2015) [链接](https://github.com/Derekxxzzyy/Thinkpad-X1-Carbon-3rd-Hackintosh-OC-EFI) <br />[链接](https://github.com/CLAY-BIOS/Lenovo-ThinkPad-T450s-Hackintosh-Big-Sur-OpenCore) |                                                              |                                                              |
 | ThinkPad X1 Carbon 2016            | [链接](https://github.com/lzjqsdd/Thinkpad-X1C4-Hackintosh)  |                                                              | ThinkPad X1 Carbon 4th Gen                                   |
 | ThinkPad X1 Carbon 5th gen         | [链接](https://github.com/B0hrer/Thinkpad-x1c-5th-gen-Hackintosh) |                                                              | (5th gen, released 2017)                                     |
-| ThinkPad X1 Carbon 6th Gen         | [链接](https://github.com/tylernguyen/x1c6-hackintosh) [链接](https://github.com/RyoIkarashi/hackintosh-x1c6-with-native-wifi-card)<br />[链接](https://github.com/kushwavez/lenovo-x1c6-clover-efi) | [链接](https://github.com/tylernguyen/x1c6-hackintosh/blob/master/README.md) | Thinkpad X1 Carbon 6th Gen                                   |
+| ThinkPad X1 Carbon 6th Gen         | [链接](https://github.com/tylernguyen/x1c6-hackintosh) [链接](https://github.com/RyoIkarashi/hackintosh-x1c6-with-native-wifi-card)<br />[链接](https://github.com/kushwavez/lenovo-x1c6-clover-efi) [链接](https://github.com/rattawat007/ThinkPad-X1C6-Hackintosh-Public) | [链接](https://github.com/tylernguyen/x1c6-hackintosh/blob/master/README.md) | Thinkpad X1 Carbon 6th Gen                                   |
 | ThinkPad X1 Yoga / Carbon          | [链接](https://github.com/LukaJankovic/Thinkpad-X1-20FQ-Hackintosh) | [链接](https://github.com/LukaJankovic/Thinkpad-X1-20FQ-Hackintosh/blob/master/README.md) | Thinkpad X1 Yoga / Carbon                                    |
 | ThinkPad X1 Yoga 2018              | [链接](https://github.com/Jamesxxx1997/thinkpad-x1-yoga-2018-hackintosh) |                                                              |                                                              |
 | ThinkPad X1 Extreme                | [链接](https://github.com/Errrneist/Hackintosh-Thinkpad-X1-Extreme) [链接](https://github.com/zysuper/Thinkpad-X1-extreme-EFI) | [链接](https://www.tonymacx86.com/threads/macos-10-14-0-thinkpad-x1-extreme-igpu-issue.263916/) | 如果没猜错，这货就是 x1 隐士，<br />好几个人问过，这下省事了 |
@@ -1064,6 +1077,7 @@
 | MSI GF63 9SCSR 846VN | [链接](https://github.com/estherowo/MSI-GF63-9SCSR-846VN-OpenCore) | | |
 | MSI GF63-10               | [链接](https://github.com/rohanbojja/MSI-GF-63-10)                                                                                                                                                        |                                                                                      |                 |
 | MSI GF63 thin 9sc         | [链接](https://github.com/LongBody/EFi-Hackintosh-MSi-GF63-thin-9sc)                                                                                                                                      |                                                                                      |                 |
+| MSI GF63 Thin 9RCX        | [链接](https://github.com/Tetovsk1/MSI-GF63-9RCX-Tahoe-EFI) | | i5-1035G7 / UHD 630 / Wi-Fi / BT / AirDrop / Handoff / macOS Tahoe 26.7.3 / OC 1.0.8 |
 | MSI GF75                  | [链接](https://github.com/PeenkLion/Laptop-Hackintosh-EFI)                                                                                                                                            |                                                                                                                                            |                 |
 | MSI GL62M 7RD             | [链接](https://github.com/0ranko0P/GL62M-7RD-Hackintosh)                                                                                                                                                  |                                                                                      |                 |
 | MSI GL62M 7RDX            | [链接](https://github.com/ForceGT/Hackintosh--MSIGL62M-7RDX) [链接](https://github.com/zqwad/MSI-GL62M-7RDX-OpenCore-EFI)                                                                                                                                              |                                                                                      | i5-7300HQ / HD 630 / Ventura |
@@ -1104,6 +1118,7 @@
 | Razer Blade 15 Advanced            | [链接](https://github.com/doanhmaple/Razer-Blade-15-Advanced-2018-Hackintosh) [链接](https://github.com/Errrneist/Hackintosh-Razer-Blade-Advanced) |                                                              | i7-8750H 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | Razer_Blade_Advanced_early_2019    | [链接](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |                                                              | [链接](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |
 | Razer Blade 17 Pro 2020            | [链接](https://github.com/steelbrain/razer-blade-17-pro-2020-hackintosh) |                                                              |                                                              |
+| Razer Blade 16 (2023) | [链接](https://github.com/widmonstertony/Razer-Blade-16-Hackintosh) | | i9-13950HX + RTX 4090 Laptop / macOS Tahoe 26.7.1 / 重新提取核对 2026-12-02 |
 
 ### Samsung 三星
 
@@ -1283,6 +1298,8 @@
 | Y540-17IRH | [JungyoKim](https://github.com/JungyoKim/Y540-17IRH-TAHOE) | GTX 1660 Ti | Tahoe / NullMoth 驱动构建 |
 | Legion Y7000P 2020H | [H-Dynamite](https://github.com/H-Dynamite/Y7000P-2020H-RTX2060-macOS-Sequoia) | RTX 2060 | 独显直连内屏教程 |
 | Razer Blade 18 | [jixx-choi](https://github.com/jixx-choi/Razer-Blade-18-2024-Hackintosh) | RTX 4080 | macOS Tahoe |
+| Acer Nitro V15 | [ravaloot](https://github.com/ravaloot/Acer-Nitro-V15-Hackintosh) | RTX 4050 | AMD Ryzen / NullMoth 2.5.4 + NMIntelFB / Metal |
+| Razer Blade 16 (2023) | [widmonstertony](https://github.com/widmonstertony/Razer-Blade-16-Hackintosh) | RTX 4090 Laptop | i9-13950HX / macOS Tahoe 26.7.1 |
 | ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) | RTX 3060 | 幻16 / Sequoia |
 | OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) | RTX 5060 | Ryzen 9 9955HX / Tahoe |
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
@@ -1745,6 +1762,7 @@
 | NUC7i5BEK                 | [链接](https://github.com/331296441/NUC7i5BEK)                                                                                                                                   |                                                                                                                                   |                                                 |
 | NUC10i7/i5/i3             | [链接](https://github.com/mbarbierato/Intel-NUC10i3FNK) [链接](https://github.com/HawkysCC/Hackintosh-NUC10i7) [链接](https://github.com/nuc-hackintosh/nuc10-efi)<br />[链接](https://github.com/hackintosh-efi/intel-nuc10)            |                                                                                                                                   | 支持 BigSur<br />链接 2 支持最新的 AirportItlwm |
 | H610 | [链接](https://github.com/cuihairu/H610-i5-12400F-RX5600XT-Hackintosh) | | i5-12400F + RX5600XT + Intel AX210 |
+| Intel NUC13VYKi5 | [链接](https://github.com/bfyyk/NUC13) | | i5-1340P / macOS Tahoe / OC 1.0.8 / SMBIOS iMac20,2 |
 
 ### Lenovo 联想
 

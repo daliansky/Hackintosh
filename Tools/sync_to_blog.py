@@ -22,10 +22,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+from typing import Optional
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 README = REPO_ROOT / "README.md"
 
-DEFAULT_BLOG = Path.home() / "Blog/source/_posts/【黑果小兵】Hackintosh黑苹果长期维护机型整理清单.md"
+DEFAULT_BLOG = Path.home() / "git/blog/source/_posts/【黑果小兵】Hackintosh黑苹果长期维护机型整理清单.md"
 
 # (README 中起始标题, 结束标题(不含), 说明)
 # 注意：相邻区块的边界必须首尾相接，不能重叠，否则后一个区块会被前一个吞掉
@@ -48,7 +50,7 @@ def write(path: Path, text: str) -> None:
         f.write(text)
 
 
-def extract_section(text: str, start_heading: str, end_heading: str | None) -> str | None:
+def extract_section(text: str, start_heading: str, end_heading: Optional[str]) -> Optional[str]:
     """从 text 中提取从 start_heading 开始到 end_heading（或下一个同级/更高级标题）的区块。"""
     start = text.find(start_heading)
     if start < 0:
@@ -79,7 +81,7 @@ def _next_heading(text: str, offset: int, heading: str) -> int:
     return m.start() if m else -1
 
 
-def replace_section(blog: str, start_heading: str, end_heading: str | None, new_body: str) -> tuple[str, bool]:
+def replace_section(blog: str, start_heading: str, end_heading: Optional[str], new_body: str) -> tuple[str, bool]:
     """在 blog 中替换区块，返回 (新内容, 是否发生改动)。"""
     start = blog.find(start_heading)
     if start < 0:
