@@ -2406,7 +2406,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 
 | paypal                                                                                                                             | 微信                                                                                        | 支付宝                                                                                 |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [![paypal_daliansky](https://pics.daliansky.net/d/xD0Ar91B/blog/paypal_daliansky.png?download=1)](https://www.paypal.me/daliansky) | ![wechatpay_160](https://pics.daliansky.net/d/xD0Ar91B/blog/wechatpay_160.jpg?download=1) | ![alipay_160](https://pics.daliansky.net/d/xD0Ar91B/blog/alipay_160.jpg?download=1) |
+| [![paypal_daliansky](https://images.daliansky.net/DalianSky/blog/paypal_daliansky.png)](https://www.paypal.me/daliansky) | ![wechatpay_160](https://images.daliansky.net/DalianSky/blog/wechatpay_160.jpg) | ![alipay_160](https://images.daliansky.net/DalianSky/blog/alipay_160.jpg) |
 
 ## 项目 Star 数增长趋势
 
