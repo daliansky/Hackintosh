@@ -1,5 +1,43 @@
 ## 更新日志：
 - 2026年 12月 4日
+   - 新增机型（笔记本，第二批）：
+     - Asus Vivobook 15 X1504ZA（i5-1235U / Iris Xe 1536MB / Tahoe 26.7.2 + Sequoia + Sonoma / OC 1.0.8）
+     - Asus VivoBook X510URR（macOS Tahoe 26.x）
+     - Asus VivoBook 16X K3605 / X1605（i5-12500H / Iris Xe 80EU / Tahoe）
+     - Asus TUF Gaming F15 FX507VV（i7-13700H / RTX 4060 Metal 3 / AX201 / Tahoe / 已归档）
+     - ASUS ROG Zephyrus G14 GA402XV 2023（Ryzen 9 7940HS / RTX 4060 NullMoth 2.9 / Sequoia 15.8.1 / OC 1.0.9）
+     - ASUS Vivobook M3401QA 无畏Pro14（Ryzen 7 5800H / Vega 8 / AX210 / 2880x1800 90Hz OLED / Tahoe）
+     - Dell Latitude 5320（i5-1135G7 / Iris Xe / Tahoe 26.7.1 / 日常可用）
+     - Dell Vostro 3420（i5-1135G7 / Iris Xe / Tahoe 26.7.2 / 内屏+WiFi+BT+睡眠）
+     - HP ProBook 450 G7（i5-10210U / Tahoe / OpenCore）
+     - Lenovo IdeaPad 3 15ITL6（i5-1135G7 / WhateverXe 0.8.3 / ForbiddenItlwm / Tahoe 26.7.1）
+     - ThinkPad X1 Carbon Gen 9 2021 20XWA004CD（i7-1165G7 / 4K eDP / AX201 / ForbiddenItlwm AirDrop / Tahoe 26.7.3）
+     - ThinkPad X1 Carbon Gen 11（i7-1355U / Iris Xe Metal / Tahoe 26.7.1）
+     - Lenovo Y7000P IRH8 82YA（i7-13700H + RTX 4060 / Metal 4 / Tahoe / 实验性）
+     - Lenovo LOQ 15IAX9 83GS（i5-12450HX + RTX 2050 / Tahoe + Sequoia / OC 1.0.8）
+     - 机械革命 Code01 Ver 2.0（Ryzen 7 6800H / Radeon 680M 120Hz Metal 3 / Tahoe 26.7.2）
+     - RedmiBook Pro 15S 2021 XMA2007-BJ（Ryzen 5 5600H / RTL8852AE / NootedRed 1.2.4 / Sequoia 15.7.5）
+     - RedmiBook Pro 14 2022 锐龙版（6800H / 680M Metal / 120Hz 内屏 / Tahoe 26.7.2）
+     - Redmi Book Pro 15 2023（nullarc 原生模式）
+     - H3C MegaBook 14（Core Ultra 5 228V Lunar Lake / Arc 130V Metal 3 / 2.8K 120Hz OLED / Tahoe 26.7.3）
+     - Google Pixelbook Go（coreboot / EFI14-26 需 OCLP-Mod 修 Wi-Fi）
+     - Panasonic Let's Note CF-SV1（i5-1135G7 / Iris Xe 80EU / WhateverXe / Tahoe 26）
+     - Microsoft Surface Laptop 4（Windows 下制作引导 / Tahoe / S0ix 补丁）
+   - 新增机型（迷你主机）：
+     - Chuwi AuBox（Ryzen 7 8745HS / Radeon 780M / nullarc / 4K@60 / Tahoe 26.7.x）
+     - Beelink SER5 5600H（Ryzen 5 5600H / AX210 修复 / Tahoe）
+   - 新增机型（台式机）：
+     - 七彩虹 CVN B450M GAMING + Ryzen 5 3500X + RTX 2080 Ti（NullMoth + SimpleHDA / Tahoe 26.7.2）
+     - QNCT 台式机（Tahoe EFI）
+     - MSI MAG Infinite S3 14th（Tahoe / AirDrop 走 ForbiddenItlwm）
+     - Lenovo P330（i7-8700 / 需 SecureBootModel=Disabled / Big Sur）
+     - Lenovo S510（i5-6400 / HD 530 / Monterey）
+   - 新增驱动 & 工具：
+     - RX 9070 / 9060 XT 驱动合集（ekremx25）
+     - IrisXeMetal（zep245，Tiger Lake Iris Xe 开源 Metal 驱动）
+     - SMCNvidiaGPU（NVIDIA 温度 / 功耗传感器）、Mirra（iPhone 镜像客户端）
+     - RTLAirLink（首个 Realtek 原生 AirDrop / AWDL）
+     - S0ixStandby、XHUB-Mapper、VPXFixUp、YT6801 有线网卡驱动
    - 新增机型（笔记本）：
      - Razer Blade 16 2023（i9-13950HX + RTX 4090 Laptop / macOS Tahoe 26.7.1 / 重新提取核对 2026-12-02）
      - Lenovo Lecoo Pro 14 2025 N155A（AMD Ryzen 7 H 255 / Radeon 780M / macOS Tahoe 26.6.2 / OC 1.0.8）

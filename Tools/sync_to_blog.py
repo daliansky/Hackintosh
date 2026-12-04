@@ -27,16 +27,15 @@ from typing import Optional
 REPO_ROOT = Path(__file__).resolve().parent.parent
 README = REPO_ROOT / "README.md"
 
-DEFAULT_BLOG = Path.home() / "git/blog/source/_posts/【黑果小兵】Hackintosh黑苹果长期维护机型整理清单.md"
+# 博客路径固定为 ~/git/blog，不要改。其它机器 clone blog 也放这里。
+DEFAULT_BLOG = Path.home() / "git" / "blog" / "source" / "_posts" / "【黑果小兵】Hackintosh黑苹果长期维护机型整理清单.md"
 
 # (README 中起始标题, 结束标题(不含), 说明)
 # 注意：相邻区块的边界必须首尾相接，不能重叠，否则后一个区块会被前一个吞掉
 SECTIONS = [
     ("<details>\n<summary>更新日志</summary>", None, "更新日志折叠块"),
-    ("### NVIDIA 机型（台式机）", "### 台式机其它机型", "NVIDIA 台式机机型"),
-    ("## 硬件兼容列表", "### NVIDIA（NullMoth 驱动）", "硬件兼容列表 (Intel/AMD/Core Ultra)"),
-    ("### NVIDIA（NullMoth 驱动）", "### 无线网卡（WiFi）支持列表", "NVIDIA NullMoth"),
-    ("### 无线网卡（WiFi）支持列表", None, "无线网卡 WiFi"),  # None = 到下一个 ##
+    ("## 笔记本部分机型", "## 其它机型请提交到", "机型表（笔记本/台式机/硬件兼容）"),
+    ("## 其它机型请提交到", "## 参考及引用", "其它机型请提交到 + 感谢名单"),
 ]
 
 
