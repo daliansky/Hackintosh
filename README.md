@@ -2151,6 +2151,8 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | 项目 | 链接 | 备注 |
 | --- | --- | --- |
 | NullMoth nvidia-macos-driver | [riyueGHB](https://github.com/riyueGHB/nvidia-macos-driver) [Abdelhameed123](https://github.com/Abdelhameed123/nvidia-macos-driver) | 主驱动仓库 |
+| **Liberator** | [nullmoth](https://github.com/nullmoth/liberator) ★178 | **macOS 27 安装/升级工具**：将 OpenCore PC + NullMoth NVIDIA 驱动从 macOS 15/26 迁移到 macOS 27（Golden Gate），一键 Prepare / Cancel / Remove，Beta 阶段 |
+| NullMoth 1401 | [nullmoth](https://github.com/nullmoth/1401) | 构建 PC 上第一个 macOS 安装的基础工具 |
 | optC CI | [nvdorman](https://github.com/nvdorman/nvidia-macos-optc-ci) | NullMoth v3.0 混合 kext 构建 CI |
 | NullMoth Audio | [emirercan3459](https://github.com/emirercan3459/nullmoth-nvidia-audio) | NVIDIA 音频支持 |
 | nvmweb 备份 | [kir001684](https://github.com/kir001684-svg/nvmweb) | 驱动仓库 |
@@ -2161,8 +2163,6 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | OpenNVDA | [bdwithganesh](https://github.com/bdwithganesh/OpenNVDA) | RTX 4080 4K / Vulkan / NVDEC / Metal |
 | RTXmacOC | [milcorix](https://github.com/milcorix/RTXmacOC) | 全版本 NVIDIA RTX 支持 |
 | OpenCore+NullMoth CLI | [joseteo](https://github.com/joseteo/nvidia-macos-opencore) | Rust CLI 自动配置 |
-| **Liberator** | [nullmoth](https://github.com/nullmoth/liberator) ★178 | **macOS 27 安装/升级工具**：将 OpenCore PC + NullMoth NVIDIA 驱动从 macOS 15/26 迁移到 macOS 27（Golden Gate），一键 Prepare / Cancel / Remove，Beta 阶段 |
-| NullMoth 1401 | [nullmoth](https://github.com/nullmoth/1401) | 构建 PC 上第一个 macOS 安装的基础工具 |
 | RTXDarwin | [OneDeadMachine-Dev](https://github.com/OneDeadMachine-Dev/RTXDarwin) | RTX 3060 开源驱动研究（Tahoe） |
 | NVDAAL Driver | [gabrielmaialva33](https://github.com/gabrielmaialva33/NVDAAL-Driver) | RTX 40 系计算驱动（AI/ML） |
 | Hackintosh-cuda | [GeekAudio](https://github.com/GeekAudio/Hackintosh-cuda) | Intel x86-64 macOS 上用 NVIDIA 跑本地大模型：llama.cpp + CUDA 兼容库 + NVK（RTX 3080 / 4060 Ti / 5080 / 5060） |
