@@ -15,7 +15,7 @@
 - 新增机型（笔记本）：Redmi G 2020 (i5-10200H + GTX 1650 / Sequoia)、ASUS Vivobook Pro 14X OLED M7400QC (5800H / OLED 亮度+键盘背光修复)、Unowhy Y13 (N4120 / GeminiLake 加速 / Mojave)、Lenovo IdeaPad 330-15ARR (Ryzen 5 2500U / NootedRed / Tahoe Recovery)、HP OMEN 8f06 (9955HX + RTX 5070 / Tahoe 26.7.3)
 - 补充链接：ThinkPad T490 (SanketRohilla OC 1.0.9)、ThinkPad T14 G2 (BrunoBBS / 4K120 HBR3)、Dell Latitude 7430 2-in-1 (FarelRA)、Morefine S500+ (5825U)
 - 新增台式机：Gigabyte B850 AORUS ELITE WIFI7 ICE + 9950X (Tahoe)、ASUS ROG MAXIMUS Z790 HERO + 14600KF + RX 6900 XT、Ryzen 7 7500F + B650M-P、Dell OptiPlex 5050 Micro (OC 1.0.9)
-- 新增驱动 & 工具：PolarisPro (Polaris gfx803 Rust 驱动)、Radeon 890M Strix Point 驱动栈、XeGuC、Gemini Lake 显卡 kext、gputemp (RTX 50 温度)、SidecarFix-NV、ACP6x PDM 麦克风、BtRpaFix、s5usbkill、Sidecar x264 补丁、AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils、EgisTec 0570 指纹、Framework 13 Pro 文档
+- 新增驱动 & 工具：PolarisPro (Polaris gfx803 Rust 驱动)、Radeon 890M Strix Point 驱动栈、XeGuC、Gemini Lake 显卡 kext、gputemp (RTX 50 温度)、SidecarFix-NV、ACP6x PDM 麦克风、BtRpaFix、s5usbkill、Sidecar x264 补丁、AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils、EgisTec 0570 指纹、Framework 13 Pro 文档、Hackintosh-cuda (GeekAudio / NVIDIA 本地大模型推理)
 - 以下为 12月4日 更新
 
 
@@ -2165,6 +2165,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | NullMoth 1401 | [nullmoth](https://github.com/nullmoth/1401) | 构建 PC 上第一个 macOS 安装的基础工具 |
 | RTXDarwin | [OneDeadMachine-Dev](https://github.com/OneDeadMachine-Dev/RTXDarwin) | RTX 3060 开源驱动研究（Tahoe） |
 | NVDAAL Driver | [gabrielmaialva33](https://github.com/gabrielmaialva33/NVDAAL-Driver) | RTX 40 系计算驱动（AI/ML） |
+| Hackintosh-cuda | [GeekAudio](https://github.com/GeekAudio/Hackintosh-cuda) | Intel x86-64 macOS 上用 NVIDIA 跑本地大模型：llama.cpp + CUDA 兼容库 + NVK（RTX 3080 / 4060 Ti / 5080 / 5060） |
 | nv-uefi-unlocker | [physicsdolphin](https://github.com/physicsdolphin/nv-uefi-unlocker) ★3112 | UEFI pre-driver：解锁 NVIDIA GPU（Win/Linux/Hackintosh） |
 | gputemp-macos | [Game-5040](https://github.com/Game-5040/gputemp-macos) | 读取 Blackwell（RTX 50 系）笔记本 GPU 温度 |
 | SidecarFix-NV | [KSLengYu](https://github.com/KSLengYu/SidecarFix-NV) | NullMoth 驱动下开启有线 Sidecar |

@@ -24,6 +24,7 @@
      - ACP6x PDM 麦克风、BtRpaFix、s5usbkill
      - AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils
      - EgisTec 0570 指纹采集、Framework 13 Pro 文档
+     - Hackintosh-cuda（GeekAudio：Intel x86-64 macOS 上用 NVIDIA 跑 llama.cpp 本地推理，CUDA 兼容库 + NVK；RTX 3080 / 4060 Ti 正式支持，5080 / 5060 预览）
 
 - 2026年 12月 4日
    - 新增机型（笔记本，第二批）：
