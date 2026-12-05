@@ -16,6 +16,9 @@
 - 补充链接：ThinkPad T490 (SanketRohilla OC 1.0.9)、ThinkPad T14 G2 (BrunoBBS / 4K120 HBR3)、Dell Latitude 7430 2-in-1 (FarelRA)、Morefine S500+ (5825U)
 - 新增台式机：Gigabyte B850 AORUS ELITE WIFI7 ICE + 9950X (Tahoe)、ASUS ROG MAXIMUS Z790 HERO + 14600KF + RX 6900 XT、Ryzen 7 7500F + B650M-P、Dell OptiPlex 5050 Micro (OC 1.0.9)
 - 新增驱动 & 工具：PolarisPro (Polaris gfx803 Rust 驱动)、Radeon 890M Strix Point 驱动栈、XeGuC、Gemini Lake 显卡 kext、gputemp (RTX 50 温度)、SidecarFix-NV、ACP6x PDM 麦克风、BtRpaFix、s5usbkill、Sidecar x264 补丁、AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils、EgisTec 0570 指纹、Framework 13 Pro 文档、Hackintosh-cuda (GeekAudio / NVIDIA 本地大模型推理)
+- 新增机型（笔记本，第二批）：Lenovo Legion 5 Pro 2025 (Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 实验)、Lenovo Yoga Slim 6 14IRH8 (i7-13700H / WhateverXe / OLED)、LG gram Style 16 16Z90RS (i5-1340P / Sequoia)、Acer Swift 5 SF514-53T (i7-8565U / Sequoia)
+- 新增台式机（第二批）：ASUS WS X299 SAGE/10G + 7980XE + Radeon VII (HAO 构建 Golden Gate 27)
+- 新增驱动 & 工具（第二批）：ArcXe (Intel Arc DG2 驱动)、WCN6855-macOS (Qualcomm FastConnect 6900)、RealtekBluetoothFirmware-RTL8821C、OpCore-Simplify、OCAuxiliaryTools、macos-iso-builder
 - 以下为 12月4日 更新
 
 
@@ -180,6 +183,7 @@
 | Acer P258-MG                | [链接](https://github.com/lgs3137/ACER_P258_MG-macOS)        |                                                              |    |
 | Acer A315-55G	|[链接](https://github.com/tkkinn/opencore-a315-55g)	|		|		|
 | Acer Aspire VX15	|[链接](https://github.com/dongcodebmt/VX5-591G-OpenCore)	|		|		|
+| Acer Swift 5 SF514-53T | [链接](https://github.com/loktoto/Acer-Mac-EFI) |  | i7-8565U / UHD 620 / AC 9560 / Sequoia 15.8.3 / OC 1.0.9 |
 | Hackintosh | [链接](https://github.com/daliansky/Hackintosh) |  |  |
 
 ### Asus 华硕
@@ -345,7 +349,7 @@
 
 | 机型名称                                   | 发布地址                                                     | 教程地址                                                     | 备注                                                         |
 | ------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **Alienware 外星人更多机型**               | [链接](https://github.com/RockJesus/Alienware-Hackintosh)    |                                                              | 引用自：RockJesus 维护的仓库                                 |
+| **Alienware 外星人更多机型**               | [链接](https://github.com/RockJesus/Alienware-Hackintosh) [链接](https://github.com/RockJesus/rockjesus)    |                                                              | 引用自：RockJesus 维护的仓库 |
 | Alienware 17 R4 i7-7700HQ                  | [链接](https://github.com/RockJesus/Alienware-17-R4-I7-7700HQ-MacOS-High-Sierra) | [链接](https://github.com/RockJesus/Alienware-17-R4-I7-7700HQ-MacOS-High-Sierra/blob/master/README.md) | 外星人 17 R4，网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | Alienware Aurora-R7                        | [链接](https://github.com/jianghaizhi/DELL-Alienware-Aurora-R7-macOS) |                                                              |                                                              |
 | Alienware-Aurora-R6/R7/R8                  | [链接](https://github.com/jianghaizhi/DELL-Alienware-Aurora-R7-macOS) |                                                              |                                                              |
@@ -978,6 +982,8 @@
 | Lenovo Yoga 9 15IMH5 | [链接](https://github.com/sunbos/Yoga-9-15IMH5-Hackintosh) | | I9-10980HK |
 | Lenovo Z410                        | [链接](https://github.com/chencaidy/Hackintosh-OC-Lenovo-Z410) |                                                              |                                                              |
 | ThinkPad T470 | [链接](https://github.com/ShimotsukiMerin/T470-Hackintosh) |  | OpenCore |
+| Lenovo Legion 5 Pro 2025 | [链接](https://github.com/KSLengYu/Legion5Pro-2025-Hackintosh) |  | Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3（实验） |
+| Lenovo Yoga Slim 6 14IRH8 | [链接](https://github.com/palermostest25/lenovo-yoga-slim-6-14irh8-hackintosh) |  | i7-13700H / Iris Xe (WhateverXe) / OLED / Tahoe 26.7.2 |
 
 ### LG
 
@@ -993,6 +999,7 @@
 | LG Gram 15Z980-G.AA52C | [链接](https://github.com/ice-black-tea/LG-15Z980)           |          |          |
 | LG Gram17 Z90n         | [链接](https://github.com/whca/lg-gram-17z90n-EFI) [链接](https://github.com/AskDavis/LG-Gram-17Z90N) |          | OC 0.6.9 |
 | LG Gram Z980           | [链接](https://github.com/ShiningXu/LG-Gram-macOS)           |          |          |
+| LG gram Style 16 (16Z90RS) | [链接](https://github.com/coolchenK/LG-gram-16Z90RS-Hackintosh) |          | i5-1340P / Iris Xe / OC 1.0.8 / Sequoia 15.8.2 |
 | MSI B650M | [链接](https://github.com/Sanqing678/MSI-B650M-GAMING-PLUS-WIFI-Hackintosh) |  | OpenCore | Ryzen 7 7800X |
 
 ### Mechrevo 机械革命
@@ -1536,6 +1543,7 @@
 | Asus ROG Strix Z890-A Gaming WiFi S | [链接](https://github.com/alucard-dracula/hackintosh-intel-u7-265k-ASUS-ROG-STRIX-Z890-A-GAMING-WIFI-S) | |  |
 | Asus X299 PRIME DELUXE II      | [链接](https://github.com/yifan-gu/hackintosh)               |          | i9 7980XE + Radeon VII<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Asus X299                      |      |          |                                                              |
+| ASUS WS X299 SAGE/10G | [链接](https://github.com/kgp-macPro/HAO-X299) | | i9-7980XE + Radeon VII / HAO 构建 macOS 27 Golden Gate（实验） |
 | Asus ROG STRIX X299-E GAMING   | [链接](https://github.com/Fansaly/X299-STRIX-macOS)          |          | INTEL® CORE™ i7-7800X<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | ASUS Pro WS C621-64L SAGE | [链接](https://github.com/ENDlezZenith/Hackintosh-Epilogue-Mac-Pro-2019) | | Intel Xeon W-3275M + 2 * AMD Radeon Pro VII交火支持 |
 | Asus合集 | [链接](https://github.com/Baio1977/EFI-Varie-Hackintosh/tree/main/EFI%20Desktop/ASUS) | |  |
@@ -2026,6 +2034,7 @@ Intel Arc 独立显卡（DG2/Battlemage）在 macOS 下的 Metal 驱动方案。
 | 项目 | 链接 | 支持显卡 | 备注 |
 | --- | --- | --- | --- |
 | intel-gpu-macos-driver | [yusufklncc](https://github.com/yusufklncc/intel-gpu-macos-driver) ★11 | **Arc B580**（8086:E20B）实测 / **B570**（E20C）0.1.4 起<br />Pro B60（E211）/ Pro B50（E212）下一版本<br />Pro B70（E223）需 boot-arg `-intelxe_allow_g31` | Linux `xe` 风格内核驱动 + Mesa ANV + Metal-on-Vulkan + VideoToolbox |
+| ArcXe | [ctytech](https://github.com/ctytech/arcxe) | Arc A 系列 DG2（A750/A770/A580/A380/A310 + 移动版） | 实验：A750 实机/虚拟机验证，需放宽 SIP + 关 AMFI 代码签名 |
 
 **技术栈：**
 
@@ -2243,6 +2252,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | RTL8814AU（USB） | [RTL8814Native](https://github.com/DrogaBox/RTL8814Native) | ⚠️ 实验性 | macOS 26，软件 AWDL 支持 AirDrop |
 | Realtek 通用（IO80211） | [AirPort-RTW](https://github.com/JoMei9019-real/AirPort-RTW) | ❌ | 原生 IO80211 驱动 |
 | RTLAirLink（RTL8xxx） | [xnpty](https://github.com/xnpty/RTLAirLink) | ✅ 实验性 | 首个 Realtek 原生 AirDrop / AWDL 实现 |
+| RTL8821CE 蓝牙（Tahoe） | [RealtekBluetoothFirmware](https://github.com/Yangcheng811/RealtekBluetoothFirmware-RTL8821C) | — | 13D3:3558 固件加载 kext |
 
 #### Atheros / Qualcomm
 
@@ -2251,6 +2261,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | AR946x / AR5Bxx 系列 | [SimpleATH](https://github.com/albertovillaosorno/SimpleATH) | ❌ | PCIe，实验性 |
 | WCN7850 / FastConnect 7800 | [qwz-macos](https://github.com/f0xeri/qwz-macos) | ❌ | OpenBSD 移植 |
 | WCN7850（WiFi+BT+AirDrop） | [WCN7850-macOS](https://github.com/Marc051297/WCN7850-macOS) | ⚠️ 实验性 | AirportWCN7850 + BluetoothWCN7850，Tahoe |
+| WCN6855 / FastConnect 6900（QCNFA765） | [WCN6855-macOS](https://github.com/tianang051-art/WCN6855-macOS) | ✅ 实验性 | AirportWCN6855 + BluetoothWCN6855，原生 awdl0 / Tahoe |
 
 #### 其他
 
@@ -2282,6 +2293,9 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | Hackintosh-for-All-Computers | [yusufklncc](https://github.com/yusufklncc/Hackintosh-for-All-Computers) | macOS 镜像 + 通用 OpenCore EFI 合集 |
 | Hackintosh-Toolkit-CN | [WenQiangStudio](https://github.com/WenQiangStudio/Hackintosh-Toolkit-CN) | 黑苹果工具包：办公/游戏/全能本/服务器四类机型完整教程（OpCore-Simplify + gibMacOS） |
 | OpCore-OneClick | [redpersongpt](https://github.com/redpersongpt/OpCore-OneClick) | 一键为兼容的笔记本/PC 生成 OpenCore Hackintosh |
+| OpCore-Simplify | [lzhoang2801](https://github.com/lzhoang2801/OpCore-Simplify) | 按硬件自动生成 OpenCore EFI（★7.9k） |
+| OCAuxiliaryTools | [minhnhan-tran](https://github.com/minhnhan-tran/OCAuxiliaryTools) | config.plist 编辑器（Qt）+ EFI Builder / SIP 计算 |
+| macos-iso-builder | [LongQT-sea](https://github.com/LongQT-sea/macos-iso-builder) | GitHub Actions 直连 Apple 生成可启动安装 ISO/DMG（★3.4k） |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh Touch-ID 支持 |
 | S0ixStandby | [labrouss](https://github.com/labrouss/S0ixStandby) | kext：修现代待机 S0ix |
 | XHUB-Mapper | [5T33Z0](https://github.com/5T33Z0/XHUB-Mapper) | ACPI 方式 USB 端口映射 |

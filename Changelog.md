@@ -25,6 +25,21 @@
      - AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils
      - EgisTec 0570 指纹采集、Framework 13 Pro 文档
      - Hackintosh-cuda（GeekAudio：Intel x86-64 macOS 上用 NVIDIA 跑 llama.cpp 本地推理，CUDA 兼容库 + NVK；RTX 3080 / 4060 Ti 正式支持，5080 / 5060 预览）
+   - 新增机型（笔记本，第二批）：
+     - Lenovo Legion 5 Pro 2025（Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 / OC 实验版，WTLWireless + NullMoth 均为临时构建）
+     - Lenovo Yoga Slim 6 14IRH8（i7-13700H / Iris Xe 8086:A7A0 / WhateverXe + WhateverXe Graphics 0.4.0 / 1920x1200 OLED 内屏可用 / Tahoe 26.7.2）
+     - LG gram Style 16 16Z90RS（i5-1340P / Iris Xe / Sequoia 15.8.2 / OC 1.0.8）
+     - Acer Swift 5 SF514-53T（i7-8565U / UHD 620 / AC 9560 / Sequoia 15.8.3 / OC 1.0.9 DEBUG，带启动文件校验和与回滚指南）
+   - 新增台式机（第二批）：
+     - ASUS WS X299 SAGE/10G + i9-7980XE + Radeon VII（基于 HAO 自建 macOS 27.2.1 Golden Gate 26B131，Finder/Dock/控制中心可用，Metal 3）
+   - 新增驱动 & 工具（第二批）：
+     - ArcXe（ctytech：Intel Arc A 系列 DG2 A750/A770/A580/A380/A310 + 移动版，Linux xe 逻辑 + Mesa Vulkan + Metal 层；A750 实机/VM 验证，需放宽 SIP + 关 AMFI）
+     - WCN6855-macOS（tianang051-art：Qualcomm FastConnect 6900 / QCNFA765，AirportWCN6855 + BluetoothWCN6855，原生 awdl0 AirDrop / Tahoe）
+     - RealtekBluetoothFirmware-RTL8821C（Yangcheng811：RTL8821CE 13D3:3558 蓝牙固件加载 kext）
+     - OpCore-Simplify（lzhoang2801 / 按硬件自动生成 OpenCore EFI）
+     - OCAuxiliaryTools（minhnhan-tran / config.plist 编辑器 + EFI Builder）
+     - macos-iso-builder（LongQT-sea / GitHub Actions 直连 Apple 生成安装 ISO/DMG）
+     - RockJesus/rockjesus（Alienware 黑苹果主页补链）
 
 - 2026年 12月 4日
    - 新增机型（笔记本，第二批）：
