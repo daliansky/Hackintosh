@@ -1,4 +1,30 @@
 ## 更新日志：
+- 2026年 12月 5日
+   - 新增机型（笔记本）：
+     - Redmi G 2020（i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows 双系统）
+     - ASUS Vivobook Pro 14X OLED M7400QC（Ryzen 7 5800H / NootedRed / OLED 亮度 AUX 修复 + 键盘背光 SSDT / Sequoia 15.8.1）
+     - Unowhy Y13（Celeron N4120 / UHD 600 / GeminiLake 显卡加速 / Mojave）
+     - Lenovo IdeaPad 330-15ARR（Ryzen 5 2500U / Vega 8 / NootedRed / Tahoe Recovery）
+     - HP OMEN 16-ap1xxx 8f06（Ryzen 9 9955HX + RTX 5070 / 自研 ACP6x 麦克风 / Tahoe 26.7.3）
+   - 补充链接：
+     - ThinkPad T490（SanketRohilla / OC 1.0.9 / Sonoma+Sequoia+Tahoe）
+     - ThinkPad T14 Gen 2（BrunoBBS / i7-1185G7 / 4K 120Hz HBR3 补丁）
+     - Dell Latitude 7430 2-in-1（FarelRA / Iris Xe 46A8 / Tahoe Recovery）
+     - Morefine S500+（5825U 版 / AX200）
+   - 新增机型（台式机）：
+     - Gigabyte B850 AORUS ELITE WIFI7 ICE + 9950X（Tahoe / MacPro7,1 / OC 1.0.8）
+     - ASUS ROG MAXIMUS Z790 HERO + 14600KF + RX 6900 XT（伪 W6900X / TB4 / Tahoe 26.7.3）
+     - Ryzen 7 7500F + B650M-P
+     - Dell OptiPlex 5050 Micro（OC 1.0.9 / macOS 14.7.5~26.x）
+   - 新增驱动 & 工具：
+     - PolarisPro（exo273，Polaris gfx803 的 Rust Metal 驱动）
+     - Radeon 890M Strix Point 驱动栈（thanhnndev）
+     - XeGuC（GuC 70 固件 + SLPC 调频）、Gemini Lake 显卡 kext
+     - gputemp（RTX 50 系笔记本温度）、SidecarFix-NV（有线 Sidecar）、Sidecar x264 补丁
+     - ACP6x PDM 麦克风、BtRpaFix、s5usbkill
+     - AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils
+     - EgisTec 0570 指纹采集、Framework 13 Pro 文档
+
 - 2026年 12月 4日
    - 新增机型（笔记本，第二批）：
      - Asus Vivobook 15 X1504ZA（i5-1235U / Iris Xe 1536MB / Tahoe 26.7.2 + Sequoia + Sonoma / OC 1.0.8）

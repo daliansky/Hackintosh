@@ -10,7 +10,14 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月4日
+更新日期：2026年12月5日
+
+- 新增机型（笔记本）：Redmi G 2020 (i5-10200H + GTX 1650 / Sequoia)、ASUS Vivobook Pro 14X OLED M7400QC (5800H / OLED 亮度+键盘背光修复)、Unowhy Y13 (N4120 / GeminiLake 加速 / Mojave)、Lenovo IdeaPad 330-15ARR (Ryzen 5 2500U / NootedRed / Tahoe Recovery)、HP OMEN 8f06 (9955HX + RTX 5070 / Tahoe 26.7.3)
+- 补充链接：ThinkPad T490 (SanketRohilla OC 1.0.9)、ThinkPad T14 G2 (BrunoBBS / 4K120 HBR3)、Dell Latitude 7430 2-in-1 (FarelRA)、Morefine S500+ (5825U)
+- 新增台式机：Gigabyte B850 AORUS ELITE WIFI7 ICE + 9950X (Tahoe)、ASUS ROG MAXIMUS Z790 HERO + 14600KF + RX 6900 XT、Ryzen 7 7500F + B650M-P、Dell OptiPlex 5050 Micro (OC 1.0.9)
+- 新增驱动 & 工具：PolarisPro (Polaris gfx803 Rust 驱动)、Radeon 890M Strix Point 驱动栈、XeGuC、Gemini Lake 显卡 kext、gputemp (RTX 50 温度)、SidecarFix-NV、ACP6x PDM 麦克风、BtRpaFix、s5usbkill、Sidecar x264 补丁、AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils、EgisTec 0570 指纹、Framework 13 Pro 文档
+- 以下为 12月4日 更新
+
 
 - 新增机型：Razer Blade 16 2023 (i9-13950HX + RTX 4090 / Tahoe)、Asus TUF F15 FX507ZC4 (i7-12700H / Sequoia)、Asus TUF F15 FX506LHB (i5-10300H / Tahoe)、MSI GF63 Thin 9RCX (Tahoe)、Asus TUF FX504 (i7-8750H / Tahoe)、Acer Nitro V15 (RTX 4050 + NullMoth / AMD)、Hasee 战神 K670D (i5-9500 / Tahoe 测试)、Lenovo Lecoo N155A (Ryzen 7 H 255 / 780M / Tahoe)、Intel NUC13VYKi5 (i5-1340P / Tahoe)、Panasonic Let's Note CF-SV9 (CFLCdClkFix / Ventura)、Kodlix GD70 (i7-12650H / Tahoe 实验)、Asus ROG Flow X13 2023 (Ryzen / Sequoia+Tahoe)
 - 补充链接：ThinkPad X1 Carbon Gen 6（rattawat007 OC / Monterey 公共版）
@@ -21,16 +28,6 @@
 
 
 - 新增机型：Asus ROG Zephyrus G14 2021 GA401QM（5800HS + RTX 3060 / Tahoe）
-- 以下为 12月2日 更新
-
-
-- 新增工具：ocboot EFI 合集（40+ 品牌/系列仓库）
-- 以下为 12月2日 更新
-
-
-- 新增机型（小米）：RedmiBook Pro 14 2024 (125H)、RedmiBook 16 2024 TM2305 (i5-13500H)
-- 新增 AMD Radeon 参考：天钡 G-FLIP (8945HS / 780M / nullarc)
-- 补充链接：Intel NUC8 BEH/BEK (+HaloRage)
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
 
@@ -342,6 +339,7 @@
 | Asus TUF Gaming F15 FX507VV | [链接](https://github.com/leoxu0507-glitch/asus-fx507vv-tahoe-hackintosh) | | i7-13700H / RTX 4060 Metal 3 / AX201 / Tahoe（归档） |
 | ASUS ROG Zephyrus G14 GA402XV (2023) | [链接](https://github.com/LLYSZY/GA402XV-Hackintosh-Sequoia) | [链接](https://github.com/LLYSZY/GA402XV-Hackintosh-Sequoia/blob/main/README.md) | Ryzen 9 7940HS / RTX 4060 NullMoth 2.9 / Sequoia 15.8.1 |
 | ASUS Vivobook M3401QA（无畏Pro14） | [链接](https://github.com/islingyaoa/ASUS-M3401QA-Hackintosh-5800) | | Ryzen 7 5800H / Vega 8 / AX210 / 2880x1800 90Hz OLED / Tahoe |
+| ASUS Vivobook Pro 14X OLED M7400QC | [链接](https://github.com/s17765152890-gif/asus-m7400qc-oled-brightness-case) | | Ryzen 7 5800H / NootedRed / OLED 亮度 AUX 修复 + 键盘背光 SSDT / Sequoia 15.8.1 |
 
 ### DELL 戴尔
 
@@ -874,9 +872,9 @@
 | ThinkPad T480                      | [链接](https://github.com/rhkjyn/T480-Hackintosh-FULL) [链接](https://github.com/EETagent/T480-OpenCore-Hackintosh) |                                                              | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) [链接](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[链接](https://github.com/bdragonh/T480S-BIGSUR-EFI) | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) <br /> | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | ThinkPad T480s<br />网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
-| ThinkPad T490                      | [链接](https://github.com/yusifsalam/t490-macos) [链接](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) |                                                              | Sonoma ~ Tahoe |
+| ThinkPad T490                      | [链接](https://github.com/yusifsalam/t490-macos) [链接](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) [链接](https://github.com/SanketRohilla/ThinkPad-T490-Hackintosh) |                                                              | Sonoma ~ Tahoe |
 | ThinkPad X13 | [链接](https://github.com/lieInYourCloset/Thinkpad-X13-Hackintosh) | | i5-10210U / OpenCore |
-| ThinkPad T14 G2 (Intel) | [链接](https://github.com/itzfurizugg/T14G2-Intel-EFI) | | OpenCore / OpCore-Simplify |
+| ThinkPad T14 G2 (Intel) | [链接](https://github.com/itzfurizugg/T14G2-Intel-EFI) [链接](https://github.com/BrunoBBS/thinkpad-T14-Gen2-hackintosh) | | OpenCore / OpCore-Simplify |
 | ThinkPad T14 Gen 1 | [链接](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) | | i7-10510U / UHD 620 / Sequoia 15.8.3 |
 | ThinkPad T14 Gen 4 (Intel 13th) | [链接](https://github.com/chxnathanaels/T14g4-hackintosh) | | i7-1355U / Iris Xe / Tahoe 26.7.1 |
 | ThinkPad X380 Yoga | [链接](https://github.com/kotakbiasa/ThinkPad-X380-Yoga-Hackintosh) | | OpenCore |
@@ -1090,7 +1088,7 @@
 | Samsung Book 11th (i3-1115G4) | [链接](https://github.com/cost-12/Hackintosh-Samsung-Book-INTEL-CORE-I3-1115G4-11TH) | | OpenCore EFI |
 | Motorola MotoBook 60 Pro | [链接](https://github.com/sortedcord/MotoBook60Pro-Hackintosh-EFI) | | Core Ultra 5 225H (Arrow Lake-H) |
 | Motorola MotoBook 60 (GT215) | [链接](https://github.com/Oppraty/MotoBook-60-Pro-GT215-Hackintosh) | | Core 5 220H (Arrow Lake-H) |
-| Dell Latitude 7430 | [链接](https://github.com/iqsanfm/Dell-Latitude-7430-Hackintosh) | | i7-1265U / Iris Xe / Tahoe 26.7.1 |
+| Dell Latitude 7430 | [链接](https://github.com/iqsanfm/Dell-Latitude-7430-Hackintosh) [链接](https://github.com/FarelRA/7430-hackintosh) | | i7-1265U / Iris Xe / Tahoe 26.7.1 |
 | Dell Latitude 7280 | [链接](https://github.com/amane1234/Latitude-7280-EFI-opencore) | | i5-8250U / UHD 630 / OpenCore |
 | Acer Aspire 7 A715-59G | [链接](https://github.com/ZarXD/Acer-Aspire-7-A715-59G-Hackintosh-EFI) | | i5-13420H / Iris Xe + RTX 4050 |
 | Lenovo ThinkBook 16p 2025 G6 ADR | [链接](https://github.com/Yangcheng811/ThinkBook-16p-2025-G6-ADR-Hackintosh) | | Ryzen 9 8945HX + RTX 5060 + MT7925 |
@@ -1170,6 +1168,7 @@
 | Redmibook 14 XMA1901-AI | [链接](https://github.com/THLIVSQAZ/Redmibook14-XMA1901-AI-OpenCore) |            | i5-8250u|
 | 小米RedmiBook16      | [链接](https://github.com/XingKong746/RedmiBook16_I5-1035G1_Hackintosh)                                                                 |                                                                                                             | `i5-1035G1`、`i7-1065G7`也支持RedmiBook14II(因为配置一样)                                                    |
 | 小米 RedmiBook 16 2024 (TM2305) | [链接](https://github.com/Mou7s/RedmiBook-16-2024-Hackintosh-EFI) | | i5-13500H / Iris Xe Metal 2 / OpenCore 1.0.8 |
+| Redmi G 2020 | [链接](https://github.com/HarmonyHI/RedmiG2020-Hackintosh) | | i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows 双系统 |
 | RedmiBook Pro 15S 2021 (XMA2007-BJ) | [链接](https://github.com/cssn12333/RedmiBook-Pro-15S-2021-Hackintosh) | | Ryzen 5 5600H / RTL8852AE / NootedRed 1.2.4 / Sequoia 15.7.5 |
 | RedmiBook Pro 14 2022 锐龙版 (6800H) | [链接](https://github.com/wzh4869/RedmiBook-Pro14-2022-Ryzen-Hackintosh) | | 680M Metal / 120Hz 内屏 / Tahoe 26.7.2 |
 | Redmi Book Pro 15 2023 | [链接](https://github.com/Yiozolm/EFI) | | nullarc 原生模式 |
@@ -1252,6 +1251,7 @@
 | Google Pixelbook Go | [链接](https://github.com/FangHaoLin-daxia/PixelbookGo-Hackintosh) | | coreboot / EFI14-26 需 OCLP-Mod 修 Wi-Fi |
 | Panasonic Let's Note CF-SV1 | [链接](https://github.com/Audrey-cn/sv1-hackintosh) | | i5-1135G7 / Iris Xe 80EU / WhateverXe / Tahoe 26 |
 | Microsoft Surface Laptop 4 | [链接](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Windows 下制作引导，Tahoe / S0ix 补丁 |
+| Unowhy Y13 | [链接](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake 加速 / Mojave |
 
 
 #### NVIDIA 机型（笔记本）
@@ -1269,7 +1269,7 @@
 | Acer Nitro V15 | [ravaloot](https://github.com/ravaloot/Acer-Nitro-V15-Hackintosh) | RTX 4050 | AMD Ryzen / NullMoth 2.5.4 + NMIntelFB / Metal |
 | Razer Blade 16 (2023) | [widmonstertony](https://github.com/widmonstertony/Razer-Blade-16-Hackintosh) | RTX 4090 Laptop | i9-13950HX / macOS Tahoe 26.7.1 |
 | ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) | RTX 3060 | 幻16 / Sequoia |
-| OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) | RTX 5060 | Ryzen 9 9955HX / Tahoe |
+| OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) [Game-5040](https://github.com/Game-5040/hackintosh-hp-8f06-macos26) | RTX 5060 / 5070 | Ryzen 9 9955HX / Tahoe |
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
 | Dell G15 5530 | [rodgod-rr](https://github.com/rodgod-rr/Dell-G15-5530-Hackintosh) | RTX 4050 | i5-13450HX / Tahoe |
 | Dell G15 5511 | [Wetgoto](https://github.com/Wetgoto/Dell-G15-5511-macOS-15-EFI) | RTX 3060 | i7-11800H / Sequoia |
@@ -1402,6 +1402,8 @@
 | MSI MPG X570 GAMING PLUS           | [链接](https://github.com/SuperY/OpenCore-EFI-for-MSI-MPG-X570-Gaming-Plus) |                                                              |                                                              |
 | Asus ROG Strix B450-F Gaming       | [链接](https://github.com/Desousak/macOS-strix-b450F)        |                                                              |                                                              |
 | MS-iCraft B550M WIFI               | [链接](https://github.com/wuwuwu223/Hackintosh-Opencore-MS-iCraft-B550M-WIFI-EFI) |                                                              |                                                              |
+| Gigabyte B850 AORUS ELITE WIFI7 ICE + 9950X | [链接](https://github.com/geminigpt2-netizen/Gigabyte-aorus-B850-ryzen-9950x-hackintosh-efi) | | macOS Tahoe / MacPro7,1 / OC 1.0.8 |
+| Ryzen 7 7500F + B650M-P | [链接](https://github.com/YiHoooong/7500F-b650m-p-Hackintosh) | | OpenCore EFI |
 
 
 ## INTEL CPU 系列
@@ -1460,6 +1462,7 @@
 | Asus B85MG | [链接](https://github.com/samleong123/i5-4570-B85MG-HD4600-BigSur-Opencore-EFI) | | i5-4570 |
 | Asus P8H61-M LX3 | [链接](https://github.com/thincen/H61-i3-3220-GTX650-EFI) | |  |
 | Asus P8P67 EVO | [链接](https://github.com/Qraxin/Asus-P8P67-OpenCore-EFI) | | i7-2600k |
+| ASUS ROG MAXIMUS Z790 HERO + 14600KF | [链接](https://github.com/ARMINCHEN789/ASUS-ROG-MAXIMUS-Z790-HERO-OpenCore-Hackintosh) | | RX 6900 XT (伪 W6900X) / TB4 / Tahoe 26.7.3 |
 | ASUS Chromebox CN62            | [链接](https://github.com/waldoxhm/asus-chromebox-cn62-guado-hackintosh) |          |                                                              |
 | ASUS B250M                     | [链接](https://github.com/zsyshuyang/Hackintosh-EFI-For-ASUS-B250M-PLUS-i5-7500-RX580) [链接](https://github.com/laijingwei/CLOVER-EFI) |          |                                                              |
 | ASUS PRIME B250M-K | [链接](https://github.com/amervelic/efi-b250m-k) | | |
@@ -1554,6 +1557,7 @@
 | Dell Optiplex 5040                         | [链接](https://github.com/PeckishLeopard/OPTIPLEX-5040-Catalina-Big-Sur-EFI) |                                                              |                                                              |
 | Dell Optiplex 5060MFF                      | [链接](https://github.com/uouuou/OpenCore_DELL_5060MFF_EFI)  |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)      |
 | Dell Optiplex 5070mff                      | [链接](https://github.com/WingLim/Dell-Optiplex-5070mff-Hackintosh) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)<br />MicFix:[链接](https://github.com/WingLim/MicFix) |
+| Dell OptiPlex 5050 Micro | [链接](https://github.com/5T33Z0/Dell-Optiplex-5050-Micro-OpenCore) | | OC 1.0.9 / macOS 14.7.5~26.x |
 | Dell Optiplex 7010                         | [链接](https://github.com/Abbasm234/Dell_Optiplex_7010_Opencore0.6.5_EFI) [链接](https://github.com/karam-araby/dell-optiplex-7010-bigsur-EFI-Open-Core-0.6.6) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)      |
 | Dell Optiplex 7020 SFF/MT                  | [链接](https://github.com/zearp/OptiHack)                    |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)      |
 | Dell OptiPlex 7040                         | [链接](https://github.com/optiplex-osx/Dell-OptiPlex-7040-Clover-EFI) [链接](https://github.com/monaive/DELL-OptiPlex-7040-Clover) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com)      |
@@ -1854,7 +1858,7 @@
 | T8 Plus (Intel N100) 迷你主机 | [链接](https://github.com/udonsari0101/t8plus-n100-hackintosh) | | Intel N100 / Sonoma |
 | DQ77KB                       | [链接](https://github.com/siwilizhao/DQ77KB-I7-3770S-Hackintosh) |                                                          |                                                              |
 | morefine S500                | [链接](https://github.com/daliansky/morefine-S500-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z3](https://hackintosher.taobao.com) |
-| morefine S500+ (5900HX) | [链接](https://github.com/xinzhangsw/MoreFine-S500Plus-5900HX-Hackintosh-OpenCore) | | Ryzen 9 5900HX / Sequoia |
+| morefine S500+ (5900HX / 5825U) | [链接](https://github.com/xinzhangsw/MoreFine-S500Plus-5900HX-Hackintosh-OpenCore) [链接](https://github.com/AfterYuWei/Morefine-S500-Hackintosh) | | Ryzen 9 5900HX / Sequoia；Ryzen 7 5825U / Tahoe |
 | **morefine M600s**           | [链接](https://github.com/daliansky/morefine-M600s-Hackintosh) | [链接](https://item.taobao.com/item.htm?id=659725057885) | 小兵长期维护机型<br />网卡推荐：[BCM94360Z3](https://hackintosher.taobao.com) |
 | TinyMonster ECO              | [链接](https://github.com/daliansky/TinyMonsterECO-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | TinyMonster PRO              | [链接](https://github.com/daliansky/TinyMonsterPro-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
@@ -1955,6 +1959,8 @@ Hackintosh 下 Intel 第 11-14 代（及之后）核显和 AMD RDNA3 iGPU 的驱
 | WhateverXe Graphics 24H232 | [WangHaoZhengMing](https://github.com/WangHaoZhengMing/WhateverXe-Graphics-24H232-Port) | Tahoe 24H232 | eDP handoff + 亮度修复 |
 | Iris Xe Driver Research | [wallali77666](https://github.com/wallali77666-cyber/iris-xe-macos-driver) | Tiger Lake Gen12 | IXFB/IXRM/Metal-on-Vulkan |
 | IrisXeMetal | [zep245](https://github.com/zep245/IrisXeMetal-Driver-macOS) | Tiger Lake Iris Xe (8086:9A49) | 开源 Metal 驱动，Tahoe |
+| Gemini Lake 显卡加速 | [3CatSpam](https://github.com/3CatSpam/macOS-Mojave-Gemini-Lake-Kext) | Gemini Lake (UHD 600/605) | Lilu 插件，Metal/OpenGL（Mojave） |
+| XeGuC | [rodgod-rr](https://github.com/rodgod-rr/XeGuC) | Intel Xe (GuC 固件) | Lilu 插件：加载 GuC 70 + SLPC 调频 |
 | WhateverGreen-IceLake-HDMIB | [miyatimusica](https://github.com/miyatimusica/WhateverGreen-IceLake-HDMIB) | Ice Lake LP (DDI B) | 开启 Ice Lake HDMI 输出 |
 | WTLLegionCpuPower | [watchthelight-labs](https://github.com/watchthelight-labs/WTLLegionCpuPower) | Arrow Lake (Core Ultra 200HX) | Lilu 插件：真实频率 / 功耗，解除 30W 限制 |
 | WTLLegionCbmrFix | [watchthelight-labs](https://github.com/watchthelight-labs/WTLLegionCbmrFix) | Legion 5 15IAX10 等 | OpenCore UEFI 驱动，修复 vm_page_validate_no_references 内核 panic |
@@ -2085,6 +2091,8 @@ Metal / WindowServer / OpenGL / OpenCL
 | nullarc | [luuumi-dev](https://github.com/luuumi-dev/nullarc) | 780M | Metal / WindowServer 120Hz / Vulkan |
 | RX 9070 RDNA4 | [RX4Darwin](https://github.com/RX4Darwin/AMDRadeonRDNA4.kext) | RX 9070/9070 XT | 实验性，Metal via paravirtual GPU |
 | RX 9070 / 9060 XT 驱动合集 | [ekremx25](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS) | RX 9070 / 9070 XT / 9060 XT (RDNA4) | kernel 驱动 + 分发工具 |
+| PolarisPro | [exo273](https://github.com/exo273/PolarisPro) | Polaris gfx803 (RX 470/480/570/580) | Rust 实现的 Metal 3/4 驱动（开发中） |
+| Radeon 890M (Strix Point) | [thanhnndev](https://github.com/thanhnndev/strix-890m-macos) | Radeon 890M (Strix Point) | 驱动栈 + 安装/验证文档 |
 | RX 7900 XT | [leolivm](https://github.com/leolivm/vermilion) | RX 7900 XT (RDNA3) | 高刷新率 / 多显示器 |
 | AMDGPU macOS | [lemonade-sdk](https://github.com/lemonade-sdk/mac_linuxgpu) | 全 AMD Radeon | Linux amdgpu 驱动移植 |
 | RedNavi（RX 7800 XT） | [Helemen7](https://github.com/Helemen7/RedNavi) | RDNA3 Navi 32（RX 7800 XT 首发） | 显示 / Vulkan (RADV) / Metal，研究原型 |
@@ -2130,6 +2138,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | ASUS ROG Zephyrus G14 2024 (GA403WM) | [链接](https://github.com/thanhndev/ga403wm-hackintosh) | | Ryzen AI 9 HX 370 / MT7925 | AMD xHCI USB 修复 |
 | MECHREVO 星耀14 (Ryzen AI 9 H 365) | [链接](https://github.com/Shrewdzl/MECHREVO-XingYao14-H365-macOS26-EFI) | | Ryzen AI 9 H 365 / Radeon 880M | macOS 26 |
 | Lenovo LOQ 15AHP10 | [链接](https://github.com/burugou05-wq/Lenovo-LOQ-15AHP10-Hackintosh) | | Ryzen 7 250 / RTX 5060 | Sequoia |
+| Lenovo IdeaPad 330-15ARR | [链接](https://github.com/Mithun-S-0071/Lenovo-330-15ARR-Hackintosh-Tahoe) | Ryzen 5 2500U | Vega 8 | NootedRed / Tahoe Recovery |
 | COLORFIRE B650M + 9900X + RX 7800 XT | [链接](https://github.com/KawaiiHachimi/B650M-9900X-7800XT-hackintosh) | | Ryzen 9 9900X / RX 7800 XT (Navi 32) | Tahoe 26.7.x |
 
 
@@ -2157,6 +2166,8 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | RTXDarwin | [OneDeadMachine-Dev](https://github.com/OneDeadMachine-Dev/RTXDarwin) | RTX 3060 开源驱动研究（Tahoe） |
 | NVDAAL Driver | [gabrielmaialva33](https://github.com/gabrielmaialva33/NVDAAL-Driver) | RTX 40 系计算驱动（AI/ML） |
 | nv-uefi-unlocker | [physicsdolphin](https://github.com/physicsdolphin/nv-uefi-unlocker) ★3112 | UEFI pre-driver：解锁 NVIDIA GPU（Win/Linux/Hackintosh） |
+| gputemp-macos | [Game-5040](https://github.com/Game-5040/gputemp-macos) | 读取 Blackwell（RTX 50 系）笔记本 GPU 温度 |
+| SidecarFix-NV | [KSLengYu](https://github.com/KSLengYu/SidecarFix-NV) | NullMoth 驱动下开启有线 Sidecar |
 | SMCNvidiaGPU | [zzzyy678](https://github.com/zzzyy678/SMCNvidiaGPU) | VirtualSMC 插件：NVIDIA 温度/功耗传感器 |
 | Mirra | [eiyuumiru](https://github.com/eiyuumiru/Mirra) | Hackintosh 上的 iPhone 镜像原生客户端 |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh 上的 Touch-ID 支持（客户端） |
@@ -2245,6 +2256,18 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | 芯片/项目 | 链接 | 备注 |
 | --- | --- | --- |
 | 小米 8265 AWDL 修复 | [baggioyfan](https://github.com/baggioyfan/xiaomi-mi-air-13.3-2017-airportitlwm-awdl) | Intel 8265 AirportItlwm + AWDL |
+| AhCheck | [usernocta](https://github.com/usernocta/AhCheck) | 原生 Hackintosh 诊断/修复工具：kext 检查 |
+| awdl-monitor | [Harshshah6](https://github.com/Harshshah6/awdl-monitor) | 监控 awdl0 / AirDrop / Continuity |
+| TCC-Access | [RizkiIqbal02](https://github.com/RizkiIqbal02/TCC-Access) | AMFI 关闭时的 TCC 权限 GUI 管理 |
+| fakedAMFI | [awesomenull-dev](https://github.com/awesomenull-dev/fakedAMFI) | 无 AMFI 时让 TCC 正常工作 |
+| HackintARM | [HackSucks](https://github.com/HackSucks/HackintARM) | ARM64 Hackintosh |
+| ryzenstatus-utils | [DrogaBox](https://github.com/DrogaBox/ryzenstatus-utils) | 菜单栏 Ryzen 状态 + 灵动岛 |
+| EgisTec 0570 指纹采集 | [huangjie2023](https://github.com/huangjie2023/egis0570-macos) | EgisTec 1c7a:0570 指纹采集工具 |
+| ACP6x PDM 麦克风 | [Game-5040](https://github.com/Game-5040/acp6x-pdm-macos) | AMD ACP6x 数字麦克风 kext + HAL 插件 |
+| Sidecar x264 补丁 | [batqwq](https://github.com/batqwq/hackintosh-sidecar-x264) | 无线 Sidecar 的 libx264 用户态补丁 |
+| s5usbkill | [Game-5040](https://github.com/Game-5040/s5usbkill-macos) | 关机后 USB 又上电的 kext 修复 |
+| BtRpaFix | [KSLengYu](https://github.com/KSLengYu/BtRpaFix-kext) | 修 Apple Watch BLE RPA / PHY（非 Apple 蓝牙） |
+| Framework 13 Pro 文档 | [lems-hardware](https://github.com/lems-hardware/lhl-hackintosh-docs) | Framework 13 Pro 黑苹果记录 |
 | AX210 PCIe 全版本 | [perez987](https://github.com/perez987/Intel-AX210-on-Sonoma-Sequoia-Tahoe) | 无需 OCLP |
 | OCLP 博通 + Intel 混合 | [kgp-macPro](https://github.com/kgp-macPro/OCLP-CustoMac) | 现代 WiFi 支持 |
 | 隔空接力诊断工具 | [IAmLegionVaal](https://github.com/IAmLegionVaal/macOS-Bluetooth-AirDrop-and-Continuity-Troubleshooter) | 排障工具 |
