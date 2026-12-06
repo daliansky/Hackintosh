@@ -10,7 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月5日
+更新日期：2026年12月6日
+
+- 补充链接：ThinkPad X1 Carbon Gen 8 (liqili / Ventura 13.7.8 / OC 1.0.7)、ThinkPad T14 Gen 1 (MultimediaLucario / Sequoia / OC 1.0.8)、Panasonic Let's Note CF-SV9 (Jerrytyhuang / Sequoia 15.8.3 / AX201)
+- 新增台式机：华南 X79 + Xeon E5-2670 v2 + RX 580 (Drovosek01 / Monterey 12.6.1)
+- 新增驱动 & 工具：tauri-silicon-driver (NullMoth 部署层)、Armito (跨架构翻译)、Champollion (反向 Rosetta)、cross-metal-to-nvk、OC Theme Studio、OpenCore_Patch_Build、OCLP4Hackintosh、HP ProBook/EliteBook 包生成器
+- 修正链接：ASUS ROG Zephyrus G14 2024 GA403WM 仓库迁址（thanhndev → thanhnndev）；Hackintool 改指 benbaker76 新地址
+- 以下为 12月5日 更新
 
 - 新增机型（笔记本）：Redmi G 2020 (i5-10200H + GTX 1650 / Sequoia)、ASUS Vivobook Pro 14X OLED M7400QC (5800H / OLED 亮度+键盘背光修复)、Unowhy Y13 (N4120 / GeminiLake 加速 / Mojave)、Lenovo IdeaPad 330-15ARR (Ryzen 5 2500U / NootedRed / Tahoe Recovery)、HP OMEN 8f06 (9955HX + RTX 5070 / Tahoe 26.7.3)
 - 补充链接：ThinkPad T490 (SanketRohilla OC 1.0.9)、ThinkPad T14 G2 (BrunoBBS / 4K120 HBR3)、Dell Latitude 7430 2-in-1 (FarelRA)、Morefine S500+ (5825U)
@@ -27,10 +33,6 @@
 - 新增机型（第二批）：Asus X1504ZA、Asus VivoBook X510URR / 16X K3605、Asus TUF FX507VV（归档）、Asus ROG Zephyrus G14 GA402XV 2023、Asus Vivobook M3401QA、Dell Latitude 5320、Dell Vostro 3420、HP ProBook 450 G7、Lenovo IdeaPad 3 15ITL6、ThinkPad X1 Carbon Gen 9 / Gen 11、Lenovo Y7000P IRH8、Lenovo LOQ 15IAX9、机械革命 Code01 Ver 2.0、RedmiBook Pro 15S 2021 / Pro 14 2022 / Pro 15 2023、H3C MegaBook 14 (Lunar Lake)、Google Pixelbook Go、Panasonic CF-SV1、Surface Laptop 4、Chuwi AuBox、Beelink SER5 5600H
 - 新增台式机：七彩虹 CVN B450M GAMING + 3500X + RTX 2080 Ti、QNCT、MSI MAG Infinite S3 14th、Lenovo P330、Lenovo S510
 - 新增驱动 & 工具：RX 9070 / 9060 XT 驱动合集 (ekremx25)、IrisXeMetal (zep245)、SMCNvidiaGPU、Mirra、RTLAirLink (Realtek 原生 AirDrop)、S0ixStandby、XHUB-Mapper、VPXFixUp、YT6801 网卡驱动
-- 以下为 12月3日 更新
-
-
-- 新增机型：Asus ROG Zephyrus G14 2021 GA401QM（5800HS + RTX 3060 / Tahoe）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
 
@@ -707,7 +709,7 @@
 | HP-ProDesk-400-G5-SFF | [链接](https://github.com/Sanqing678/HP-ProDesk-400-G5-SFF-Hackintosh) |  | OpenCore | i3-8100 | Intel UHD Graphics |
 | HP-Elite-X2-1012-G2 | [链接](https://github.com/Sanqing678/HP-Elite-X2-1012-G2-Hackintosh) |  | OpenCore | i5-7200U | Intel HD Graphics |
 | PANASONIC-CFLV8-1T | [链接](https://github.com/Sanqing678/PANASONIC-CFLV8-1T-Hackintosh) |  | OpenCore | i5-8365U | Intel UHD Graphics |
-| Panasonic Let's Note CF-SV9 | [链接](https://github.com/BA4RQZ/Panasonic-CF-SV9-Hackintosh-EFI) | | Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / 冷启动 675MHz HDMI + 原生 VGA/CRT 修复 |
+| Panasonic Let's Note CF-SV9 | [链接](https://github.com/BA4RQZ/Panasonic-CF-SV9-Hackintosh-EFI) [链接](https://github.com/Jerrytyhuang/panasonic-cfsv9-hackintosh) | | Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / 冷启动 675MHz HDMI + 原生 VGA/CRT 修复<br />Jerrytyhuang：Sequoia 15.8.3 / AX201 / 离线安装包 |
 | Ideapad-330 for-Tahoe | [链接](https://github.com/lucmsilva651/Ideapad-330-Hackintosh-EFI-for-Tahoe) |  |  |
 | ryzen-7-5700u | [链接](https://github.com/pietrovieira/hackintosh-ryzen-7-5700u-opencore-efi) |  | OpenCore | Ryzen 7 5700U | AMD Radeon Radeon Vega |
 | HP-DV6 | [链接](https://github.com/hackintosh-user/HP-DV6-EFI) |  | OpenCore |
@@ -879,7 +881,7 @@
 | ThinkPad T490                      | [链接](https://github.com/yusifsalam/t490-macos) [链接](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) [链接](https://github.com/SanketRohilla/ThinkPad-T490-Hackintosh) |                                                              | Sonoma ~ Tahoe |
 | ThinkPad X13 | [链接](https://github.com/lieInYourCloset/Thinkpad-X13-Hackintosh) | | i5-10210U / OpenCore |
 | ThinkPad T14 G2 (Intel) | [链接](https://github.com/itzfurizugg/T14G2-Intel-EFI) [链接](https://github.com/BrunoBBS/thinkpad-T14-Gen2-hackintosh) | | OpenCore / OpCore-Simplify |
-| ThinkPad T14 Gen 1 | [链接](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) | | i7-10510U / UHD 620 / Sequoia 15.8.3 |
+| ThinkPad T14 Gen 1 | [链接](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) [链接](https://github.com/MultimediaLucario/Lenovo-ThinkPad-T14-Gen-1-Intel) | | i7-10510U / UHD 620 / Sequoia 15.8.3 / OC 1.0.8 |
 | ThinkPad T14 Gen 4 (Intel 13th) | [链接](https://github.com/chxnathanaels/T14g4-hackintosh) | | i7-1355U / Iris Xe / Tahoe 26.7.1 |
 | ThinkPad X380 Yoga | [链接](https://github.com/kotakbiasa/ThinkPad-X380-Yoga-Hackintosh) | | OpenCore |
 | ThinkPad E16 Gen 3 | [链接](https://github.com/keenerdavid18/thinkpad-e16-gen3-hackintosh) | | Core 7 240H / Iris Xe (NootedGreen) / Tahoe |
@@ -920,7 +922,7 @@
 | ThinkPad X1 Extreme                | [链接](https://github.com/Errrneist/Hackintosh-Thinkpad-X1-Extreme) [链接](https://github.com/zysuper/Thinkpad-X1-extreme-EFI) | [链接](https://www.tonymacx86.com/threads/macos-10-14-0-thinkpad-x1-extreme-igpu-issue.263916/) | 如果没猜错，这货就是 x1 隐士，<br />好几个人问过，这下省事了 |
 | ThinkPad X1C 6th                   | [链接](https://github.com/tylernguyen/x1c6-hackintosh)       | [链接](https://github.com/tylernguyen/x1c6-hackintosh/blob/master/README.md) | ThinkPad X1c 6th                                             |
 | Thinkpad X1 Carbon Gen 7           | [链接](https://github.com/aidanchandra/x1c7-hackintosh)      |                                                              |                                                              |
-| Thinkpad X1 Carbon Gen 8           | [链接](https://github.com/gammons/laptop-hackintosh-efi)     |                                                              |                                                              |
+| Thinkpad X1 Carbon Gen 8           | [链接](https://github.com/gammons/laptop-hackintosh-efi) [链接](https://github.com/liqili/Hackintosh-Thinkpad-EFI-X1C8)     |                                                              | liqili：Ventura 13.7.8 / AX201 / OC 1.0.7 |
 | ThinkPad X13                     | [链接](https://github.com/shuai132/ThinkPad-X13-EFI)                                                                                                                                                                                                                                                                                |                                                                                                                                                               | i5-10210u                                                                         |
 | ThinkPad X220                      | [链接](https://github.com/b-ggs/x220-hackintosh)             | [链接](https://github.com/b-ggs/x220-hackintosh/blob/master/README.md) | 支持 10.14+                                                  |
 | ThinkPad X220                      | [链接](https://github.com/laris/Hackintosh-ThinkPad-X220-MacOS) |                                                              | ThinkPad-X220                                                |
@@ -1912,6 +1914,7 @@
 | 华南X99TF | [链接](https://github.com/KGDJudy/HUANNA-X99TF-OC-9.1-EFI) | | |
 | 华南B85-ITX 黑苹果                 | [链接](https://github.com/Mustang-Sun/HUANANZHI-B85-ITX-Hackintosh) |                                                              | i5-4690+16G、无独显、未安装wifi，声卡正常  |
 | Ant Country X79 Basic            | [链接](https://github.com/m1qnet/X79-Hackintosh-Catalina)    |                                                              |                  |
+| 华南 X79 + E5-2670 v2 (Ivy Bridge-EP) | [链接](https://github.com/Drovosek01/hackintosh-x79-ivy-bridge-opencore) | [链接](https://github.com/Drovosek01/hackintosh-x79-ivy-bridge-opencore/blob/master/english-version.md) | Xeon E5-2670 v2 + RX 580 / Monterey 12.6.1 |
 | Supermicro x8dai                 |                                                              |                                                              | Xeon x5680       |
 | X79 E5-2696-v2                   | [链接](https://github.com/cmd2001/X79-E5-2696-v2-R9-Nano-Clover-EFI) |                                                              | R9 Nano          |
 | X79 X99                          | [链接](https://github.com/nguyenphucdev/OpenCore_X79_X99_Xeon_E5_2650v2) |                                                              |                  |
@@ -2144,7 +2147,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | MECHREVO 无界14 2023 (R7-7735H) | [zhengyun21](https://github.com/zhengyun21/MECHREVO-WUJIE-14-2023-R7-7735H-Hackintosh-OpenCore) | Ryzen 7 7735H / 680M | AX210 / Sequoia |
 | ThinkPad AMD | [ThinkDifferentInc](https://github.com/ThinkDifferentInc/ThinkPad-AMD) | Ryzen 全系 | 核显 | Tahoe 预烘焙 EFI |
 | 联想小新 Air 14 ARE 2020 | [链接](https://github.com/SilenceCheung/Lenovo-XiaoXin-Air-14-ARE-2020-Hackintosh) | | Ryzen 5 PRO 4650U / RTL8822CE | Sequoia Metal 3 |
-| ASUS ROG Zephyrus G14 2024 (GA403WM) | [链接](https://github.com/thanhndev/ga403wm-hackintosh) | | Ryzen AI 9 HX 370 / MT7925 | AMD xHCI USB 修复 |
+| ASUS ROG Zephyrus G14 2024 (GA403WM) | [链接](https://github.com/thanhnndev/ga403wm-hackintosh) | | Ryzen AI 9 HX 370 / MT7925 | AMD xHCI USB 修复 |
 | MECHREVO 星耀14 (Ryzen AI 9 H 365) | [链接](https://github.com/Shrewdzl/MECHREVO-XingYao14-H365-macOS26-EFI) | | Ryzen AI 9 H 365 / Radeon 880M | macOS 26 |
 | Lenovo LOQ 15AHP10 | [链接](https://github.com/burugou05-wq/Lenovo-LOQ-15AHP10-Hackintosh) | | Ryzen 7 250 / RTX 5060 | Sequoia |
 | Lenovo IdeaPad 330-15ARR | [链接](https://github.com/Mithun-S-0071/Lenovo-330-15ARR-Hackintosh-Tahoe) | Ryzen 5 2500U | Vega 8 | NootedRed / Tahoe Recovery |
@@ -2176,6 +2179,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | NVDAAL Driver | [gabrielmaialva33](https://github.com/gabrielmaialva33/NVDAAL-Driver) | RTX 40 系计算驱动（AI/ML） |
 | Hackintosh-cuda | [GeekAudio](https://github.com/GeekAudio/Hackintosh-cuda) | Intel x86-64 macOS 上用 NVIDIA 跑本地大模型：llama.cpp + CUDA 兼容库 + NVK（RTX 3080 / 4060 Ti / 5080 / 5060） |
 | nv-uefi-unlocker | [physicsdolphin](https://github.com/physicsdolphin/nv-uefi-unlocker) ★3112 | UEFI pre-driver：解锁 NVIDIA GPU（Win/Linux/Hackintosh） |
+| tauri-silicon-driver | [storm6674](https://github.com/storm6674/tauri-silicon-driver) | NullMoth 内核模块的部署层：GUI 安装器 + 自动 OpenCore 注入 / VRAM 缩放 / 回滚 |
 | gputemp-macos | [Game-5040](https://github.com/Game-5040/gputemp-macos) | 读取 Blackwell（RTX 50 系）笔记本 GPU 温度 |
 | SidecarFix-NV | [KSLengYu](https://github.com/KSLengYu/SidecarFix-NV) | NullMoth 驱动下开启有线 Sidecar |
 | SMCNvidiaGPU | [zzzyy678](https://github.com/zzzyy678/SMCNvidiaGPU) | VirtualSMC 插件：NVIDIA 温度/功耗传感器 |
@@ -2273,6 +2277,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | TCC-Access | [RizkiIqbal02](https://github.com/RizkiIqbal02/TCC-Access) | AMFI 关闭时的 TCC 权限 GUI 管理 |
 | fakedAMFI | [awesomenull-dev](https://github.com/awesomenull-dev/fakedAMFI) | 无 AMFI 时让 TCC 正常工作 |
 | HackintARM | [HackSucks](https://github.com/HackSucks/HackintARM) | ARM64 Hackintosh |
+| Armito | [SoulDotPrime](https://github.com/SoulDotPrime/Armito) | 跨架构二进制翻译 / 固件互操作（目标 Apple M3 on x86-64，实验） |
 | ryzenstatus-utils | [DrogaBox](https://github.com/DrogaBox/ryzenstatus-utils) | 菜单栏 Ryzen 状态 + 灵动岛 |
 | EgisTec 0570 指纹采集 | [huangjie2023](https://github.com/huangjie2023/egis0570-macos) | EgisTec 1c7a:0570 指纹采集工具 |
 | ACP6x PDM 麦克风 | [Game-5040](https://github.com/Game-5040/acp6x-pdm-macos) | AMD ACP6x 数字麦克风 kext + HAL 插件 |
@@ -2296,6 +2301,13 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | OpCore-Simplify | [lzhoang2801](https://github.com/lzhoang2801/OpCore-Simplify) | 按硬件自动生成 OpenCore EFI（★7.9k） |
 | OCAuxiliaryTools | [minhnhan-tran](https://github.com/minhnhan-tran/OCAuxiliaryTools) | config.plist 编辑器（Qt）+ EFI Builder / SIP 计算 |
 | macos-iso-builder | [LongQT-sea](https://github.com/LongQT-sea/macos-iso-builder) | GitHub Actions 直连 Apple 生成可启动安装 ISO/DMG（★3.4k） |
+| Hackintool | [benbaker76](https://github.com/benbaker76/Hackintool) | 原 headkaze/Hackintool 迁址，黑苹果工具瑞士军刀（★3.6k） |
+| OCLP4Hackintosh | [5T33Z0](https://github.com/5T33Z0/OCLP4Hackintosh) | OCLP 在 Intel 黑苹果上打补丁的简明指南 |
+| HP ProBook / EliteBook Package Creator | [chris1111](https://github.com/chris1111/HP-Probook-EliteBook-Package-Creator-OC) | HP ProBook/EliteBook 专用 OC 包生成器 |
+| OC Theme Studio | [huangjinkun2006](https://github.com/huangjinkun2006/oc-theme-studio) | 原生 macOS OpenCore 主题编辑器（Swift/AppKit，含启动模拟） |
+| Champollion | [Sparta11102](https://github.com/Sparta11102/Champollion) | 反向 Rosetta：在 Intel 上跑 ARM64 应用 |
+| cross-metal-to-nvk | [NoahSizemore](https://github.com/NoahSizemore/cross-metal-to-nvk) | CrossOver 走 NVK 原生路径（NVIDIA + 游戏） |
+| OpenCore_Patch_Build | [wjz304](https://github.com/wjz304/OpenCore_Patch_Build) | OpenCore Mod 自动构建 |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh Touch-ID 支持 |
 | S0ixStandby | [labrouss](https://github.com/labrouss/S0ixStandby) | kext：修现代待机 S0ix |
 | XHUB-Mapper | [5T33Z0](https://github.com/5T33Z0/XHUB-Mapper) | ACPI 方式 USB 端口映射 |

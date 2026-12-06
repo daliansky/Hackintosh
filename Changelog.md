@@ -1,4 +1,23 @@
 ## 更新日志：
+- 2026年 12月 6日
+   - 补充链接：
+     - ThinkPad X1 Carbon Gen 8（liqili / macOS Ventura 13.7.8 / AX201 / OC 1.0.7，Wi-Fi + BT + AirDrop 实测）
+     - ThinkPad T14 Gen 1（MultimediaLucario / Ventura + Sequoia / OC 1.0.8）
+     - Panasonic Let's Note CF-SV9（Jerrytyhuang / Sequoia 15.8.3 / i5-10210U / AX201 / SMBIOS MacBookPro16,2 / 离线安装包）
+   - 新增机型（台式机）：
+     - 华南 X79 + Xeon E5-2670 v2（Ivy Bridge-EP）+ RX 580（Monterey 12.6.1 / OpenCore，附 BIOS 设置与英文版）
+   - 新增驱动 & 工具：
+     - tauri-silicon-driver（storm6674：NullMoth 内核模块的部署层，GUI 安装器 + 自动 OpenCore 注入 + VRAM 缩放 + shader 缓存分区 + tauri-smi / 回滚）
+     - Armito（SoulDotPrime：跨架构二进制翻译与固件互操作框架，目标 Apple M3 on x86-64，尚在 EFI/解码阶段）
+     - Champollion（Sparta11102：反向 Rosetta，在 Intel Mac 上跑 ARM64 应用）
+     - cross-metal-to-nvk（NoahSizemore：CrossOver 走 NVK 原生路径，RTX 4070 单机验证）
+     - OC Theme Studio（huangjinkun2006：Swift/AppKit 原生 OpenCore 主题编辑器 + 启动模拟）
+     - OpenCore_Patch_Build（wjz304：OpenCore Mod 自动构建）
+     - OCLP4Hackintosh（5T33Z0：OCLP 在 Intel 黑苹果上的打补丁指南）
+     - HP ProBook / EliteBook Package Creator（chris1111）
+   - 修正链接：
+     - ASUS ROG Zephyrus G14 2024 GA403WM 仓库由 thanhndev 迁址为 thanhnndev（原地址 404）
+     - Hackintool 上游 headkaze/Hackintool 已迁至 benbaker76/Hackintool
 - 2026年 12月 5日
    - 新增机型（笔记本）：
      - Redmi G 2020（i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows 双系统）
