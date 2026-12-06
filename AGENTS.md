@@ -7,11 +7,13 @@
 | 文件 | 作用 |
 | --- | --- |
 | `README.md` | 唯一数据源：机型表 + `<details>` 折叠更新日志（只保留最近 3 天） |
+| `README_en.md` | 英文版，**由 `Tools/gen_readme_en.py` 从 `README.md` 生成，不要手改** |
 | `Changelog.md` | 完整更新日志，只追加，不删 |
 | `Tools/sync_to_blog.py` | 把 README 的 3 个区块同步进博客文章并执行 `hexo g` + `hexo d` |
+| `Tools/gen_readme_en.py` | 由 `README.md` 生成 `README_en.md` |
+| `Tools/readme_en_map.tsv` | 译文主表：`中文<TAB>英文`，一行一条 |
+| `Tools/readme_en_dict.py` | 正则模板 `RULES` + 链接文字 `LINKS` + 品牌兜底 `WORDS` |
 | `~/git/blog` | 博客仓库，分支 `hexo`，远端 gitlab。**路径固定，不要改** |
-
-仓库里没有 `README_en.md`。
 
 ## 常规任务：采集新机型并发布
 
@@ -59,7 +61,17 @@ README 第 13 行 `更新日期：` 改成当天；在其下加 4 条概要（�
 
 顶部 `- 2026年 X月 X日` 块下补详细条目，带型号、CPU/GPU、macOS 版本、驱动名。
 
-### 6. 同步发布
+### 6. 生成英文版
+
+```sh
+python3 Tools/gen_readme_en.py --check   # 列出未翻译条目；0 条即可生成
+python3 Tools/gen_readme_en.py           # 写 README_en.md
+```
+
+`--check` 还有输出时，把 `[kind] xN<TAB>原文` 里的原文和对应英文补进 `Tools/readme_en_map.tsv`
+（带链接的单元格写成骨架形式，如 `网卡推荐：{0}`）。**不要手改 `README_en.md`**，会被下次生成覆盖。
+
+### 7. 同步发布
 
 ```sh
 python3 Tools/sync_to_blog.py --dry-run   # 只看差异
@@ -68,9 +80,10 @@ python3 Tools/sync_to_blog.py             # 写博客 + hexo clean && hexo g && 
 
 `--no-deploy` 只写文件不构建。
 
-### 7. 校验（发布前必做）
+### 8. 校验（发布前必做）
 
 - **列数**：新增行的 `|` 数量与所在表一致。仓库本来就有 12 处历史不一致的表，别去"修"。
+- **英文版同步**：`README_en.md` 行数、表格列数、链接数应与 `README.md` 一致；`grep -c '[一-龥]' README_en.md` 应为 0（语言切换行除外）。
 - **README vs 博客**：机型表（`## 笔记本部分机型` → `## 其它机型请提交到`）字节完全一致。
 - **博客 h2**：13 个，无重复。
 - **线上页面**：
@@ -80,11 +93,12 @@ curl -s https://blog.daliansky.net/Hackintosh-long-term-maintenance-model-checkl
 grep -oF "<新条目关键词>" /tmp/live.html | wc -l
 ```
 
-### 8. 提交
+### 9. 提交
 
 ```sh
 # Hackintosh → GitHub
-git add README.md Changelog.md && git commit -m "docs: 收录 ..." && git push origin master
+git add README.md README_en.md Changelog.md AGENTS.md Tools/gen_readme_en.py Tools/readme_en_dict.py Tools/readme_en_map.tsv
+git commit -m "docs: 收录 ..." && git push origin master
 
 # blog → gitlab，只提交文章文件
 cd ~/git/blog && git add "source/_posts/【黑果小兵】Hackintosh黑苹果长期维护机型整理清单.md"

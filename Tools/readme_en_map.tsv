@@ -1,0 +1,606 @@
+关于打赏	Donate
+其他	Other
+其它机型请提交到这里	Submit other models here
+其它机型请提交到{0}	Submit other models {0}
+参考及引用	References
+台式机	Desktops
+台式机其它机型	Other desktops
+感谢名单	Acknowledgements
+目录	Contents
+硬件兼容列表	Hardware compatibility list
+笔记本更多的机型	More laptop models
+笔记本相关资源	Laptop resources
+笔记本部分机型	Laptops
+选购建议	Buying advice
+机型讨论：{0}	Model discussion: {0}
+机型讨论：远景 pcbeta.com	Model discussion: pcbeta.com
+项目 Star 数增长趋势	Star growth
+微信扫一扫，订阅/直达【黑果小兵的部落阁】	Scan the WeChat QR code to follow daliansky's blog
+Acer 宏碁	Acer
+ASRock 华擎	ASRock
+Asus 华硕	ASUS
+ASUS 华硕	ASUS
+AMD Radeon（全系支持）	AMD Radeon (all supported)
+博通（Broadcom）	Broadcom
+Dell 戴尔	Dell
+DELL 戴尔	DELL
+Gigabyte 技嘉	Gigabyte
+Hasee 神舟	Hasee
+HP 惠普	HP
+Huawei 华为	Huawei
+Intel 英特尔	Intel
+Hackintosh 黑苹果长期维护机型 EFI 及安装教程整理	Hackintosh long-term maintenance model EFI and installation tutorial
+Intel 11-14 代核显 \& AMD Radeon 驱动支持	Intel 11th-14th gen iGPU \& AMD Radeon driver support
+Intel 11-14 代核显 & AMD Radeon 驱动支持	Intel 11th-14th gen iGPU & AMD Radeon driver support
+Intel Arc 独立显卡（Xe2 / Battlemage）	Intel Arc discrete GPUs (Xe2 / Battlemage)
+Intel Core Ultra 核显（Meteor Lake / Arrow Lake）	Intel Core Ultra iGPU (Meteor Lake / Arrow Lake)
+INTEL CPU 系列	Intel CPU series
+Lenovo 联想	Lenovo
+Mechrevo 机械革命	Mechrevo
+Mini 迷你系列	Mini series
+Minisforum 铭凡	Minisforum
+MSI 微星	MSI
+NVIDIA 机型（台式机）	NVIDIA models (desktops)
+NVIDIA 机型（笔记本）	NVIDIA models (laptops)
+NVIDIA 驱动 \& 工具	NVIDIA drivers \& tools
+NVIDIA 驱动 & 工具	NVIDIA drivers & tools
+NVIDIA（NullMoth 驱动）	NVIDIA (NullMoth driver)
+Other 其它	Other
+QQ 群列表	QQ groups
+Razer Blade 雷蛇	Razer Blade
+Samsung 三星	Samsung
+Shinelon 炫龙	Shinelon
+Telegram 群	Telegram groups
+Toshiba 东芝	Toshiba
+无线网卡（WiFi）支持列表	Wi-Fi card support list
+XiaoMi 小米	XiaoMi
+**参考机型：**	**Reference builds:**
+参考项目：	Reference projects:
+**技术栈：**	**Stack:**
+**支持范围与实测数据：**	**Support matrix and measured data:**
+**安装要点：**	**Installation notes:**
+**已知限制：**	**Known limitations:**
+**相关项目：**	**Related projects:**
+笔记本	Laptops
+- {0} 的 macOS	- macOS by {0}
+- {0}维护的项目：{1} {2}	- Projects maintained by {0}: {1} {2}
+- {0}维护的项目：{1}	- Projects maintained by {0}: {1}
+- {0} 维护的项目：{1} {2} {3} {4} {5} {6} {7} {8} 等	- Projects maintained by {0}: {1} {2} {3} {4} {5} {6} {7} {8} and more
+- {0}提供的工具：{1} {2} {3}	- Tools by {0}: {1} {2} {3}
+- {0}提供的工具：{1}	- Tool by {0}: {1}
+- {0} 提供的工具：{1} {2} {3}	- Tools by {0}: {1} {2} {3}
+- {0}开发的{1} {2}	- {1} and {2} by {0}
+- {0}更新维护的{1}	- {1}, updated by {0}
+- {0}更新维护的{1} {2}	- {1} {2}, updated by {0}
+- {0} 更新维护的 {1} 和 {2}	- {1} and {2}, updated by {0}
+- {0} 整理的各平台配置文件	- Per-platform config files curated by {0}
+- 宪武整理的：{0} {1}	- Curated by Xianwu: {0} {1}
+其他推荐 :	Other recommendations:
+完整的更新日志：{0}	Full changelog: {0}
+如果您认可我的工作，请通过打赏支持我后续的更新	If you find this useful, please support future updates with a donation
+黑果小兵的部落阁 {0}	daliansky's blog {0}
+黑果小兵的部落阁 #安装问题讨论 {0}	daliansky's blog # install questions {0}
+安装和安装后支持小组 {0}	Install and post-install support group {0}
+<!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->	<!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
+Hackintosh 下 Intel 第 11-14 代（及之后）核显和 AMD RDNA3 iGPU 的驱动方案汇总。	Driver options for Intel 11th-14th gen (and later) iGPUs and AMD RDNA3 iGPUs on Hackintosh.
+Intel 第 14 代（Meteor Lake）及第 200 系列（Arrow Lake）Core Ultra 处理器核显（Xe-LPG / Xe2）的驱动方案：	Driver options for Intel 14th gen (Meteor Lake) and 200-series (Arrow Lake) Core Ultra iGPUs (Xe-LPG / Xe2):
+Intel Arc 独立显卡（DG2/Battlemage）在 macOS 下的 Metal 驱动方案。该驱动基于 nullmoth 的 Metal 插件栈改造，复用 Mesa ANV（Vulkan）作为底层。	Metal driver options for Intel Arc discrete GPUs (DG2/Battlemage) on macOS. It is derived from nullmoth's Metal plugin stack and reuses Mesa ANV (Vulkan) underneath.
+│  NVMTLDriver.bundle（nullmoth Metal 插件，AIR→SPIR-V）	│  NVMTLDriver.bundle (nullmoth Metal plugin, AIR→SPIR-V)
+│  NMXAccel.kext / NMXAGDC.kext（IOAccelerator / 显示管道）	│  NMXAccel.kext / NMXAGDC.kext (IOAccelerator / display pipeline)
+│  IntelXeFB.kext（IOFramebuffer：模式 / EDID / VRR / 翻页）	│  IntelXeFB.kext (IOFramebuffer: modes / EDID / VRR / page flip)
+▼  IntelXe.kext（GuC/HuC、GGTT/PPGTT、VRAM、引擎、xe uAPI）	▼  IntelXe.kext (GuC/HuC, GGTT/PPGTT, VRAM, engines, xe uAPI)
+1. 先用普通 OpenCore EFI 装好 macOS（安装器走显卡固件输出，无需核显）	1. Install macOS first with an ordinary OpenCore EFI (the installer drives the display through GPU firmware, no iGPU needed)
+2. `config.plist` 调整：放宽 SIP、AMFI boot-arg、两个 quirk、`ReconnectGraphicsOnConnect = false`	2. Adjust `config.plist`: relax SIP, AMFI boot-arg, two quirks, `ReconnectGraphicsOnConnect = false`
+3. 安装 **IntelXe Manager** 应用（下载对应版本并安装 / 校验签名 / 可回滚）	3. Install the **IntelXe Manager** app (download the matching version, verify the signature, rollback supported)
+4. EFI 内加入 `IntelXe.kext` 与显卡 ACPI 路径表，重启后显示器接显卡	4. Add `IntelXe.kext` and the GPU ACPI path table to the EFI, then plug the display into the card after reboot
+> ⚠️ **实验性**：需放宽系统安全（SIP/AMFI、未签名 kext），构建失败可能导致无法开机。请先准备可启动的 OpenCore U 盘，安装前可用 `./install.sh --undo` 回退。目前仅 B580 经实机验证，仅支持单 DisplayPort 显示器。	> ⚠️ **Experimental**: requires relaxed system security (SIP/AMFI, unsigned kexts); a failed build can leave the machine unbootable. Prepare a bootable OpenCore USB first; `./install.sh --undo` reverts before installing. Only the B580 is verified on real hardware, and only a single DisplayPort display is supported.
+- macOS 无法映射大于 1GB 的 BAR，12GB 显存中仅 1GB 对 CPU 可见	- macOS cannot map a BAR larger than 1GB, so only 1GB of the 12GB VRAM is visible to the CPU
+- 第二台显示器暂不支持	- A second display is not supported yet
+- 未拷贝到系统卷时，Safari 走软件渲染路径（部分 CSS 滤镜元素不显示）	- Until it is copied to the system volume, Safari falls back to software rendering (some CSS filter elements do not render)
+- 安装后首次登录需重新编译着色器，前几秒略卡	- The first login after installation recompiles shaders, so the first few seconds stutter
+- GuC 低延迟提示默认关闭（开启后偶发 `MEMORY_CAT_ERROR`）	- The GuC low-latency hint is off by default (enabling it occasionally triggers `MEMORY_CAT_ERROR`)
+- 首会话即为 VideoToolbox 编码的命令行工具（ffmpeg）看不到编码器	- Command-line tools (ffmpeg) that encode with VideoToolbox in the first session do not see the encoder
+NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 Metal 加速。以下为基于该驱动的机型/项目汇总：	NVIDIA GPUs get Metal acceleration on Hackintosh through the NullMoth / nvidia-macos-driver project. Below are the builds and projects based on that driver:
+各品牌无线网卡在 Hackintosh 下的驱动支持、功能特性及参考项目汇总。	Driver support, feature matrix and reference projects for Wi-Fi cards by vendor on Hackintosh.
+> **提示**：博通 BCM94360Z4 是黑果首选，支持完整 iMessage / AirDrop / Handoff / AirPlay 功能。	> **Tip**: the Broadcom BCM94360Z4 is the first choice for Hackintosh, with full iMessage / AirDrop / Handoff / AirPlay support.
+- {0}维护的项目：{1} {2} {3}等	- Projects maintained by {0}: {1} {2} {3} and more
+- {0}>) 更新的 Broadcom 4350:https://osxlatitude.com/forums/topic/12169-bcm4350-cards-registry-of-cardslaptops-interop/	- Broadcom 4350 registry, updated by {0}>): https://osxlatitude.com/forums/topic/12169-bcm4350-cards-registry-of-cardslaptops-interop/
+- {0}>) 更新的 DW1820A 支持机型列表:https://osxlatitude.com/forums/topic/11322-broadcom-bcm4350-cards-under-high-sierramojave/	- DW1820A supported-model list, updated by {0}>): https://osxlatitude.com/forums/topic/11322-broadcom-bcm4350-cards-under-high-sierramojave/
+- {0}： {1} {2}	- {0}: {1} {2}
+- {0} 提供的蓝牙驱动：https://osxlatitude.com/forums/topic/11540-dw1820a-for-7490-help/?do=findComment&comment=92833	- Bluetooth driver by {0}: https://osxlatitude.com/forums/topic/11540-dw1820a-for-7490-help/?do=findComment&comment=92833
+701278330 {0} 1000 人群 DW1820A 技术支持群	701278330 {0} 1000 members DW1820A tech support group
+- 修正链接：ASUS ROG Zephyrus G14 2024 GA403WM 仓库迁址（thanhndev → thanhnndev）；Hackintool 改指 benbaker76 新地址	- Fixed links: ASUS ROG Zephyrus G14 2024 GA403WM repo moved (thanhndev → thanhnndev); Hackintool now points at the new benbaker76 address
+- 新增机型（笔记本）：Redmi G 2020 (i5-10200H + GTX 1650 / Sequoia)、ASUS Vivobook Pro 14X OLED M7400QC (5800H / OLED 亮度+键盘背光修复)、Unowhy Y13 (N4120 / GeminiLake 加速 / Mojave)、Lenovo IdeaPad 330-15ARR (Ryzen 5 2500U / NootedRed / Tahoe Recovery)、HP OMEN 8f06 (9955HX + RTX 5070 / Tahoe 26.7.3)	- New laptop models: Redmi G 2020 (i5-10200H + GTX 1650 / Sequoia), ASUS Vivobook Pro 14X OLED M7400QC (5800H / OLED brightness + keyboard backlight fixes), Unowhy Y13 (N4120 / GeminiLake accel / Mojave), Lenovo IdeaPad 330-15ARR (Ryzen 5 2500U / NootedRed / Tahoe Recovery), HP OMEN 8f06 (9955HX + RTX 5070 / Tahoe 26.7.3)
+- 新增机型（笔记本，第二批）：Lenovo Legion 5 Pro 2025 (Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 实验)、Lenovo Yoga Slim 6 14IRH8 (i7-13700H / WhateverXe / OLED)、LG gram Style 16 16Z90RS (i5-1340P / Sequoia)、Acer Swift 5 SF514-53T (i7-8565U / Sequoia)	- New laptop models (second batch): Lenovo Legion 5 Pro 2025 (Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 experimental), Lenovo Yoga Slim 6 14IRH8 (i7-13700H / WhateverXe / OLED), LG gram Style 16 16Z90RS (i5-1340P / Sequoia), Acer Swift 5 SF514-53T (i7-8565U / Sequoia)
+- 新增台式机（第二批）：ASUS WS X299 SAGE/10G + 7980XE + Radeon VII (HAO 构建 Golden Gate 27)	- New desktops (second batch): ASUS WS X299 SAGE/10G + 7980XE + Radeon VII (HAO build, Golden Gate 27)
+- 新增机型：Razer Blade 16 2023 (i9-13950HX + RTX 4090 / Tahoe)、Asus TUF F15 FX507ZC4 (i7-12700H / Sequoia)、Asus TUF F15 FX506LHB (i5-10300H / Tahoe)、MSI GF63 Thin 9RCX (Tahoe)、Asus TUF FX504 (i7-8750H / Tahoe)、Acer Nitro V15 (RTX 4050 + NullMoth / AMD)、Hasee 战神 K670D (i5-9500 / Tahoe 测试)、Lenovo Lecoo N155A (Ryzen 7 H 255 / 780M / Tahoe)、Intel NUC13VYKi5 (i5-1340P / Tahoe)、Panasonic Let's Note CF-SV9 (CFLCdClkFix / Ventura)、Kodlix GD70 (i7-12650H / Tahoe 实验)、Asus ROG Flow X13 2023 (Ryzen / Sequoia+Tahoe)	- New models: Razer Blade 16 2023 (i9-13950HX + RTX 4090 / Tahoe), Asus TUF F15 FX507ZC4 (i7-12700H / Sequoia), Asus TUF F15 FX506LHB (i5-10300H / Tahoe), MSI GF63 Thin 9RCX (Tahoe), Asus TUF FX504 (i7-8750H / Tahoe), Acer Nitro V15 (RTX 4050 + NullMoth / AMD), Hasee K670D (i5-9500 / Tahoe tested), Lenovo Lecoo N155A (Ryzen 7 H 255 / 780M / Tahoe), Intel NUC13VYKi5 (i5-1340P / Tahoe), Panasonic Let's Note CF-SV9 (CFLCdClkFix / Ventura), Kodlix GD70 (i7-12650H / Tahoe experimental), Asus ROG Flow X13 2023 (Ryzen / Sequoia+Tahoe)
+- 补充链接：ThinkPad X1 Carbon Gen 6（rattawat007 OC / Monterey 公共版）	- Added links: ThinkPad X1 Carbon Gen 6 (rattawat007 OC / Monterey public build)
+- 新增机型（第二批）：Asus X1504ZA、Asus VivoBook X510URR / 16X K3605、Asus TUF FX507VV（归档）、Asus ROG Zephyrus G14 GA402XV 2023、Asus Vivobook M3401QA、Dell Latitude 5320、Dell Vostro 3420、HP ProBook 450 G7、Lenovo IdeaPad 3 15ITL6、ThinkPad X1 Carbon Gen 9 / Gen 11、Lenovo Y7000P IRH8、Lenovo LOQ 15IAX9、机械革命 Code01 Ver 2.0、RedmiBook Pro 15S 2021 / Pro 14 2022 / Pro 15 2023、H3C MegaBook 14 (Lunar Lake)、Google Pixelbook Go、Panasonic CF-SV1、Surface Laptop 4、Chuwi AuBox、Beelink SER5 5600H	- New models (second batch): Asus X1504ZA, Asus VivoBook X510URR / 16X K3605, Asus TUF FX507VV (archived), Asus ROG Zephyrus G14 GA402XV 2023, Asus Vivobook M3401QA, Dell Latitude 5320, Dell Vostro 3420, HP ProBook 450 G7, Lenovo IdeaPad 3 15ITL6, ThinkPad X1 Carbon Gen 9 / Gen 11, Lenovo Y7000P IRH8, Lenovo LOQ 15IAX9, Mechrevo Code01 Ver 2.0, RedmiBook Pro 15S 2021 / Pro 14 2022 / Pro 15 2023, H3C MegaBook 14 (Lunar Lake), Google Pixelbook Go, Panasonic CF-SV1, Surface Laptop 4, Chuwi AuBox, Beelink SER5 5600H
+- 新增驱动 & 工具：tauri-silicon-driver (NullMoth 部署层)、Armito (跨架构翻译)、Champollion (反向 Rosetta)、cross-metal-to-nvk、OC Theme Studio、OpenCore_Patch_Build、OCLP4Hackintosh、HP ProBook/EliteBook 包生成器	- New drivers & tools: tauri-silicon-driver (NullMoth deployment layer), Armito (cross-arch translation), Champollion (reverse Rosetta), cross-metal-to-nvk, OC Theme Studio, OpenCore_Patch_Build, OCLP4Hackintosh, HP ProBook/EliteBook package generator
+- 新增驱动 & 工具：PolarisPro (Polaris gfx803 Rust 驱动)、Radeon 890M Strix Point 驱动栈、XeGuC、Gemini Lake 显卡 kext、gputemp (RTX 50 温度)、SidecarFix-NV、ACP6x PDM 麦克风、BtRpaFix、s5usbkill、Sidecar x264 补丁、AhCheck、awdl-monitor、TCC-Access、fakedAMFI、HackintARM、ryzenstatus-utils、EgisTec 0570 指纹、Framework 13 Pro 文档、Hackintosh-cuda (GeekAudio / NVIDIA 本地大模型推理)	- New drivers & tools: PolarisPro (Polaris gfx803 Rust driver), Radeon 890M Strix Point driver stack, XeGuC, Gemini Lake GPU kext, gputemp (RTX 50 temperatures), SidecarFix-NV, ACP6x PDM microphone, BtRpaFix, s5usbkill, Sidecar x264 patch, AhCheck, awdl-monitor, TCC-Access, fakedAMFI, HackintARM, ryzenstatus-utils, EgisTec 0570 fingerprint, Framework 13 Pro docs, Hackintosh-cuda (GeekAudio / local LLM inference on NVIDIA)
+- 新增驱动 & 工具（第二批）：ArcXe (Intel Arc DG2 驱动)、WCN6855-macOS (Qualcomm FastConnect 6900)、RealtekBluetoothFirmware-RTL8821C、OpCore-Simplify、OCAuxiliaryTools、macos-iso-builder	- New drivers & tools (second batch): ArcXe (Intel Arc DG2 driver), WCN6855-macOS (Qualcomm FastConnect 6900), RealtekBluetoothFirmware-RTL8821C, OpCore-Simplify, OCAuxiliaryTools, macos-iso-builder
+- 新增驱动 & 工具：RX 9070 / 9060 XT 驱动合集 (ekremx25)、IrisXeMetal (zep245)、SMCNvidiaGPU、Mirra、RTLAirLink (Realtek 原生 AirDrop)、S0ixStandby、XHUB-Mapper、VPXFixUp、YT6801 网卡驱动	- New drivers & tools: RX 9070 / 9060 XT driver collection (ekremx25), IrisXeMetal (zep245), SMCNvidiaGPU, Mirra, RTLAirLink (native Realtek AirDrop), S0ixStandby, XHUB-Mapper, VPXFixUp, YT6801 Ethernet driver
+小兵长期维护机型<br />网卡推荐：{0}	Maintained long-term by daliansky<br />Recommended Wi-Fi card: {0}
+小兵自用，长期维护<br />网卡推荐：{0}	Used by daliansky, maintained long-term<br />Recommended Wi-Fi card: {0}
+戴尔 7460 和 7560，网卡推荐：{0}<br />	Dell 7460 and 7560, recommended Wi-Fi card: {0}<br />
+华为 MateBook D2018 i5-8250U 15.6 寸<br />网卡推荐：{0}	Huawei MateBook D2018 i5-8250U 15.6"<br />Recommended Wi-Fi card: {0}
+网卡推荐：{0} `00JT494`联想版	Recommended Wi-Fi card: {0} `00JT494` Lenovo version
+Y50(70)1080P 和 4K 版本<br />网卡推荐：{0}	Y50(70) 1080P and 4K versions<br />Recommended Wi-Fi card: {0}
+支持 CNVi 直插 m.2 网卡，网卡推荐：{0}	Supports CNVi M.2 cards, recommended Wi-Fi card: {0}
+目前ALC256声卡外放无法驱动<br />网卡推荐：{0}	ALC256 speakers not working yet<br />Recommended Wi-Fi card: {0}
+底噪出品：**{0}**	By DiZao: **{0}**
+{0}搞的	Made by {0}
+**博通**：BCM94331CD、BCM94322MC、{0}	**Broadcom**: BCM94331CD, BCM94322MC, {0}
+**博通**：BCM94352Z(AE)、DW1560，DW1830<br />BCM94350Z(AE)/{0}<br />BCM94360Z3 / {1}	**Broadcom**: BCM94352Z(AE), DW1560, DW1830<br />BCM94350Z(AE)/{0}<br />BCM94360Z3 / {1}
+{0} {1} 或 {2}	{0} {1} or {2}
+i5-10600 / 核显<br />网卡推荐：{0}	i5-10600 / iGPU<br />Recommended Wi-Fi card: {0}
+OC: Intel i9-10900K 核显DP<br />网卡推荐：{0}	OC: Intel i9-10900K iGPU DP<br />Recommended Wi-Fi card: {0}
+Increase DVMT to 64M `setup_var 0x8DC 0x2` ，不支持 96M 模式，<br />切勿使用 0x3 或在其他型号使用此命令。支持 Catalina。<br />网卡推荐：{0}	Increase DVMT to 64M `setup_var 0x8DC 0x2`; 96M is not supported.<br />Never use 0x3 or run this command on other models. Supports Catalina.<br />Recommended Wi-Fi card: {0}
+**备注：**<br />如果不是 9900k/9700k/8500/8700k CPU，<br />需要打`Device RTC`补丁<br />网卡推荐：{0}	**Note:**<br />If the CPU is not 9900k/9700k/8500/8700k,<br />the `Device RTC` patch is required<br />Recommended Wi-Fi card: {0}
+OpenCore 核显/RX580 独显<br />网卡推荐：{0}	OpenCore iGPU / RX580 dGPU<br />Recommended Wi-Fi card: {0}
+OC:10400+RX5500XT(核显没驱动,另外处理)<br />网卡推荐：{0}	OC: 10400 + RX5500XT (iGPU not driven, handled separately)<br />Recommended Wi-Fi card: {0}
+联想天逸 510S Mini 小主机<br />小兵自用，长期维护<br />网卡推荐：{0}	Lenovo Tianyi 510S Mini<br />Used by daliansky, maintained long-term<br />Recommended Wi-Fi card: {0}
+clover 稳定版 and oc 版<br />网卡推荐：{0}	Clover stable and OC versions<br />Recommended Wi-Fi card: {0}
+网卡推荐：{0}<br />显卡：蓝宝石 RX 6600XT<br />链接 2：5500XT+10600KF，核显未作测试 支持了 Ventura Beta	Recommended Wi-Fi card: {0}<br />GPU: Sapphire RX 6600XT<br />Link 2: 5500XT + 10600KF, iGPU untested, Ventura Beta supported
+备注	Notes
+发布地址	Repository
+教程地址	Guide
+机型名称	Model
+链接	Link
+**台式（部分）**	**Desktop (partial)**
+项目	Project
+机型	Model
+芯片型号	Chip
+驱动方式	Driver
+隔空接力	Continuity
+⚠️ 实验性	⚠️ Experimental
+✅ 实验性	✅ Experimental
+原生	Native
+驱动	Driver
+支持芯片	Supported chips
+核显	iGPU
+核显 iGPU	iGPU
+独显	dGPU
+桌面	Desktop
+混合 CPU	Hybrid CPU
+显卡	GPU
+支持显卡	Supported GPUs
+状态	Status
+需求	Need
+推荐	Recommended
+芯片/项目	Chip / Project
+硬件要求	Hardware requirements
+实测平台	Test platform
+主驱动仓库	Main driver repository
+驱动仓库	Driver repository
+驱动栈 + 安装/验证文档	Driver stack + install/verify docs
+安装与排障文档	Install and troubleshooting docs
+XeGfx 桌面合成	XeGfx desktop compositing
+华硕玩家国度 ROG 魔霸 2	ASUS ROG Strix G (2020)
+华硕玩家国度 ROG 魔霸 3	ASUS ROG Strix G (2021)
+华硕玩家国度幻15	ASUS ROG Zephyrus M15
+华硕玩家国度冰刃 3	ASUS ROG Zephyrus Duo 3
+华硕玩家国度枪神 3	ASUS ROG Strix SCAR 3
+华硕幻 13 AMD Ryzen 9 5900HS	ASUS Zephyrus G13 AMD Ryzen 9 5900HS
+华硕幻14<br />AMD Ryzen 7 4800HS/5800HS	ASUS Zephyrus G14<br />AMD Ryzen 7 4800HS/5800HS
+华硕灵耀 2 代	ASUS ZenBook 2nd gen
+Asus ZenBook 系列	Asus ZenBook series
+Asus合集	Asus collection
+OC引导，支持 Big Sur / Monterey	OpenCore, supports Big Sur / Monterey
+炫龙 耀 7000	Shinelon Yao 7000
+炫龙 耀 9000-II	Shinelon Yao 9000-II
+炫龙毒刺 X6	Shinelon Poison Dart X6
+锐 7000	Yao 7000
+神舟战神 X5<br />炫龙阿尔法 L9	Hasee X5<br />Shinelon Alpha L9
+Intel DH67GD, DH67BL, <br />DH67CF, DH67CL 系列主板	Intel DH67GD, DH67BL, <br />DH67CF, DH67CL motherboards
+暗影骑士·龙 2022 / MT7922 / Sequoia	Acer Nitro Dragon 2022 / MT7922 / Sequoia
+Tahoe + PredatorSense 自定义应用	Tahoe + custom PredatorSense app
+Ryzen 7 5800HS + RTX 3060 / Tahoe 排障指南	Ryzen 7 5800HS + RTX 3060 / Tahoe troubleshooting guide
+i7-1165G7 / Sonoma + 修复黑屏的 WhateverXe	i7-1165G7 / Sonoma + WhateverXe fixing the black screen
+AMD Ryzen / macOS Sequoia+Tahoe / 双模触控 / OCAT 手动调整	AMD Ryzen / macOS Sequoia+Tahoe / dual-mode touch / manual OCAT tuning
+网卡使用博通 BCM94360HMB,OC 支持 Big Sur	Broadcom BCM94360HMB Wi-Fi card, OpenCore supports Big Sur
+i7-13700H / RTX 4060 Metal 3 / AX201 / Tahoe（归档）	i7-13700H / RTX 4060 Metal 3 / AX201 / Tahoe (archived)
+Ryzen 7 5800H / NootedRed / OLED 亮度 AUX 修复 + 键盘背光 SSDT / Sequoia 15.8.1	Ryzen 7 5800H / NootedRed / OLED brightness AUX fix + keyboard backlight SSDT / Sequoia 15.8.1
+**Alienware 外星人更多机型**	**More Alienware models**
+引用自：RockJesus 维护的仓库	Quoted from a repository maintained by RockJesus
+OpenCore + 安装镜像	OpenCore + install image
+Dell Inspiron 7460 和 7560	Dell Inspiron 7460 and 7560
+基于 Latitude 7490。 不保证 7390 可用。（可在 issue 中提出 7390 的问题）	Based on the Latitude 7490. Not guaranteed to work on the 7390 (open an issue for 7390 questions).
+PRECISION 7710可用	Works on the PRECISION 7710
+支持 MT/SFF/USFF/Micro 所有机型	Supports all MT/SFF/USFF/Micro models
+Dell M3800 和 XPS 9530	Dell M3800 and XPS 9530
+默认是7530工程机EFI，用于量产机型先看说明再安装；默认配置支持AMD独显，用集显自行屏蔽或者换硬件	The default is the 7530 engineering-sample EFI; read the notes before installing on retail units. The default config supports the AMD dGPU; disable it or swap hardware when using the iGPU.
+Dell Precision 7740 (量产)	Dell Precision 7740 (retail)
+i7-9750H + AMD WX7130 混合显卡, S3 睡眠, OpenCore	i7-9750H + AMD WX7130 hybrid graphics, S3 sleep, OpenCore
+i5-1135G7 / Iris Xe / macOS Tahoe 26.7.1 / 日常可用	i5-1135G7 / Iris Xe / macOS Tahoe 26.7.1 / daily-drivable
+i5-1135G7 / Iris Xe / Tahoe 26.7.2 / 内屏+WiFi+BT+睡眠	i5-1135G7 / Iris Xe / Tahoe 26.7.2 / internal display + Wi-Fi + BT + sleep
+EFI 文件部分有效，无线网卡和电池无法驱动	The EFI is partially working; Wi-Fi and battery are not driven
+i5-9500 / UHD 630 / Tahoe 26 测试中 / OC 1.0.8	i5-9500 / UHD 630 / Tahoe 26 under testing / OC 1.0.8
+Kodlix GD70（神舟定制）	Kodlix GD70 (Hasee OEM)
+i7-12650H / macOS Tahoe 26.7.2 / OC 1.0.8 / 实验性（GPU 挂起+唤醒问题）	i7-12650H / macOS Tahoe 26.7.2 / OC 1.0.8 / experimental (GPU hang + wake issues)
+准系统 NHxxDCDD	Barebone NHxxDCDD
+准系统型号：蓝天 P775TM <br> 未来人类 X711，炫龙 V87 等使用蓝天 p775tm 模具的 10 系显卡都支持	Barebone: Clevo P775TM <br> Also covers 10-series GPU laptops on the same Clevo P775TM chassis such as Terrans Force X711 and Shinelon V87
+准系统型号： 蓝天 NH50,NH70Rx 系列	Barebone: Clevo NH50, NH70Rx series
+i7-13700H / Tahoe / eDP 内屏修复	i7-13700H / Tahoe / eDP internal-display fix
+macOS Tahoe 实测	Measured on macOS Tahoe
+macOS Sequoia + Kali 双系统 / 自定义 ACPI 补丁	macOS Sequoia + Kali dual boot / custom ACPI patches
+HP ProBook/EliteBook<br />ZBook 系列	HP ProBook/EliteBook<br />ZBook series
+除 8x60W,8x70W 系列之外的机型，<br />二代 CPU 及之前的机型仅支持到 10.13.x	All models except the 8x60W, 8x70W series;<br />2nd-gen CPUs and older only support up to 10.13.x
+HP Envy Haswell J/K/Q/N<br />系列笔记本	HP Envy Haswell J/K/Q/N<br />laptops
+仅 4 代 envy 机型	4th-gen Envy models only
+i5-8265U 已卸载内置镁光 nvme SSD(此硬盘不识别)	i5-8265U with the internal Micron NVMe SSD removed (this drive is not recognized)
+Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / 冷启动 675MHz HDMI + 原生 VGA/CRT 修复<br />Jerrytyhuang：Sequoia 15.8.3 / AX201 / 离线安装包	Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / cold-boot 675MHz HDMI + native VGA/CRT fix<br />Jerrytyhuang: Sequoia 15.8.3 / AX201 / offline installer
+暗影精灵 II 代 Pro <br />HP OMEN 15-ax214TX	OMEN II Pro <br />HP OMEN 15-ax214TX
+基于Clover 5151，自用macOS 13 Ventura<br>能往下兼容到10.15甚至更低<br>理论上HP暗影2Pro系列各细分型号通用<br>（ax225TX/218TX/214TX等等）	Based on Clover 5151, running macOS 13 Ventura<br>Downgrades to 10.15 or lower<br>Should cover most HP OMEN 2 Pro variants<br>(ax225TX/218TX/214TX etc.)
+希望能继续维护	Hopefully kept maintained
+除了独显、Intel 无线网卡，其他功能模块正常(包括 HDMI 视频)	Everything works except the dGPU and Intel Wi-Fi, including HDMI video
+内含 PM981 的补丁	Includes the PM981 patch
+暗影精灵 4 GTX1060 144Hz 版，由于物理屏蔽核显，只能安装 10.13.6	OMEN 4 GTX1060 144Hz; the iGPU is physically disabled, so only 10.13.6 can be installed
+HP Elite X2 G4 平板	HP Elite X2 G4 tablet
+HP合集	HP collection
+华为 Matebook 14 2020 款	Huawei MateBook 14 2020
+华为 Matebook 13 / 14 2020 十代 通用	Huawei MateBook 13 / 14 2020 10th-gen, universal
+Sonoma / Wi-Fi 白名单移除	Sonoma / Wi-Fi whitelist removal
+i7-13700H + RTX 4060 / Metal 4 / Tahoe（实验性）	i7-13700H + RTX 4060 / Metal 4 / Tahoe (experimental)
+Tahoe 26.7.3 / 触屏 / 自动旋转	Tahoe 26.7.3 / touchscreen / auto-rotate
+Ryzen 7 4800H / Sequoia 增强套件	Ryzen 7 4800H / Sequoia enhancement kit
+E550 四代 CPU	E550 4th-gen CPU
+联想 80WB 笔记本电脑	Lenovo 80WB laptop
+ThinkPad T420 系列	ThinkPad T420 series
+包含 T420、T420s、T520、X220X220，<br />可通过修改支持到 10.14.x	Covers T420, T420s, T520, X220/X220,<br />modifiable to support up to 10.14.x
+ThinkPad T460 系列	ThinkPad T460 series
+可支持 T460、T560、T470<br /> 和 T470p4 款机型	Supports the T460, T560, T470<br /> and T470p, 4 models
+畅网 CW56-58	Changwang CW56-58
+20KG / 安装后套件	20KG / post-install kit
+Lenovo U330/U430/U530 系列	Lenovo U330/U430/U530 series
+联想小新笔记本 V1000 FHD	Lenovo Xiaoxin V1000 FHD
+Lenovo-WEI6(威 6)	Lenovo-WEI6 (Wei 6)
+Intel 酷睿 i5 6200U	Intel Core i5 6200U
+小新 Air14-2019 IML 10 代 i5-10210u	Xiaoxin Air14-2019 IML 10th gen i5-10210U
+联想潮 5000	Lenovo Chao 5000
+联想小新潮 7000，已支持 14 寸、<br />12.5 寸、13.3 寸，15 寸以及 <br />13.3 寸的完美支持后续会添加，<br />请期待……	Lenovo Xiaoxin Chao 7000, 14",<br />12.5", 13.3" already supported; 15" and <br />full 13.3" support will follow.<br />Stay tuned...
+ThinkPad X1 3 代	ThinkPad X1 3rd gen
+如果没猜错，这货就是 x1 隐士，<br />好几个人问过，这下省事了	This looks like the X1 Extreme,<br />which several people asked about, so that saves us the trouble
+支持 10.14+	Supports 10.14+
+ThinkPad X260 系列	ThinkPad X260 series
+Lenovo Y50(70) 系列	Lenovo Y50(70) series
+联想 Y520 及 Y720	Lenovo Y520 and Y720
+Lenovo Legion Y7000<br />Y530 系列	Lenovo Legion Y7000<br />Y530 series
+全新完美 EFI，舍弃了小键盘	Brand-new, fully working EFI with the numeric keypad dropped
+Lenovo Z50(40)/70 系列	Lenovo Z50(40)/70 series
+Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3（实验）	Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 (experimental)
+Mechrevo Z2 / X8Ti 系列	Mechrevo Z2 / X8Ti series
+微星 GP76 10th,可能还适用于GT76、GE76、GE66、GS66等9代、10代机型，未测试，可以尝试在这基础上修改	MSI GP76 10th; may also work on 9th/10th-gen GT76, GE76, GE66 and GS66, untested, try modifying from here
+Razer Blade Stealth 雷蛇灵刃潜行版	Razer Blade Stealth
+i9-13950HX + RTX 4090 Laptop / macOS Tahoe 26.7.1 / 重新提取核对 2026-12-02	i9-13950HX + RTX 4090 Laptop / macOS Tahoe 26.7.1 / re-extracted and verified 2026-12-02
+准系统型号：蓝天 NB50/60 TJ1/TK1 <br> yuedashen88 基于大佬 BaveLee 之前的 EFI 的修改版本,修复了 HDMI 热插拔问题	Barebone: Clevo NB50/60 TJ1/TK1 <br> yuedashen88's modification of BaveLee's earlier EFI, with HDMI hot-plug fixed
+Xiaomi Notebook Air 13.3 i5-7200U 指纹版	Xiaomi Notebook Air 13.3 i5-7200U fingerprint edition
+XiaoMi Pro 系列	XiaoMi Pro series
+小米 Pro 系列	Xiaomi Pro series
+XiaoMi 游戏本 8 代	XiaoMi gaming laptop 8th gen
+Redmibook14 增强版	RedmiBook 14 enhanced edition
+Core Ultra 5 125H / 启动+WiFi+BT 正常	Core Ultra 5 125H / boot + Wi-Fi + BT working
+`i5-1035G1`、`i7-1065G7`也支持RedmiBook14II(因为配置一样)	`i5-1035G1` and `i7-1065G7` also work on the RedmiBook 14 II (same configuration)
+i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows 双系统	i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows dual boot
+RedmiBook Pro 14 2022 锐龙版 (6800H)	RedmiBook Pro 14 2022 Ryzen (6800H)
+680M Metal / 120Hz 内屏 / Tahoe 26.7.2	680M Metal / 120Hz internal display / Tahoe 26.7.2
+nullarc 原生模式	nullarc native mode
+蓝天 P950HR，猜的	Clevo P950HR, guessed
+火影地狱火 X6	Hasee Hellfire X6
+火影金刚 GTX	Hasee King Kong GTX
+雷神笔记本黑苹果套件	ThundeRobot Hackintosh kit
+Airbook 颜值版 i5 6200u  (Mojave)	Airbook stylish edition i5-6200U (Mojave)
+Airbook 颜值版 i5 6200u  (Catalina)	Airbook stylish edition i5-6200U (Catalina)
+Airbook 颜值版 i5 6200u（BigSur）	Airbook stylish edition i5-6200U (Big Sur)
+Airbook 颜值版 i5 6200u（Monterey）	Airbook stylish edition i5-6200U (Monterey)
+Airbook 颜值版 i5 6200u（Ventura）	Airbook stylish edition i5-6200U (Ventura)
+OC: 0.7.5  系统:  Monterey12.0.1 及以上	OC: 0.7.5  OS: Monterey 12.0.1 and above
+OC: 0.8.3  系统: Ventura 13.0及以上	OC: 0.8.3  OS: Ventura 13.0 and above
+OC: 0.7.2 系统：Catalina 10.15.7	OC: 0.7.2 OS: Catalina 10.15.7
+OC：0.7.2   系统：BigSur 11.5.1	OC: 0.7.2  OS: Big Sur 11.5.1
+微星准系统 ProBox23	MSI barebone ProBox23
+麦本本-大麦 5	Maibenben Damai 5
+未来人类 X599 初款	Terrans Force X599 first edition
+关联蓝天 P750ZM	Related to Clevo P750ZM
+51nb X210 ThinkPad 副厂主板	51nb X210 ThinkPad third-party motherboard
+51nb T70 ThinkPad 副厂主板	51nb T70 ThinkPad third-party motherboard
+AMD 平台 / Windows 背光修复	AMD platform / Windows backlight fix
+coreboot / EFI14-26 需 OCLP-Mod 修 Wi-Fi	coreboot / EFI14-26 needs OCLP-Mod for Wi-Fi
+Windows 下制作引导，Tahoe / S0ix 补丁	Bootloader built on Windows, Tahoe / S0ix patches
+Celeron N4120 / UHD 600 / GeminiLake 加速 / Mojave	Celeron N4120 / UHD 600 / GeminiLake accel / Mojave
+Legion Y7000P IRX10（MT7925+触控板）	Legion Y7000P IRX10 (MT7925 + trackpad)
+i9-14900HX / MT7925 网卡 + Goodix 触控板	i9-14900HX / MT7925 Wi-Fi card + Goodix trackpad
+i9-14900HX / 三语 EFI	i9-14900HX / trilingual EFI
+Tahoe / NullMoth 驱动构建	Tahoe / NullMoth driver build
+独显直连内屏教程	Guide to driving the internal panel from the dGPU
+幻16 / Sequoia	Zephyrus M16 / Sequoia
+MECHREVO 极光X	Mechrevo Aurora X
+i7-13700HX / 混合显卡	i7-13700HX / hybrid graphics
+MECHREVO 蛟龙	Mechrevo Jiaolong
+Ryzen 9 7845HX / MUX / QEMU+裸机	Ryzen 9 7845HX / MUX / QEMU + bare metal
+Legion Y7000P IRX10（详版）	Legion Y7000P IRX10 (detailed)
+i9-14900HX / OC 1.0.9 / 20+ 踩坑	i9-14900HX / OC 1.0.9 / 20+ pitfalls documented
+Y7000P IRX10 触控板	Y7000P IRX10 trackpad
+雷神猎刃 R15	ThundeRobot Lie Ren R15
+i7-13650HX / HM770 / 除睡眠外全功能	i7-13650HX / HM770 / everything works except sleep
+NullMoth 驱动适配	NullMoth driver support
+**更多机型**	**More models**
+引用自：国光之前维护的仓库	Quoted from a repository previously maintained by guangguang
+**笔记本相关资源**	**Laptop resources**
+`Clover` 部件热修复(hotpatch)	`Clover` device hotpatch
+宪武做的一套 ThinkPad 补丁，刚开始上传，请期待	A ThinkPad patch set by Xianwu, just starting to upload, stay tuned
+`OpenCore` 部件热修复(hotpatch)	`OpenCore` device hotpatch
+感谢：@宪武	Thanks: @Xianwu
+**触摸板**	**Trackpad**
+触摸设备 DSDT 修补补充	Touch device DSDT patch addendum
+生成 SSDT 触摸板的热修复补丁(hotpatch)，以便支持`VoodooI2C`	Generates an SSDT trackpad hotpatch so `VoodooI2C` works
+**无线网卡**	**Wi-Fi cards**
+推荐无线网卡	Recommended Wi-Fi cards
+**MiniPCIe** 接口(推荐 BCM4352HMB、DW1510)	**MiniPCIe** slot (recommended: BCM4352HMB, DW1510)
+**博通**：BCM94322HM8L、Asus BCM94352、AzureWave AW-CE123H、AzureWave AW-NB290H、DW1510、DW1520、DW1550、	**Broadcom**: BCM94322HM8L, Asus BCM94352, AzureWave AW-CE123H, AzureWave AW-NB290H, DW1510, DW1520, DW1550,
+**高通**：DW1515、DW1705、AR5BHB92、AR5BHB112 AR9285 芯片在 10.14 将不再被支持	**Qualcomm**: DW1515, DW1705, AR5BHB92, AR5BHB112; the AR9285 chip is no longer supported in 10.14
+**PCIe** 接口	**PCIe** slot
+**高通**：AR5BXB72、AR5BXB92、AR5BXB112	**Qualcomm**: AR5BXB72, AR5BXB92, AR5BXB112
+**M.2** 接口	**M.2** slot
+**USB** 无线网卡	**USB** Wi-Fi card
+RealTek 系列	RealTek series
+**台式**	**Desktop**
+AMD 通用安装补丁	Generic AMD install patches
+AMD Ryzen 安装教程	AMD Ryzen install guide
+AMD Ryzen 9 3900X<br />Sapphire Radeon RX 5500<br />支持`Big Sur`	AMD Ryzen 9 3900X<br />Sapphire Radeon RX 5500<br />Supports `Big Sur`
+R5 5600 + RX 6750GRE<br />通用 AMD Ryzen + RX Radeon (支持 Navi 2x，其他显卡请替换 WhateverGreen)<br />链接附有详细教程	R5 5600 + RX 6750GRE<br />Generic AMD Ryzen + RX Radeon (Navi 2x supported, swap WhateverGreen for other GPUs)<br />Detailed guide in the link
+MSI B450m 迫击炮	MSI B450M Mortar
+AMD R5 3600x/蓝宝石 RX 570<br />开发分支支持`Big Sur`	AMD R5 3600X / Sapphire RX 570<br />Dev branch supports `Big Sur`
+Nvidia 1070Ti 显卡原因安装的是 High-Sierra 10.13.6	High Sierra 10.13.6 because of the Nvidia 1070 Ti
+原则上支持 6~9 代 Intel 所有 CPU，核显请自行修改。持续更新，类似配置可参考	In principle supports all 6th-9th gen Intel CPUs; adjust the iGPU yourself. Actively updated; similar builds can use it as a reference
+RX 6900 XT (伪 W6900X) / TB4 / Tahoe 26.7.3	RX 6900 XT (spoofed as W6900X) / TB4 / Tahoe 26.7.3
+Intel i9-9900k+UHD630核显	Intel i9-9900K + UHD 630 iGPU
+`强制RGB模式（EDID覆盖）`	`Force RGB mode (EDID override)`
+Asus ROG STRIX Z490-A Gaming 吹雪	Asus ROG STRIX Z490-A Gaming
+i7-13700K / Tahoe 26.7.1 / Vermilion 加速	i7-13700K / Tahoe 26.7.1 / Vermilion acceleration
+i9-7980XE + Radeon VII / HAO 构建 macOS 27 Golden Gate（实验）	i9-7980XE + Radeon VII / HAO build of macOS 27 Golden Gate (experimental)
+Intel Xeon W-3275M + 2 * AMD Radeon Pro VII交火支持	Intel Xeon W-3275M + 2 * AMD Radeon Pro VII CrossFire support
+Gigabyte GB-BXi5H-4200 系列主板	Gigabyte GB-BXi5H-4200 motherboards
+技嘉 GB-BXi5H-4200 系列主板	Gigabyte GB-BXi5H-4200 motherboards
+备注：链接 2/3 为 OC	Note: links 2/3 are OC
+技嘉B360m，支持DVI输出	Gigabyte B360M, DVI output supported
+国光自用：i5-9600KF RX580	guangguang's own build: i5-9600KF RX580
+小辉自用: i5-9600k RX580 2304sp 矿	Xiaohui's own build: i5-9600K RX580 2304SP mining card
+Gigabyte 合集	Gigabyte collection
+Intel NUC 5、6、7、8 系列	Intel NUC 5, 6, 7, 8 series
+mini 主机	mini PC
+支持 BigSur<br />链接 2 支持最新的 AirportItlwm	Supports Big Sur<br />Link 2 supports the latest AirportItlwm
+小兵长期维护机型<br />网卡推荐：[BCM94360Z3](	Maintained long-term by daliansky<br />Recommended Wi-Fi card: [BCM94360Z3](
+Iris Plus 655 / HDMI+DP 音频	Iris Plus 655 / HDMI+DP audio
+云轩 H170	Yunxuan H170
+FEVM FN60G & V2 & WE 水冷	FEVM FN60G & V2 & WE liquid cooling
+Ryzen 5 5600H / AX210 修复 / Tahoe	Ryzen 5 5600H / AX210 fix / Tahoe
+macOS Tahoe, 锐利 HiDPI	macOS Tahoe, sharp HiDPI
+Ryzen + RTX 通用 EFI	Generic Ryzen + RTX EFI
+RTX 系列	RTX series
+AMD Ryzen + RTX 组合	AMD Ryzen + RTX combo
+Dell G15 风扇控制	Dell G15 fan control
+AWCC ACPI WMI 温控工具	AWCC ACPI WMI thermal tool
+OpenCore + 原生 kext（Metal/WiFi/BT/Ethernet）	OpenCore + native kexts (Metal/Wi-Fi/BT/Ethernet)
+QNCT 台式机	QNCT desktop
+Tahoe / AirDrop 走 ForbiddenItlwm	Tahoe / AirDrop through ForbiddenItlwm
+i7-8700 / 需 SecureBootModel=Disabled / Big Sur	i7-8700 / requires SecureBootModel=Disabled / Big Sur
+HD 630 / Sequoia / 睡眠唤醒	HD 630 / Sequoia / sleep and wake
+华南金牌 B75	Huanan Gold B75
+华南B85-ITX 黑苹果	Huanan B85-ITX Hackintosh
+i5-4690+16G、无独显、未安装wifi，声卡正常	i5-4690 + 16GB, no dGPU, no Wi-Fi installed, audio works
+七彩虹 战斧C.B360M-HD 魔音版 V20	Colorful Battle Axe C.B360M-HD Magic Sound V20
+铭瑄B760M 终结者 D4	Maxsun B760M Terminator D4
+旧款 UHD 620/630	Older UHD 620/630
+最稳定方案	Most stable option
+Metal 加速主力	Main Metal acceleration path
+12th/13th Gen 扩展	12th/13th Gen extension
+12th/13th Gen 扩展支持	12th/13th Gen extension support
+全 Intel Xe 系列	All Intel Xe series
+独立开发分支	Independent fork
+eDP handoff + 亮度修复	eDP handoff + brightness fix
+开源 Metal 驱动，Tahoe	Open-source Metal driver, Tahoe
+Gemini Lake 显卡加速	Gemini Lake GPU acceleration
+Lilu 插件，Metal/OpenGL（Mojave）	Lilu plugin, Metal/OpenGL (Mojave)
+Intel Xe (GuC 固件)	Intel Xe (GuC firmware)
+Lilu 插件：加载 GuC 70 + SLPC 调频	Lilu plugin: loads GuC 70 + SLPC frequency scaling
+开启 Ice Lake HDMI 输出	Enables Ice Lake HDMI output
+Lilu 插件：真实频率 / 功耗，解除 30W 限制	Lilu plugin: real clocks / power, lifts the 30W cap
+Legion 5 15IAX10 等	Legion 5 15IAX10 and more
+OpenCore UEFI 驱动，修复 vm_page_validate_no_references 内核 panic	OpenCore UEFI driver that fixes the vm_page_validate_no_references kernel panic
+实验性	Experimental
+WhateverXe 源码	WhateverXe sources
+Sequoia / 版本变更记录	Sequoia / changelog
+Tahoe / TAS2781 喇叭驱动	Tahoe / TAS2781 speaker driver
+Metal + Vulkan，基于 Linux i915 移植	Metal + Vulkan, ported from the Linux i915 driver
+macOS 26 桌面合成 / Vulkan	macOS 26 desktop compositing / Vulkan
+实验性，XeGfx + XeMTL + Mesa ANV	Experimental, XeGfx + XeMTL + Mesa ANV
+Metal / Vulkan 翻译层	Metal / Vulkan translation layer
+IOKit kext 基础驱动	IOKit kext base driver
+macOS Metal 驱动	macOS Metal driver
+Xe2 + 双 RX 6600	Xe2 + dual RX 6600
+双 GPU	Dual GPU
+**Arc B580**（8086:E20B）实测 / **B570**（E20C）0.1.4 起<br />Pro B60（E211）/ Pro B50（E212）下一版本<br />Pro B70（E223）需 boot-arg `-intelxe_allow_g31`	**Arc B580** (8086:E20B) tested / **B570** (E20C) from 0.1.4<br />Pro B60 (E211) / Pro B50 (E212) next release<br />Pro B70 (E223) needs boot-arg `-intelxe_allow_g31`
+Linux `xe` 风格内核驱动 + Mesa ANV + Metal-on-Vulkan + VideoToolbox	Linux `xe`-style kernel driver + Mesa ANV + Metal-on-Vulkan + VideoToolbox
+Arc A 系列 DG2（A750/A770/A580/A380/A310 + 移动版）	Arc A series DG2 (A750/A770/A580/A380/A310 + mobile)
+实验：A750 实机/虚拟机验证，需放宽 SIP + 关 AMFI 代码签名	Experimental: verified on a physical A750 and in a VM; needs relaxed SIP + AMFI code signing off
+26 Tahoe（26.7.1 实测）· 15 Sequoia（同源构建，未复测）· 仅 x86_64	26 Tahoe (measured on 26.7.1) · 15 Sequoia (same build, not retested) · x86_64 only
+OpenCore + Above 4G Decoding + Resizable BAR；单台 DisplayPort 显示器	OpenCore + Above 4G Decoding + Resizable BAR; single DisplayPort display
+GPU 合成、165fps 窗口拖动 / 180Hz、VRR、HiDPI、硬件光标、睡眠唤醒	GPU compositing, 165fps window dragging / 180Hz, VRR, HiDPI, hardware cursor, sleep/wake
+Metal **95.7k** · OpenCL **85.5k**（约为 Windows Vulkan/OpenCL 的 86% / 79%）	Metal **95.7k** · OpenCL **85.5k** (about 86% / 79% of Windows Vulkan/OpenCL)
+应用 / Chrome / 游戏；含光线追踪（`intel-rt`）；着色器磁盘缓存	Apps / Chrome / games; including ray tracing (`intel-rt`); on-disk shader cache
+经 Apple GL-over-Metal、OpenCL-over-Metal；可选 Zink 原生 GL	Via Apple GL-over-Metal, OpenCL-over-Metal; optional native GL through Zink
+Mesa ANV，可选 `-vulkan.zip` 供 Wine DXVK / vkd3d-proton 使用	Mesa ANV; optional `-vulkan.zip` for Wine DXVK / vkd3d-proton
+视频	Video
+H.264 / HEVC / AV1 / VP9 解码（4K 位精确且快于 Windows）；H.264 / HEVC / AV1 编码	H.264 / HEVC / AV1 / VP9 decode (4K bit-exact and faster than Windows); H.264 / HEVC / AV1 encode
+12-14 代 / Arrow Lake 可选 `HybridPM.kext`（Lilu 插件）恢复 P 核满频	12th-14th gen / Arrow Lake: optional `HybridPM.kext` (Lilu plugin) restores full P-core clocks
+Metal 插件 / AIR→SPIR-V 翻译器 / 加速 kext 来源	Metal plugin / AIR→SPIR-V translator / source of the accel kext
+翻译器原型	Translator prototype
+Vulkan 驱动	Vulkan driver
+另一路 Arc / Xe-LPG 尝试	Separate Arc / Xe-LPG attempt
+独立显卡主力驱动	Main discrete GPU driver
+iGPU 支持	iGPU support
+原生 kext，PSP/SMU/GPU 直接上电	Native kext, powers up PSP/SMU/GPU directly
+实验性，Metal via paravirtual GPU	Experimental, Metal via paravirtual GPU
+RX 9070 / 9060 XT 驱动合集	RX 9070 / 9060 XT driver collection
+kernel 驱动 + 分发工具	Kernel driver + distribution tooling
+Rust 实现的 Metal 3/4 驱动（开发中）	Metal 3/4 driver written in Rust (in development)
+高刷新率 / 多显示器	High refresh rate / multi-monitor
+全 AMD Radeon	All AMD Radeon
+Linux amdgpu 驱动移植	Port of the Linux amdgpu driver
+RDNA3 Navi 32（RX 7800 XT 首发）	RDNA3 Navi 32 (debut: RX 7800 XT)
+显示 / Vulkan (RADV) / Metal，研究原型	Display / Vulkan (RADV) / Metal, research prototype
+RX 9060 XT 驱动	RX 9060 XT driver
+实验性 Metal 驱动	Experimental Metal driver
+Tahiti VCE 编码	Tahiti VCE encoding
+Tahiti 系列 (HD 7000/R9)	Tahiti series (HD 7000/R9)
+H.264 硬件编码 + OCLP	H.264 hardware encoding + OCLP
+Tahoe / 基于 15XA 8745HS 扩展	Tahoe / extended from the 15XA 8745HS
+机械无界14 7840HS	Mechrevo Wujie 14 7840HS
+B450 独显	B450 with dGPU
+Tahoe 加速 / 音频 / Wi-Fi	Tahoe acceleration / audio / Wi-Fi
+Zen4 xHCI 修复	Zen4 xHCI fix
+天钡 GEM12	Tianbei GEM12
+天钡 G-FLIP	Tianbei G-FLIP
+MECHREVO 无界S 迷你 (F7BSC)	Mechrevo Wujie S mini (F7BSC)
+macOS 26 + 驱动补丁	macOS 26 + driver patches
+Ryzen 全系	All Ryzen
+Tahoe 预烘焙 EFI	Pre-baked Tahoe EFI
+AMD xHCI USB 修复	AMD xHCI USB fix
+**macOS 27 安装/升级工具**：将 OpenCore PC + NullMoth NVIDIA 驱动从 macOS 15/26 迁移到 macOS 27（Golden Gate），一键 Prepare / Cancel / Remove，Beta 阶段	**macOS 27 install/upgrade tool**: migrates an OpenCore PC + NullMoth NVIDIA driver from macOS 15/26 to macOS 27 (Golden Gate) with one-click Prepare / Cancel / Remove, beta stage
+构建 PC 上第一个 macOS 安装的基础工具	Base tooling for building the first macOS install on a PC
+NullMoth v3.0 混合 kext 构建 CI	NullMoth v3.0 hybrid kext build CI
+NVIDIA 音频支持	NVIDIA audio support
+nvmweb 备份	nvmweb mirror
+macOS 菜单栏 NVIDIA 监控	macOS menu-bar NVIDIA monitor
+Muxless 笔记本离屏渲染	Muxless laptop offscreen rendering
+RTX 3060 H.264 NVENC 实验	RTX 3060 H.264 NVENC experiment
+Maxwell GTX 960 Metal 实验	Maxwell GTX 960 Metal experiment
+全版本 NVIDIA RTX 支持	All NVIDIA RTX generations
+Rust CLI 自动配置	Rust CLI auto-configuration
+RTX 3060 开源驱动研究（Tahoe）	RTX 3060 open-source driver research (Tahoe)
+RTX 40 系计算驱动（AI/ML）	RTX 40-series compute driver (AI/ML)
+Intel x86-64 macOS 上用 NVIDIA 跑本地大模型：llama.cpp + CUDA 兼容库 + NVK（RTX 3080 / 4060 Ti / 5080 / 5060）	Local LLMs on NVIDIA under Intel x86-64 macOS: llama.cpp + CUDA compatibility layer + NVK (RTX 3080 / 4060 Ti / 5080 / 5060)
+UEFI pre-driver：解锁 NVIDIA GPU（Win/Linux/Hackintosh）	UEFI pre-driver: unlocks NVIDIA GPUs (Windows/Linux/Hackintosh)
+NullMoth 内核模块的部署层：GUI 安装器 + 自动 OpenCore 注入 / VRAM 缩放 / 回滚	Deployment layer for the NullMoth kernel modules: GUI installer + automatic OpenCore injection / VRAM scaling / rollback
+读取 Blackwell（RTX 50 系）笔记本 GPU 温度	Reads Blackwell (RTX 50 series) laptop GPU temperatures
+NullMoth 驱动下开启有线 Sidecar	Enables wired Sidecar under the NullMoth driver
+VirtualSMC 插件：NVIDIA 温度/功耗传感器	VirtualSMC plugin: NVIDIA temperature/power sensors
+Hackintosh 上的 iPhone 镜像原生客户端	Native iPhone Mirroring client for Hackintosh
+Hackintosh 上的 Touch-ID 支持（客户端）	Touch ID support on Hackintosh (client)
+原生（en0）	Native (en0)
+最成熟的 Hackintosh WiFi 方案，PCIe 转 M.2 网卡，淘宝大量现货	Most mature Hackintosh Wi-Fi option; PCIe-to-M.2 card, widely stocked on Taobao
+笔记本常见（MacBook），PCIe 转 USB 版本可外置使用	Common in MacBooks; the PCIe-to-USB version works externally
+较新芯片，部分 M.2 卡	Newer chip, some M.2 cards
+BCM94391 / BCM94360 系列	BCM94391 / BCM94360 series
+旧款 Mac 自带	Built into older Macs
+BCM 系列（其他）	BCM series (others)
+⚠️ 部分支持	⚠️ Partial
+多数 BCM94xx 系列可被 AirPort 驱动识别	Most BCM94xx cards are recognized by the AirPort driver
+传统博通网卡在 AppleVTD/IOMMU 开启下的 Lilu 插件（Tahoe）	Lilu plugin for legacy Broadcom cards with AppleVTD/IOMMU enabled (Tahoe)
+BCM4360 WiFi + AirDrop (AWDL) Lilu kext，无需 OCLP 根补丁	BCM4360 Wi-Fi + AirDrop (AWDL) Lilu kext, no OCLP root patch needed
+⚠️ AirDrop 受限	⚠️ AirDrop limited
+802.11ax，WPA2/WPA3，最常用 Intel M.2 方案	802.11ax, WPA2/WPA3, the most common Intel M.2 option
+Wi-Fi 7 / 6GHz，Tahoe 26 支持中	Wi-Fi 7 / 6GHz, bring-up in progress on Tahoe 26
+802.11ac（8260/8265 等）	802.11ac (8260/8265 etc.)
+802.11n/ac，较老但仍可用	802.11n/ac, older but still usable
+无需放宽 Apple Secure Boot	No need to relax Apple Secure Boot
+官方 Intel WiFi 驱动仓库	Official Intel Wi-Fi driver repository
+Intel WiFi 客户端	Intel Wi-Fi client
+AX210 AirDrop 修复	AX210 AirDrop fix
+Intel-AX210 指南	Intel AX210 guide
+AX210S PCIe 全版本	AX210S PCIe all versions
+AX210 PCIe 全版本	AX210 PCIe all versions
+Intel Wi-Fi AirDrop 实验	Intel Wi-Fi AirDrop experiment
+AX200 蓝牙修复	AX200 Bluetooth fix
+AX200 BT/AirDrop/Handoff/剪贴板	AX200 BT/AirDrop/Handoff/clipboard
+通用剪贴板 / Handoff / iPhone 热点	Universal clipboard / Handoff / iPhone hotspot
+Intel 蓝牙统一 kext（含固件）	Unified Intel Bluetooth kext (firmware included)
+笔记本常见，Tahoe/Sequoia	Common in laptops, Tahoe/Sequoia
+AirDrop / Continuity 支持	AirDrop / Continuity support
+Muxless 笔记本	Muxless laptop
+MT7921 蓝牙（Tahoe）	MT7921 Bluetooth (Tahoe)
+Foxconn 0489:E0CD，bluetoothd SRS 模式	Foxconn 0489:E0CD, bluetoothd SRS mode
+MT 蓝牙修复	MT Bluetooth fix
+bluetoothd 内存补丁（26.7.1/26.7.2）	bluetoothd memory patch (26.7.1/26.7.2)
+TP-Link TL-WN725N，IO80211 原生	TP-Link TL-WN725N, native IO80211
+RTW89 系列	RTW89 series
+通用 RTW89 kext	Generic RTW89 kext
+原生 AirPort 驱动	Native AirPort driver
+老款 USB 网卡	Older USB Wi-Fi cards
+macOS 26，软件 AWDL 支持 AirDrop	macOS 26, software AWDL for AirDrop
+Realtek 通用（IO80211）	Generic Realtek (IO80211)
+原生 IO80211 驱动	Native IO80211 driver
+首个 Realtek 原生 AirDrop / AWDL 实现	First native Realtek AirDrop / AWDL implementation
+RTL8821CE 蓝牙（Tahoe）	RTL8821CE Bluetooth (Tahoe)
+13D3:3558 固件加载 kext	13D3:3558 firmware loader kext
+AR946x / AR5Bxx 系列	AR946x / AR5Bxx series
+PCIe，实验性	PCIe, experimental
+OpenBSD 移植	OpenBSD port
+AirportWCN6855 + BluetoothWCN6855，原生 awdl0 / Tahoe	AirportWCN6855 + BluetoothWCN6855, native awdl0 / Tahoe
+小米 8265 AWDL 修复	Xiaomi 8265 AWDL fix
+原生 Hackintosh 诊断/修复工具：kext 检查	Native Hackintosh diagnosis/repair tool: kext checks
+监控 awdl0 / AirDrop / Continuity	Monitors awdl0 / AirDrop / Continuity
+AMFI 关闭时的 TCC 权限 GUI 管理	GUI for TCC permissions with AMFI disabled
+无 AMFI 时让 TCC 正常工作	Keeps TCC working without AMFI
+跨架构二进制翻译 / 固件互操作（目标 Apple M3 on x86-64，实验）	Cross-architecture binary translation / firmware interop (target: Apple M3 on x86-64, experimental)
+菜单栏 Ryzen 状态 + 灵动岛	Menu-bar Ryzen status + Dynamic Island
+EgisTec 0570 指纹采集	EgisTec 0570 fingerprint capture
+EgisTec 1c7a:0570 指纹采集工具	EgisTec 1c7a:0570 fingerprint capture tool
+ACP6x PDM 麦克风	ACP6x PDM microphone
+AMD ACP6x 数字麦克风 kext + HAL 插件	AMD ACP6x digital microphone kext + HAL plugin
+Sidecar x264 补丁	Sidecar x264 patch
+无线 Sidecar 的 libx264 用户态补丁	libx264 user-space patch for wireless Sidecar
+关机后 USB 又上电的 kext 修复	kext fix for USB powering back on after shutdown
+修 Apple Watch BLE RPA / PHY（非 Apple 蓝牙）	Fixes Apple Watch BLE RPA / PHY on non-Apple Bluetooth
+Framework 13 Pro 文档	Framework 13 Pro docs
+Framework 13 Pro 黑苹果记录	Framework 13 Pro Hackintosh notes
+无需 OCLP	No OCLP needed
+OCLP 博通 + Intel 混合	OCLP Broadcom + Intel mix
+现代 WiFi 支持	Modern Wi-Fi support
+隔空接力诊断工具	Continuity troubleshooting tool
+排障工具	Troubleshooting tool
+AWDL 开关面板	AWDL toggle panel
+控制 AirDrop 延迟	Controls AirDrop latency
+解锁 AirPlay 屏幕镜像（芯片无关）	Unlocks AirPlay screen mirroring (chip-agnostic)
+从 OpenKext 目录查找/校验/安装 kext 到 OpenCore	Find/verify/install kexts into OpenCore from the OpenKext catalog
+ocboot EFI 合集	ocboot EFI collection
+按品牌/系列拆分的 OpenCore EFI 配置仓库（ThinkPad X1/T/E/P/W、Lenovo Legion/天逸/昭阳/小新/YOGA、HP 战/星/ZBook、MSI、华为 等 40+ 个系列）	OpenCore EFI configs split by brand/series (ThinkPad X1/T/E/P/W, Lenovo Legion/Tianyi/Zhaoyang/Xiaoxin/YOGA, HP ProBook/EliteBook/ZBook, MSI, Huawei, 40+ series)
+自动创建可启动 OpenCore Hackintosh U 盘，无需手动编辑 config.plist	Creates a bootable OpenCore Hackintosh USB without hand-editing config.plist
+CLI + 桌面 GUI，按描述生成 OpenCore EFI	CLI + desktop GUI that generates an OpenCore EFI from a description
+Windows 下 GUI 构建 OpenCore Hackintosh EFI（硬件扫描 + ocvalidate 校验）	Builds an OpenCore Hackintosh EFI with a Windows GUI (hardware scan + ocvalidate checks)
+macOS 镜像 + 通用 OpenCore EFI 合集	macOS images + generic OpenCore EFI collection
+黑苹果工具包：办公/游戏/全能本/服务器四类机型完整教程（OpCore-Simplify + gibMacOS）	Hackintosh toolkit: full guides for office / gaming / all-round laptops and servers (OpCore-Simplify + gibMacOS)
+一键为兼容的笔记本/PC 生成 OpenCore Hackintosh	One-click OpenCore Hackintosh for compatible laptops/PCs
+按硬件自动生成 OpenCore EFI（★7.9k）	Generates an OpenCore EFI from your hardware (★7.9k)
+config.plist 编辑器（Qt）+ EFI Builder / SIP 计算	config.plist editor (Qt) + EFI builder / SIP calculation
+GitHub Actions 直连 Apple 生成可启动安装 ISO/DMG（★3.4k）	Bootable macOS installer ISO/DMG straight from Apple via GitHub Actions (★3.4k)
+原 headkaze/Hackintool 迁址，黑苹果工具瑞士军刀（★3.6k）	New home of headkaze/Hackintool, the Swiss army knife of Hackintoshing (★3.6k)
+OCLP 在 Intel 黑苹果上打补丁的简明指南	Concise guide to patching Intel Hackintoshes with OCLP
+HP ProBook/EliteBook 专用 OC 包生成器	OC package generator for HP ProBook/EliteBook
+原生 macOS OpenCore 主题编辑器（Swift/AppKit，含启动模拟）	Native macOS OpenCore theme editor (Swift/AppKit, with boot simulation)
+反向 Rosetta：在 Intel 上跑 ARM64 应用	Reverse Rosetta: run ARM64 apps on Intel
+CrossOver 走 NVK 原生路径（NVIDIA + 游戏）	CrossOver through the native NVK path (NVIDIA + games)
+OpenCore Mod 自动构建	OpenCore Mod automated builds
+Hackintosh Touch-ID 支持	Hackintosh Touch ID support
+kext：修现代待机 S0ix	kext: fixes modern standby S0ix
+ACPI 方式 USB 端口映射	USB port mapping via ACPI
+VideoToolbox 硬件编码 Lilu 插件	Lilu plugin for VideoToolbox hardware encoding
+Motorcomm YT6801 有线网卡 DriverKit 驱动	Motorcomm YT6801 Ethernet DriverKit driver
+完整 iMessage / AirDrop / Handoff / AirPlay	Full iMessage / AirDrop / Handoff / AirPlay
+**BCM94360Z4**（PCIe 转 M.2）	**BCM94360Z4** (PCIe to M.2)
+M.2 插槽直接安装	Fits an M.2 slot directly
+笔记本 M.2 插槽	Laptop M.2 slot
+**MediaTek MT7921/MT7922** 或 **Intel AX210/AX211**	**MediaTek MT7921/MT7922** or **Intel AX210/AX211**
+USB 外置（临时）	USB external (temporary)
+老笔记本	Older laptops
+台式机无 M.2 插槽	Desktop without an M.2 slot
+**BCM94360Z4 PCIe 卡** 或 **Intel AX210S PCIe 转接卡**	**BCM94360Z4 PCIe card** or **Intel AX210S PCIe adapter**
+**硬件兼容列表**	**Hardware compatibility list**
+黑苹果购买指南	Hackintosh buyers guide
+黑苹果安装学院	Hackintosh Installer University
+这个和本 repo 功能类似，既然作者开放了，我们也可以收录补充	Similar scope to this repo; the author opened it up, so we list it as a supplement
+黑苹果互助项目	Hackintosh mutual-aid project
+和本 repo 类似	Similar to this repo
+微信	WeChat
+支付宝	Alipay
