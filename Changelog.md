@@ -1,4 +1,34 @@
 ## 更新日志：
+
+- 2026年 12月 7日
+   - 新增机型（笔记本）：
+     - 华为 MateBook E 2022（DRC-WXX / i5-1130G7 / Iris Xe 9A40 / macOS Tahoe 26.7.3 / 双路 MIPI DSI OLED + 外接 2K120 HBR3）
+     - 华为 MateBook 14 2024（FLMH-XX / Core Ultra 5 125H / Arc Xe-LPG 7D55 / 2880x1920 OLED / Tahoe 26.7.3 双系统）
+     - 华为 MateBook 16s 2023（CurieG / i9-13900H / Iris Xe A7A0 / S0ix DC9 待机 / Tahoe 26.7.3）
+     - 华为 MateBook X Pro 2021（MACHD-WFE9Q / i7-1165G7 / Iris Xe 96EU / Sequoia 15.8.3 / OC 1.0.9）
+     - Dell Latitude 7290（i7 vPro 四核 / UHD 620 / Sequoia 15.8 / 原装 Intel 网卡）
+     - HP ProBook 440 G8（i5-1135G7 / Iris Xe / Tahoe 26 / WhateverXe + AMFIAnchor / OC 1.0.9）
+     - MSI Modern 14 C13M（MS-14J1 / i5-1335U / Iris Xe 80EU / Tahoe 26.7.1 / OC 1.0.8，内建音频未驱动）
+     - Acer Aspire E5-575（i3-6100U / Skylake / Monterey ~ Tahoe / 需自换 WiFi 网卡）
+     - Asus VivoBook X1405ZA（i3-1215U / Alder Lake / Tahoe 26 / OC 1.0.9 / SMBIOS MacBookPro16,2）
+     - RedmiBook Pro 14 2021 锐龙版（Ryzen 5 5500U / Vega 7 / NootedRed / Tahoe 26.7.3）
+   - 补充链接：
+     - Dell Latitude 7420（amirrhamzh / i5-1145G7 + Iris Xe / Sequoia 15.8.3 / OC 1.0.8）
+     - Panasonic Let's Note CF-SV9（Audrey-cn / i5-10310U / Sonoma 14.7.7 + Sequoia 15.6 双版本，与已有 BA4RQZ、Jerrytyhuang 仓库并列）
+     - Asus ROG STRIX Z490-E（CaiMingFang / i9-10900K + RTX 4060 Ti / NullMoth / Tahoe 26）
+   - 新增机型（台式机）：
+     - HP OMEN 40L（Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth RTX 40 系驱动栈 / Tahoe 实验，含 OpenCore 配置与诊断脚本）
+   - 新增驱动 & 工具：
+     - SimpleNvGpu（ItzVyral：RTX 5070 Ti Blackwell 实验驱动，IOKit kext + Metal→Vulkan 层 / macOS 26）
+     - GT 710 Kepler Tahoe（leonardo221：GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass 配置，葡语指南）
+     - HackintoshFP（brkbrlz16：华为 MateBook 16 的 Goodix 27c6:5125 指纹驱动，fppair 自建 PSK + TLS 1.2 PSK 会话 + 80x64 采图）
+     - HackintoshBar（AllanLny：菜单栏一键检查/更新 WhateverXe 等 kext）
+     - Kext-Viewer（maddog860：轻量查看当前已加载 kext）
+     - hackintosh-electron-igpu-fix（whoissava：AMD 核显下修 Electron 应用花屏，生成关闭 GPU 加速的启动器）
+     - LOQ-Vantage（xnpty：联想 LOQ / Legion 原生 macOS 硬件控制中心 + 无卡顿遥测）
+     - hackintosh-opencore-builder（fajrisilmi6-prog：OpenCore EFI 生成 Agent Skill，硬件审计 + SSDT + 两阶段 EFI）
+     - Corpnewt-Utilities-Downloader2（LAbyOne：Corpnewt 工具链下载器）
+     - huawei-battery-macos（matczaak：华为笔记本电池健康维护）
 - 2026年 12月 6日
    - 补充链接：
      - ThinkPad X1 Carbon Gen 8（liqili / macOS Ventura 13.7.8 / AX201 / OC 1.0.7，Wi-Fi + BT + AirDrop 实测）

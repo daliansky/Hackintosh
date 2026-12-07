@@ -604,3 +604,25 @@ USB 外置（临时）	USB external (temporary)
 和本 repo 类似	Similar to this repo
 微信	WeChat
 支付宝	Alipay
+- 新增机型（笔记本）：华为 MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3)、华为 MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe)、华为 MateBook 16s 2023 (i9-13900H / Tahoe)、华为 MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3)、Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8)、HP ProBook 440 G8 (i5-1135G7 / Tahoe 26)、MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1)、Acer Aspire E5-575 (i3-6100U / Skylake)、Asus VivoBook X1405ZA (i3-1215U / Tahoe)、RedmiBook Pro 14 2021 锐龙版 (5500U / NootedRed / Tahoe 26.7.3)	- New laptop models: Huawei MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3), Huawei MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe), Huawei MateBook 16s 2023 (i9-13900H / Tahoe), Huawei MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3), Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8), HP ProBook 440 G8 (i5-1135G7 / Tahoe 26), MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1), Acer Aspire E5-575 (i3-6100U / Skylake), Asus VivoBook X1405ZA (i3-1215U / Tahoe), RedmiBook Pro 14 2021 Ryzen Edition (5500U / NootedRed / Tahoe 26.7.3)
+- 新增驱动 & 工具：SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan)、GT 710 Kepler Tahoe 配置、Goodix 27c6:5125 指纹 (HackintoshFP)、HackintoshBar、Kext-Viewer、hackintosh-electron-igpu-fix、LOQ-Vantage、hackintosh-opencore-builder、Corpnewt-Utilities-Downloader2、huawei-battery-macos	- New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos
+i3-6100U / Skylake / Monterey ~ Tahoe / WiFi 需自换网卡	i3-6100U / Skylake / Monterey ~ Tahoe / replace Wi-Fi card
+i7 vPro 四核 / UHD 620 / Sequoia 15.8 / 原装 Intel 网卡	i7 vPro quad-core / UHD 620 / Sequoia 15.8 / stock Intel Wi-Fi
+Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / 冷启动 675MHz HDMI + 原生 VGA/CRT 修复<br />Jerrytyhuang：Sequoia 15.8.3 / AX201 / 离线安装包<br />Audrey-cn：i5-10310U / Sonoma 14.7.7 + Sequoia 15.6 双版本	Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / cold-boot 675MHz HDMI + native VGA/CRT fix<br />Jerrytyhuang: Sequoia 15.8.3 / AX201 / offline installer<br />Audrey-cn: i5-10310U / Sonoma 14.7.7 + Sequoia 15.6 dual versions
+i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3 / 双路 MIPI DSI OLED + 外接 2K120 HBR3	i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3 / dual MIPI DSI OLED + external 2K120 HBR3
+Core Ultra 5 125H / Arc Xe-LPG 7D55 / 2880x1920 OLED / Tahoe 26.7.3 双系统	Core Ultra 5 125H / Arc Xe-LPG 7D55 / 2880x1920 OLED / Tahoe 26.7.3 dual boot
+i9-13900H / Iris Xe A7A0 / S0ix DC9 待机 / Tahoe 26.7.3	i9-13900H / Iris Xe A7A0 / S0ix DC9 standby / Tahoe 26.7.3
+i5-1335U / Iris Xe 80EU / Tahoe 26.7.1 / OC 1.0.8（内建音频未驱动）	i5-1335U / Iris Xe 80EU / Tahoe 26.7.1 / OC 1.0.8 (onboard audio not working)
+RedmiBook Pro 14 2021 锐龙版 (5500U)	RedmiBook Pro 14 2021 Ryzen Edition (5500U)
+AMD AM5 + NullMoth RTX 40 系 / Tahoe 实验	AMD AM5 + NullMoth RTX 40 series / Tahoe experimental
+RTX 5070 Ti（Blackwell）实验驱动：IOKit kext + Metal→Vulkan 层 / macOS 26	Experimental RTX 5070 Ti (Blackwell) driver: IOKit kext + Metal→Vulkan layer / macOS 26
+GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass 配置（葡语指南）	GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass config (Portuguese guide)
+Goodix 27c6:5125 指纹	Goodix 27c6:5125 fingerprint
+华为 MateBook 16 指纹：fppair 自建 PSK + TLS 1.2 会话 + 80x64 采图（Tahoe）	Huawei MateBook 16 fingerprint: fppair self-paired PSK + TLS 1.2 session + 80x64 capture (Tahoe)
+菜单栏一键检查/更新 WhateverXe 等 kext	Menu bar one-click check/update for WhateverXe and other kexts
+轻量查看当前已加载 kext 列表	Lightweight viewer for currently loaded kexts
+AMD 核显下修 Electron 应用（Discord/Slack/VSCode）花屏：生成关闭 GPU 加速的启动器	Fix Electron apps (Discord/Slack/VSCode) glitching on AMD iGPU: generates launchers with GPU accel off
+联想 LOQ / Legion 原生 macOS 硬件控制中心 + 无卡顿遥测	Native macOS hardware control center + stutter-free telemetry for Lenovo LOQ / Legion
+OpenCore EFI 生成 Agent Skill：硬件审计 + SSDT + 两阶段 EFI	OpenCore EFI builder Agent Skill: hardware audit + SSDTs + two-stage EFI
+Corpnewt 工具链下载器	Corpnewt toolchain downloader
+华为笔记本电池健康维护	Huawei laptop battery health maintenance

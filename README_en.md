@@ -10,7 +10,13 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 6, 2026
+Last updated: December 7, 2026
+
+- New laptop models: Huawei MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3), Huawei MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe), Huawei MateBook 16s 2023 (i9-13900H / Tahoe), Huawei MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3), Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8), HP ProBook 440 G8 (i5-1135G7 / Tahoe 26), MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1), Acer Aspire E5-575 (i3-6100U / Skylake), Asus VivoBook X1405ZA (i3-1215U / Tahoe), RedmiBook Pro 14 2021 Ryzen Edition (5500U / NootedRed / Tahoe 26.7.3)
+- Added links: Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3), Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6), Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
+- New desktops: HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
+- New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos
+- December 6 update
 
 - Added links: ThinkPad X1 Carbon Gen 8 (liqili / Ventura 13.7.8 / OC 1.0.7), ThinkPad T14 Gen 1 (MultimediaLucario / Sequoia / OC 1.0.8), Panasonic Let's Note CF-SV9 (Jerrytyhuang / Sequoia 15.8.3 / AX201)
 - New desktops: Huanan X79 + Xeon E5-2670 v2 + RX 580 (Drovosek01 / Monterey 12.6.1)
@@ -25,14 +31,6 @@ Last updated: December 6, 2026
 - New laptop models (second batch): Lenovo Legion 5 Pro 2025 (Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 experimental), Lenovo Yoga Slim 6 14IRH8 (i7-13700H / WhateverXe / OLED), LG gram Style 16 16Z90RS (i5-1340P / Sequoia), Acer Swift 5 SF514-53T (i7-8565U / Sequoia)
 - New desktops (second batch): ASUS WS X299 SAGE/10G + 7980XE + Radeon VII (HAO build, Golden Gate 27)
 - New drivers & tools (second batch): ArcXe (Intel Arc DG2 driver), WCN6855-macOS (Qualcomm FastConnect 6900), RealtekBluetoothFirmware-RTL8821C, OpCore-Simplify, OCAuxiliaryTools, macos-iso-builder
-- December 4 update
-
-
-- New models: Razer Blade 16 2023 (i9-13950HX + RTX 4090 / Tahoe), Asus TUF F15 FX507ZC4 (i7-12700H / Sequoia), Asus TUF F15 FX506LHB (i5-10300H / Tahoe), MSI GF63 Thin 9RCX (Tahoe), Asus TUF FX504 (i7-8750H / Tahoe), Acer Nitro V15 (RTX 4050 + NullMoth / AMD), Hasee K670D (i5-9500 / Tahoe tested), Lenovo Lecoo N155A (Ryzen 7 H 255 / 780M / Tahoe), Intel NUC13VYKi5 (i5-1340P / Tahoe), Panasonic Let's Note CF-SV9 (CFLCdClkFix / Ventura), Kodlix GD70 (i7-12650H / Tahoe experimental), Asus ROG Flow X13 2023 (Ryzen / Sequoia+Tahoe)
-- Added links: ThinkPad X1 Carbon Gen 6 (rattawat007 OC / Monterey public build)
-- New models (second batch): Asus X1504ZA, Asus VivoBook X510URR / 16X K3605, Asus TUF FX507VV (archived), Asus ROG Zephyrus G14 GA402XV 2023, Asus Vivobook M3401QA, Dell Latitude 5320, Dell Vostro 3420, HP ProBook 450 G7, Lenovo IdeaPad 3 15ITL6, ThinkPad X1 Carbon Gen 9 / Gen 11, Lenovo Y7000P IRH8, Lenovo LOQ 15IAX9, Mechrevo Code01 Ver 2.0, RedmiBook Pro 15S 2021 / Pro 14 2022 / Pro 15 2023, H3C MegaBook 14 (Lunar Lake), Google Pixelbook Go, Panasonic CF-SV1, Surface Laptop 4, Chuwi AuBox, Beelink SER5 5600H
-- New desktops: Colorful CVN B450M GAMING + 3500X + RTX 2080 Ti, QNCT, MSI MAG Infinite S3 14th, Lenovo P330, Lenovo S510
-- New drivers & tools: RX 9070 / 9060 XT driver collection (ekremx25), IrisXeMetal (zep245), SMCNvidiaGPU, Mirra, RTLAirLink (native Realtek AirDrop), S0ixStandby, XHUB-Mapper, VPXFixUp, YT6801 Ethernet driver
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
 
@@ -145,6 +143,7 @@ Laptops
 | Acer Aspire E1-572G         | [Link](https://github.com/TonyStark10006/Acer_E1-572G_Hackintosh_EFI) |                                                              |                                                  |
 | Acer Aspire E5-575G         | [Link](https://github.com/Davone98/Hackintosh-Acer-Aspire-E5-575G) |                                                              |                                                  |
 | Acer Aspire E5-575G-53vg    | [Link](https://github.com/RabinPhaiju/acer-aspire-e5-575g-53vg-EFI)                                                                                                                                              |                                                                                      |                                            |
+| Acer Aspire E5-575 | [Link](https://github.com/nishansalian/acer-aspire-e5-575-hackintosh-efi) | | i3-6100U / Skylake / Monterey ~ Tahoe / replace Wi-Fi card |
 | Acer Aspire P3-171 | [Link](https://github.com/youheng7185/aspire-p3-171-opencore-efi) | | |
 | Acer Aspire V 15 V5-591G    | [Link](https://github.com/kushwavez/acer-aspire-v5-591g-clover-efi) |                                                              |                                                  |
 | Acer Aspire V3-371 | [Link](https://github.com/WhosPix3l/Aspire-V3-EFI) | | |
@@ -340,6 +339,7 @@ Laptops
 | ASUS ROG Strix SCAR 3                | [Link](https://github.com/DongLinghe/ROG-SCAR-III-Hackintosh-EFI) |                                                              |                                                              |
 | ASUS ROG Strix G (2021)           | [Link](https://github.com/JOJOJ812/G531-hackintosh)          |                                                              |                                                              |
 | Asus Vivobook 15 X1504ZA | [Link](https://github.com/jigyanshu-codes/ASUS-X1504ZA-AlderLake-Hackintosh) | | i5-1235U / Iris Xe 1536MB / Tahoe 26.7.2 + Sequoia + Sonoma |
+| Asus VivoBook X1405ZA | [Link](https://github.com/Chylla555/ASUS-VivoBook-X1405ZA-Hackintosh-Tahoe) | | i3-1215U / Alder Lake / Tahoe 26 / OC 1.0.9 / MacBookPro16,2 |
 | Asus VivoBook X510URR | [Link](https://github.com/framework-res/hackintosh-asus-vivobook-x510urr-tahoe) | | macOS Tahoe 26.x |
 | Asus VivoBook 16X (K3605 / X1605) | [Link](https://github.com/Heitorpoggi/ASUS-VivoBook-16X-Hackintosh-) | | i5-12500H / Iris Xe 80EU / Tahoe |
 | Asus TUF Gaming F15 FX507VV | [Link](https://github.com/leoxu0507-glitch/asus-fx507vv-tahoe-hackintosh) | | i7-13700H / RTX 4060 Metal 3 / AX201 / Tahoe (archived) |
@@ -469,7 +469,8 @@ Laptops
 | Dell Latitude E7470                        | [Link](https://github.com/adityabakare/macOS-Dell-Latitude-E7470) |                                                              | Works on the PRECISION 7710      |
 | Dell Latitude E7480                        | [Link](https://github.com/TranNgocKhoa/Dell-Latitude-E7480-Hackintosh) [Link](https://github.com/Lovely-XPP/Dell-Latitude-E7480-Hackintosh)|                                                              |                                                              |
 | Dell Latitude E7490                        | [Link](https://github.com/Swung0x48/Dell-Latitude-7490-Hackintosh-EFI) |                                                              |                                                              |
-| Dell Latitude 7420 | [Link](https://github.com/log1cs/opencore-latitude7200) |  | OpenCore |
+| Dell Latitude 7420 | [Link](https://github.com/log1cs/opencore-latitude7200) [Link](https://github.com/amirrhamzh/Dell-Latitude-7420-EFI) |  | OpenCore / i5-1145G7 + Iris Xe / Sequoia 15.8.3 / OC 1.0.8 |
+| Dell Latitude 7290 | [Link](https://github.com/Chopper12320/Latitude7290Hackintosh) |  | i7 vPro quad-core / UHD 620 / Sequoia 15.8 / stock Intel Wi-Fi |
 | Dell OptiPlex 780 | [Link](https://github.com/Lost-Entrepreneur439/optiplex-780-mt-hackintosh) |  | OpenCore |
 | DELL Optiplex 3040 | [Link](https://github.com/Sanqing678/DELL-Optiplex-3040-Hackintosh) |  | OpenCore | i5-6600T | Intel HD Graphics |
 | Dell OptiPlex 3020 MT | [Link](https://github.com/mokk731/Dell-Optiplex-3020MT-OpenCore-EFI) | | Up to  Monterey 12 |
@@ -650,6 +651,7 @@ Laptops
 | HP ProBook 440 G2                               |                                                              |                                                              |                                                              |
 | HP ProBook 440 G3                               | [Link](https://github.com/code0Artuh/EFI-Probook-440-G3)     |                                                              |                                                              |
 | HP Probook 440 G6                               | [Link](https://github.com/fjh1997/HP_Probook_440_G6_hackintosh) |                                                              |                                                              |
+| HP ProBook 440 G8 | [Link](https://github.com/prantopream420/HP-ProBook-440-G8-Hackintosh-Tahoe) | | i5-1135G7 / Iris Xe / Tahoe 26 / WhateverXe + AMFIAnchor / OC 1.0.9 |
 | HP Probook 450 G5                               | [Link](https://github.com/Flashminat0/hp-probook-450-g5-big-sur-opencore-efi-files) |                                                              |                                                              |
 | HP ProBook 470 G1                               | [Link](https://github.com/mavethee/Hackintosh-OpenCore-HP-ProBook-470-G1) |                                                              |                                                              |
 | HP ProBook 650 G1                               | [Link](https://github.com/Hologos/hackintosh-hp-probook-650-g1) |                                                              |                                                              |
@@ -709,7 +711,7 @@ Laptops
 | HP-ProDesk-400-G5-SFF | [Link](https://github.com/Sanqing678/HP-ProDesk-400-G5-SFF-Hackintosh) |  | OpenCore | i3-8100 | Intel UHD Graphics |
 | HP-Elite-X2-1012-G2 | [Link](https://github.com/Sanqing678/HP-Elite-X2-1012-G2-Hackintosh) |  | OpenCore | i5-7200U | Intel HD Graphics |
 | PANASONIC-CFLV8-1T | [Link](https://github.com/Sanqing678/PANASONIC-CFLV8-1T-Hackintosh) |  | OpenCore | i5-8365U | Intel UHD Graphics |
-| Panasonic Let's Note CF-SV9 | [Link](https://github.com/BA4RQZ/Panasonic-CF-SV9-Hackintosh-EFI) [Link](https://github.com/Jerrytyhuang/panasonic-cfsv9-hackintosh) | | Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / cold-boot 675MHz HDMI + native VGA/CRT fix<br />Jerrytyhuang: Sequoia 15.8.3 / AX201 / offline installer |
+| Panasonic Let's Note CF-SV9 | [Link](https://github.com/BA4RQZ/Panasonic-CF-SV9-Hackintosh-EFI) [Link](https://github.com/Jerrytyhuang/panasonic-cfsv9-hackintosh) [Link](https://github.com/Audrey-cn/cf-sv9-hackintosh) | | Comet Lake-U62 / macOS Ventura 13.7.8 / CflCdClkFix.kext / cold-boot 675MHz HDMI + native VGA/CRT fix<br />Jerrytyhuang: Sequoia 15.8.3 / AX201 / offline installer<br />Audrey-cn: i5-10310U / Sonoma 14.7.7 + Sequoia 15.6 dual versions |
 | Ideapad-330 for-Tahoe | [Link](https://github.com/lucmsilva651/Ideapad-330-Hackintosh-EFI-for-Tahoe) |  |  |
 | ryzen-7-5700u | [Link](https://github.com/pietrovieira/hackintosh-ryzen-7-5700u-opencore-efi) |  | OpenCore | Ryzen 7 5700U | AMD Radeon Radeon Vega |
 | HP-DV6 | [Link](https://github.com/hackintosh-user/HP-DV6-EFI) |  | OpenCore |
@@ -754,6 +756,10 @@ Laptops
 | Honor Magicbook-Pro-16.1  | [Link](https://github.com/GatesYang/Magicbook-Pro-16.1-Hackintosh) |                                                              |                                                              |
 | Huawei MateBook 14 2020 | [Link](https://github.com/Zero-zer0/Matebook_13_14_2020_Hackintosh_OpenCore) |                                                              | Huawei MateBook 13 / 14 2020 10th-gen, universal                         |
 | Honor Magicbook Pro 2020 R7-4800H| [Link](https://github.com/Pinghigh/Magicbook-Pro-2020-R7-4800H-Hackintosh) |                                                              | Honor Magicbook Pro 2020 R7-4800H (aka. HLYL-WXX9)   |
+| Huawei MateBook E 2022 (DRC-WXX) | [Link](https://github.com/Huajidows/DRC-WXX-Hackintosh) | | i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3 / dual MIPI DSI OLED + external 2K120 HBR3 |
+| Huawei MateBook 14 2024 (FLMH-XX) | [Link](https://github.com/blackrion/hackintosh-matebook14-tahoe) | | Core Ultra 5 125H / Arc Xe-LPG 7D55 / 2880x1920 OLED / Tahoe 26.7.3 dual boot |
+| Huawei MateBook 16s 2023 (CurieG) | [Link](https://github.com/guojunwh/Huawei-MateBook-16s-2023-Hackintosh) | | i9-13900H / Iris Xe A7A0 / S0ix DC9 standby / Tahoe 26.7.3 |
+| Huawei MateBook X Pro 2021 (MACHD-WFE9Q) | [Link](https://github.com/MoeOxygen/MACHD-WFE9Q-Sequoia) | | i7-1165G7 / Iris Xe 96EU / Sequoia 15.8.3 / OC 1.0.9 |
 
 ### Lenovo
 
@@ -1066,6 +1072,7 @@ Laptops
 | MSI GT60 16F4 | [Link](https://github.com/lakent/MSI-16F4-Hackintosh) | | |
 | MSI GV62 7RE              | [Link](https://github.com/amogh-w/Hackintosh-MSI-GV62-7RE)                                                                                                                                                |                                                                                      |                 |
 | MSI H510M | [Link](https://github.com/oasteroasteroaster-jpg/EFI-MSI-H510M-A-PRO-i5-10400F-RX580) |  | OpenCore | i5-10400F |
+| MSI Modern 14 C13M (MS-14J1) | [Link](https://github.com/AadiVIP/msi-modern-14-c13m-tahoe) | | i5-1335U / Iris Xe 80EU / Tahoe 26.7.1 / OC 1.0.8 (onboard audio not working) |
 | MSI Modern 15 A10M        | [Link](https://github.com/hla63/Msi-modern-15-Hackintosh) [Link](https://github.com/AndresGarciaSobrado91/MSI-Modern15-Hackintosh)                                                                        |                                                                                      |                 |
 | MSI Modern 15 A5M         | [Link](https://github.com/saeidex/ryzentosh-msi-modern-15)                                                                                                                                                |                                                                                      | AMD Ryzen 5 5500u |
 | MSI PL62 7RC              | [Link](https://github.com/juanlatorre/MSI-PL62-7RC-OC-Hackintosh)                                                                                                                                         |                                                                                      | Intel i5-7300HQ |
@@ -1180,6 +1187,7 @@ Laptops
 | Redmi G 2020 | [Link](https://github.com/HarmonyHI/RedmiG2020-Hackintosh) | | i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows dual boot |
 | RedmiBook Pro 15S 2021 (XMA2007-BJ) | [Link](https://github.com/cssn12333/RedmiBook-Pro-15S-2021-Hackintosh) | | Ryzen 5 5600H / RTL8852AE / NootedRed 1.2.4 / Sequoia 15.7.5 |
 | RedmiBook Pro 14 2022 Ryzen (6800H) | [Link](https://github.com/wzh4869/RedmiBook-Pro14-2022-Ryzen-Hackintosh) | | 680M Metal / 120Hz internal display / Tahoe 26.7.2 |
+| RedmiBook Pro 14 2021 Ryzen Edition (5500U) | [Link](https://github.com/740941097zcy-bot/redmibook-pro-14-5500u-hackintosh) | | Ryzen 5 5500U / Vega 7 / NootedRed / Tahoe 26.7.3 |
 | Redmi Book Pro 15 2023 | [Link](https://github.com/Yiozolm/EFI) | | nullarc native mode |
 
 ### Intel
@@ -1522,7 +1530,7 @@ Laptops
 | Asus Z490 A GAMING             | [Link](https://github.com/ngocdoan/hackintosh-z490-A-Gaming-10900k-5700) [Link](https://github.com/evenlinyf/hackintosh-EFI-Z490A-i710700k-5700xt) |          | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Asus ROG STRIX Z490-A Gaming | [Link](https://github.com/evenlinyf/hackintosh-EFI-Z490A-i710700k-5700xt) | | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Asus ROG Here                  | [Link](https://github.com/kreactnative/EFI-z490-rog-hero-XII-10900k-bigSur) |          | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
-| Asus ROG STRIX Z490-E          | [Link](https://github.com/taoche/Z490-E-Hackintosh)          |          | i7-10700k + RX5700XT<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
+| Asus ROG STRIX Z490-E          | [Link](https://github.com/taoche/Z490-E-Hackintosh) [Link](https://github.com/CaiMingFang/EFI-AsusZ490-E-i9-10900K-4060Ti-Hackintosh-Tahoe)          |          | i7-10700k + RX5700XT<br />CaiMingFang: i9-10900K + RTX 4060 Ti / Tahoe 26 / NullMoth<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Asus ROG STRIX Z490-F GAMING | [Link](https://github.com/ocean-bee/asus-strix-z490f-hackintosh) | | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Asus ROG STRIZX Z490I          | [Link](https://github.com/jergoo/Hackintosh-ROG-STRIX-Z490I) |          | OC: i7-10700k + Radeon VII                                   |
 | Asus ROG STRIX Z490-G WIFI     | [Link](https://github.com/DiZhou92/ROG-STRIX-Z490-G-WIFI-ASUS) [Link](https://github.com/tienthanght96/Asus-Rog-Z490-G-Hackintosh) [Link](https://github.com/LightFocus/ASUS-ROG-STRIX-Z490G-Hackintosh) |          |                                                              |
@@ -1901,6 +1909,7 @@ Laptops
 | Sony PS5 (Zen 2 SoC) | [Link](https://github.com/Forte500/PS5-Hackintosh) | | OpenCore + native kexts (Metal/Wi-Fi/BT/Ethernet) |
 | Colorful CVN B450M GAMING + 3500X + RTX 2080 Ti | [Link](https://github.com/sjqwert/cvn-b450m-hackintosh) | | NullMoth + SimpleHDA / Tahoe 26.7.2 |
 | QNCT desktop | [Link](https://github.com/shubolab/qnct-tahoe-hackintosh) | | macOS 26 Tahoe EFI |
+| HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti) | [Link](https://github.com/OrcaWaveX/AMD-AM5-RTX40-Hackintosh) | | AMD AM5 + NullMoth RTX 40 series / Tahoe experimental |
 | MSI MAG Infinite S3 14th | [Link](https://github.com/at3mic/hackintosh-mag) | | Tahoe / AirDrop through ForbiddenItlwm |
 | Lenovo P330 | [Link](https://github.com/diepnt90/hackintosh_p330) | | i7-8700 / requires SecureBootModel=Disabled / Big Sur |
 | Lenovo S510 | [Link](https://github.com/fredricprem/Lenovo-S510-Hackintosh) | | i5-6400 / HD 530 / Monterey |
@@ -2185,6 +2194,8 @@ NVIDIA GPUs get Metal acceleration on Hackintosh through the NullMoth / nvidia-m
 | SMCNvidiaGPU | [zzzyy678](https://github.com/zzzyy678/SMCNvidiaGPU) | VirtualSMC plugin: NVIDIA temperature/power sensors |
 | Mirra | [eiyuumiru](https://github.com/eiyuumiru/Mirra) | Native iPhone Mirroring client for Hackintosh |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Touch ID support on Hackintosh (client) |
+| SimpleNvGpu | [ItzVyral](https://github.com/ItzVyral/SimpleNvGpu) | Experimental RTX 5070 Ti (Blackwell) driver: IOKit kext + Metal→Vulkan layer / macOS 26 |
+| GT 710 Kepler Tahoe | [leonardo221](https://github.com/leonardo221/gt710-kepler-tahoe) | GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass config (Portuguese guide) |
 
 
 ### Wi-Fi card support list
@@ -2280,6 +2291,7 @@ Reference projects:
 | Armito | [SoulDotPrime](https://github.com/SoulDotPrime/Armito) | Cross-architecture binary translation / firmware interop (target: Apple M3 on x86-64, experimental) |
 | ryzenstatus-utils | [DrogaBox](https://github.com/DrogaBox/ryzenstatus-utils) | Menu-bar Ryzen status + Dynamic Island |
 | EgisTec 0570 fingerprint capture | [huangjie2023](https://github.com/huangjie2023/egis0570-macos) | EgisTec 1c7a:0570 fingerprint capture tool |
+| Goodix 27c6:5125 fingerprint | [brkbrlz16](https://github.com/brkbrlz16/HackintoshFP) | Huawei MateBook 16 fingerprint: fppair self-paired PSK + TLS 1.2 session + 80x64 capture (Tahoe) |
 | ACP6x PDM microphone | [Game-5040](https://github.com/Game-5040/acp6x-pdm-macos) | AMD ACP6x digital microphone kext + HAL plugin |
 | Sidecar x264 patch | [batqwq](https://github.com/batqwq/hackintosh-sidecar-x264) | libx264 user-space patch for wireless Sidecar |
 | s5usbkill | [Game-5040](https://github.com/Game-5040/s5usbkill-macos) | kext fix for USB powering back on after shutdown |
@@ -2308,6 +2320,13 @@ Reference projects:
 | Champollion | [Sparta11102](https://github.com/Sparta11102/Champollion) | Reverse Rosetta: run ARM64 apps on Intel |
 | cross-metal-to-nvk | [NoahSizemore](https://github.com/NoahSizemore/cross-metal-to-nvk) | CrossOver through the native NVK path (NVIDIA + games) |
 | OpenCore_Patch_Build | [wjz304](https://github.com/wjz304/OpenCore_Patch_Build) | OpenCore Mod automated builds |
+| HackintoshBar | [AllanLny](https://github.com/AllanLny/HackintoshBar) | Menu bar one-click check/update for WhateverXe and other kexts |
+| Kext-Viewer | [maddog860](https://github.com/maddog860/Kext-Viewer) | Lightweight viewer for currently loaded kexts |
+| hackintosh-electron-igpu-fix | [whoissava](https://github.com/whoissava/hackintosh-electron-igpu-fix) | Fix Electron apps (Discord/Slack/VSCode) glitching on AMD iGPU: generates launchers with GPU accel off |
+| LOQ-Vantage | [xnpty](https://github.com/xnpty/LOQ-Vantage) | Native macOS hardware control center + stutter-free telemetry for Lenovo LOQ / Legion |
+| hackintosh-opencore-builder | [fajrisilmi6-prog](https://github.com/fajrisilmi6-prog/hackintosh-opencore-builder) | OpenCore EFI builder Agent Skill: hardware audit + SSDTs + two-stage EFI |
+| Corpnewt-Utilities-Downloader2 | [LAbyOne](https://github.com/LAbyOne/Corpnewt-Utilities-Downloader2) | Corpnewt toolchain downloader |
+| huawei-battery-macos | [matczaak](https://github.com/matczaak/huawei-battery-macos) | Huawei laptop battery health maintenance |
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh Touch ID support |
 | S0ixStandby | [labrouss](https://github.com/labrouss/S0ixStandby) | kext: fixes modern standby S0ix |
 | XHUB-Mapper | [5T33Z0](https://github.com/5T33Z0/XHUB-Mapper) | USB port mapping via ACPI |
