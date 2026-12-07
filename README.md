@@ -15,7 +15,7 @@
 - 新增机型（笔记本）：华为 MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3)、华为 MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe)、华为 MateBook 16s 2023 (i9-13900H / Tahoe)、华为 MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3)、Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8)、HP ProBook 440 G8 (i5-1135G7 / Tahoe 26)、MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1)、Acer Aspire E5-575 (i3-6100U / Skylake)、Asus VivoBook X1405ZA (i3-1215U / Tahoe)、RedmiBook Pro 14 2021 锐龙版 (5500U / NootedRed / Tahoe 26.7.3)
 - 补充链接：Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3)、Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6)、Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
 - 新增台式机：HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
-- 新增驱动 & 工具：SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan)、GT 710 Kepler Tahoe 配置、Goodix 27c6:5125 指纹 (HackintoshFP)、HackintoshBar、Kext-Viewer、hackintosh-electron-igpu-fix、LOQ-Vantage、hackintosh-opencore-builder、Corpnewt-Utilities-Downloader2、huawei-battery-macos
+- 新增驱动 & 工具：SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan)、GT 710 Kepler Tahoe 配置、Goodix 27c6:5125 指纹 (HackintoshFP)、HackintoshBar、Kext-Viewer、hackintosh-electron-igpu-fix、LOQ-Vantage、hackintosh-opencore-builder、Corpnewt-Utilities-Downloader2、huawei-battery-macos、Reims-Go（Windows 主机 GPU 加速 macOS 虚拟机）
 - 表格修正：NVIDIA（NullMoth 驱动）表首行改为原作者 nullmoth/nvidia-macos-driver (★4653)，riyueGHB、Abdelhameed123 调整为衍生/备份镜像仓库
 - 以下为 12月6日 更新
 
@@ -2334,6 +2334,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | XHUB-Mapper | [5T33Z0](https://github.com/5T33Z0/XHUB-Mapper) | ACPI 方式 USB 端口映射 |
 | VPXFixUp | [medkintos](https://github.com/medkintos/VPXFixUp) | VideoToolbox 硬件编码 Lilu 插件 |
 | YT6801（Motorcomm） | [MiniYv](https://github.com/MiniYv/yt6801-for-macOS) | Motorcomm YT6801 有线网卡 DriverKit 驱动 |
+| Reims-Go | [Nwflower](https://github.com/Nwflower/Reims-Go) | Windows 端一键跑 GPU 加速 macOS 虚拟机（QEMU + reims-vgpu / Vulkan vGPU + WHPX），macOS Tahoe 26，需 Vulkan 独显（当前实测 NVIDIA RTX）+ 16 GB RAM + 150 GB 空间，★2.7k（虚拟化方案，非实机安装） |
 
 #### 选购建议
 

@@ -112,5 +112,5 @@ git commit -m "sync: ..." && git push origin hexo
 - 同步脚本每次都会报 `✓ 已更新: 更新日志折叠块`，因为它把 `./Changelog.md` 改成 GitHub 绝对 URL，非字节相同属正常。
 - `hexo d` 的百度推送报 `over quota`，不阻塞发布。
 - 折叠日志是手工裁剪的，脚本不会自动清理，每次新增都要自己执行第 4 步。
-- 不收：虚拟机工具（`quickemu`、`DarwinKVM`）、空壳模板（`ocboot/*`）、README 404 的仓库。
+- 不收：虚拟机工具（`quickemu`、`DarwinKVM`）、空壳模板（`ocboot/*`）、README 404 的仓库。唯一例外是 `Nwflower/Reims-Go`（★2.7k，Windows 端 GPU 加速 macOS 虚拟机），已按用户要求收录进「其他」表。
 - Git 身份未配置时提交显示 `sky <sky@skydeMac-Pro.local>`。

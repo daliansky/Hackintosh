@@ -29,6 +29,7 @@
      - hackintosh-opencore-builder（fajrisilmi6-prog：OpenCore EFI 生成 Agent Skill，硬件审计 + SSDT + 两阶段 EFI）
      - Corpnewt-Utilities-Downloader2（LAbyOne：Corpnewt 工具链下载器）
      - huawei-battery-macos（matczaak：华为笔记本电池健康维护）
+     - Reims-Go（Nwflower：Windows 10/11 上 QEMU + reims-vgpu 的 Vulkan vGPU + WHPX 跑 GPU 加速 macOS 虚拟机，Tahoe 26；需 BIOS 虚拟化 + Vulkan 独显（实测 NVIDIA RTX）+ 16 GB RAM + 150 GB 磁盘，★2.7k，虚拟化方案非实机安装，AMD/核显尚未验证）
     - 表格修正：
       - NVIDIA（NullMoth 驱动）表首行改为原作者仓库 nullmoth/nvidia-macos-driver（★4653），原 riyueGHB、Abdelhameed123 两项下移至备份行之后，标注为「非官方衍生/备份镜像」，避免把衍生仓库误当成本尊
 - 2026年 12月 6日

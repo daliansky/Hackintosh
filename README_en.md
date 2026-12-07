@@ -15,7 +15,7 @@ Last updated: December 7, 2026
 - New laptop models: Huawei MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3), Huawei MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe), Huawei MateBook 16s 2023 (i9-13900H / Tahoe), Huawei MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3), Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8), HP ProBook 440 G8 (i5-1135G7 / Tahoe 26), MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1), Acer Aspire E5-575 (i3-6100U / Skylake), Asus VivoBook X1405ZA (i3-1215U / Tahoe), RedmiBook Pro 14 2021 Ryzen Edition (5500U / NootedRed / Tahoe 26.7.3)
 - Added links: Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3), Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6), Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
 - New desktops: HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
-- New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos
+- New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos, Reims-Go (GPU-accelerated macOS VM on a Windows host)
 - Table fix: the first row of the NVIDIA (NullMoth driver) table now points to the original author repo nullmoth/nvidia-macos-driver (★4653); riyueGHB and Abdelhameed123 moved down and marked as derivative/backup mirrors
 - December 6 update
 
@@ -2334,6 +2334,7 @@ Reference projects:
 | XHUB-Mapper | [5T33Z0](https://github.com/5T33Z0/XHUB-Mapper) | USB port mapping via ACPI |
 | VPXFixUp | [medkintos](https://github.com/medkintos/VPXFixUp) | Lilu plugin for VideoToolbox hardware encoding |
 | YT6801 (Motorcomm) | [MiniYv](https://github.com/MiniYv/yt6801-for-macOS) | Motorcomm YT6801 Ethernet DriverKit driver |
+| Reims-Go | [Nwflower](https://github.com/Nwflower/Reims-Go) | One-click GPU-accelerated macOS VM on Windows (QEMU + reims-vgpu / Vulkan vGPU + WHPX), macOS Tahoe 26; needs a Vulkan discrete GPU (NVIDIA RTX tested so far) + 16 GB RAM + 150 GB free space; ★2.7k (virtualization, not a bare-metal install) |
 
 #### Buying advice
 
