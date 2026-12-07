@@ -13,7 +13,7 @@
 Last updated: December 7, 2026
 
 - New laptop models: Huawei MateBook E 2022 (i5-1130G7 / Iris Xe 9A40 / Tahoe 26.7.3), Huawei MateBook 14 2024 (Ultra 5 125H / Arc Xe-LPG / Tahoe), Huawei MateBook 16s 2023 (i9-13900H / Tahoe), Huawei MateBook X Pro 2021 (i7-1165G7 / Sequoia 15.8.3), Dell Latitude 7290 (i7 vPro / UHD 620 / Sequoia 15.8), HP ProBook 440 G8 (i5-1135G7 / Tahoe 26), MSI Modern 14 C13M (i5-1335U / Tahoe 26.7.1), Acer Aspire E5-575 (i3-6100U / Skylake), Asus VivoBook X1405ZA (i3-1215U / Tahoe), RedmiBook Pro 14 2021 Ryzen Edition (5500U / NootedRed / Tahoe 26.7.3)
-- Added links: Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3), Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6), Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
+- Added links: Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3), Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6), Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe), ASUS TUF A14 FA401UU (tianang051-art / RTX 4050 + 780M / Tahoe 26.7.3)
 - New desktops: HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
 - New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos, Reims-Go (GPU-accelerated macOS VM on a Windows host)
 - Table fix: the first row of the NVIDIA (NullMoth driver) table now points to the original author repo nullmoth/nvidia-macos-driver (★4653); riyueGHB and Abdelhameed123 moved down and marked as derivative/backup mirrors
@@ -1293,7 +1293,7 @@ Laptops
 | Dell G15 5511 | [Wetgoto](https://github.com/Wetgoto/Dell-G15-5511-macOS-15-EFI) | RTX 3060 | i7-11800H / Sequoia |
 | HP Victus 15 fa2xxx | [utsabzz](https://github.com/utsabzz/HP-Victus-15-EFI-Sequoia) | RTX 4050 | Muxless / Sequoia |
 | HP Victus 15 fa0xxx | [TrDiTu](https://github.com/TrDiTu/Hackintosh-victus-15-fa0xxx-i7-12650H) | RTX 3050 Ti | i7-12650H / Tahoe |
-| ASUS TUF A14 | [LiamZhaofor](https://github.com/LiamZhaofor/asus-tuf-a14-fa401uu-hackintosh) | RTX 4050 | Ryzen 7 8845H / Sequoia |
+| ASUS TUF A14 | [LiamZhaofor](https://github.com/LiamZhaofor/asus-tuf-a14-fa401uu-hackintosh) [Link](https://github.com/tianang051-art/ASUS-FA401UU-Tahoe-EFI) | RTX 4050 | Ryzen 7 8845H / Sequoia + Tahoe 26.7.3 (sleep unavailable / 780M not driven) |
 | Gigabyte Gaming A16 | [ductruongvu23](https://github.com/ductruongvu23/hackintosh-gigabyte-a16) | RTX 5050 | i7-13620H / Tahoe |
 | Acer AN515 | [CGR-MIX](https://github.com/CGR-MIX/AN515-macOS-Tahoe) | RTX | Tahoe |
 | Mechrevo Aurora X | [YSKeLi](https://github.com/YSKeLi/MECHREVO-JIGUANG-Hackintosh-EFI) | RTX 5060 | i7-13700HX / hybrid graphics |

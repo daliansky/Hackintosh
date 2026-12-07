@@ -16,6 +16,7 @@
      - Dell Latitude 7420（amirrhamzh / i5-1145G7 + Iris Xe / Sequoia 15.8.3 / OC 1.0.8）
      - Panasonic Let's Note CF-SV9（Audrey-cn / i5-10310U / Sonoma 14.7.7 + Sequoia 15.6 双版本，与已有 BA4RQZ、Jerrytyhuang 仓库并列）
      - Asus ROG STRIX Z490-E（CaiMingFang / i9-10900K + RTX 4060 Ti / NullMoth / Tahoe 26）
+     - ASUS TUF Gaming A14 FA401UU（tianang051-art / Ryzen 7 8845H + RTX 4050 6GB + Radeon 780M / AirportWCN6855 Wi-Fi + 蓝牙 / Tahoe 26.7.3 Build 25G342 / OC 1.0.8 / SMBIOS MacBookPro16,2；NVIDIA 驱动需自行安装 NullMoth 1401，睡眠不可用、780M 未驱动，与已有 LiamZhaofor Sequoia 版并列）
    - 新增机型（台式机）：
      - HP OMEN 40L（Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth RTX 40 系驱动栈 / Tahoe 实验，含 OpenCore 配置与诊断脚本）
    - 新增驱动 & 工具：
