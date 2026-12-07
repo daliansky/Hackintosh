@@ -16,6 +16,7 @@ Last updated: December 7, 2026
 - Added links: Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3), Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6), Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
 - New desktops: HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
 - New drivers & tools: SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan), GT 710 Kepler Tahoe config, Goodix 27c6:5125 fingerprint (HackintoshFP), HackintoshBar, Kext-Viewer, hackintosh-electron-igpu-fix, LOQ-Vantage, hackintosh-opencore-builder, Corpnewt-Utilities-Downloader2, huawei-battery-macos
+- Table fix: the first row of the NVIDIA (NullMoth driver) table now points to the original author repo nullmoth/nvidia-macos-driver (★4653); riyueGHB and Abdelhameed123 moved down and marked as derivative/backup mirrors
 - December 6 update
 
 - Added links: ThinkPad X1 Carbon Gen 8 (liqili / Ventura 13.7.8 / OC 1.0.7), ThinkPad T14 Gen 1 (MultimediaLucario / Sequoia / OC 1.0.8), Panasonic Let's Note CF-SV9 (Jerrytyhuang / Sequoia 15.8.3 / AX201)
@@ -2171,12 +2172,13 @@ NVIDIA GPUs get Metal acceleration on Hackintosh through the NullMoth / nvidia-m
 
 | Project | Link | Notes |
 | --- | --- | --- |
-| NullMoth nvidia-macos-driver | [riyueGHB](https://github.com/riyueGHB/nvidia-macos-driver) [Abdelhameed123](https://github.com/Abdelhameed123/nvidia-macos-driver) | Main driver repository |
+| **nvidia-macos-driver** | [nullmoth](https://github.com/nullmoth/nvidia-macos-driver) ★4653 | **Main driver repository** (original author), the Metal driver itself |
 | **Liberator** | [nullmoth](https://github.com/nullmoth/liberator) ★178 | **macOS 27 install/upgrade tool**: migrates an OpenCore PC + NullMoth NVIDIA driver from macOS 15/26 to macOS 27 (Golden Gate) with one-click Prepare / Cancel / Remove, beta stage |
 | NullMoth 1401 | [nullmoth](https://github.com/nullmoth/1401) | Base tooling for building the first macOS install on a PC |
 | optC CI | [nvdorman](https://github.com/nvdorman/nvidia-macos-optc-ci) | NullMoth v3.0 hybrid kext build CI |
 | NullMoth Audio | [emirercan3459](https://github.com/emirercan3459/nullmoth-nvidia-audio) | NVIDIA audio support |
 | nvmweb mirror | [kir001684](https://github.com/kir001684-svg/nvmweb) | Driver repository |
+| nvidia-macos-driver (derivative/mirror) | [riyueGHB](https://github.com/riyueGHB/nvidia-macos-driver) [Abdelhameed123](https://github.com/Abdelhameed123/nvidia-macos-driver) | Unofficial forks: backup/derivative repos of nullmoth/nvidia-macos-driver |
 | GPU Monitor | [moesuito](https://github.com/moesuito/gpu-monitor) | macOS menu-bar NVIDIA monitor |
 | nvoffload | [anoshmisiosdev](https://github.com/anoshmisiosdev/nvoffload) | Muxless laptop offscreen rendering |
 | 3060 NVENC | [dixtdf](https://github.com/dixtdf/nvidia-macos-driver-3060-nvenc) | RTX 3060 H.264 NVENC experiment |

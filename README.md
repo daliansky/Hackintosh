@@ -16,6 +16,7 @@
 - 补充链接：Dell Latitude 7420 (amirrhamzh / Sequoia 15.8.3)、Panasonic Let's Note CF-SV9 (Audrey-cn / Sonoma 14.7.7 + Sequoia 15.6)、Asus ROG STRIX Z490-E (CaiMingFang / i9-10900K + RTX 4060 Ti / Tahoe)
 - 新增台式机：HP OMEN 40L (Ryzen 7 7700 + RTX 4060 Ti / AMD AM5 + NullMoth / Tahoe)
 - 新增驱动 & 工具：SimpleNvGpu (RTX 5070 Ti Blackwell / Metal→Vulkan)、GT 710 Kepler Tahoe 配置、Goodix 27c6:5125 指纹 (HackintoshFP)、HackintoshBar、Kext-Viewer、hackintosh-electron-igpu-fix、LOQ-Vantage、hackintosh-opencore-builder、Corpnewt-Utilities-Downloader2、huawei-battery-macos
+- 表格修正：NVIDIA（NullMoth 驱动）表首行改为原作者 nullmoth/nvidia-macos-driver (★4653)，riyueGHB、Abdelhameed123 调整为衍生/备份镜像仓库
 - 以下为 12月6日 更新
 
 - 补充链接：ThinkPad X1 Carbon Gen 8 (liqili / Ventura 13.7.8 / OC 1.0.7)、ThinkPad T14 Gen 1 (MultimediaLucario / Sequoia / OC 1.0.8)、Panasonic Let's Note CF-SV9 (Jerrytyhuang / Sequoia 15.8.3 / AX201)
@@ -2171,12 +2172,13 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 
 | 项目 | 链接 | 备注 |
 | --- | --- | --- |
-| NullMoth nvidia-macos-driver | [riyueGHB](https://github.com/riyueGHB/nvidia-macos-driver) [Abdelhameed123](https://github.com/Abdelhameed123/nvidia-macos-driver) | 主驱动仓库 |
+| **nvidia-macos-driver** | [nullmoth](https://github.com/nullmoth/nvidia-macos-driver) ★4653 | **主驱动仓库**（原作者），Metal 驱动本体 |
 | **Liberator** | [nullmoth](https://github.com/nullmoth/liberator) ★178 | **macOS 27 安装/升级工具**：将 OpenCore PC + NullMoth NVIDIA 驱动从 macOS 15/26 迁移到 macOS 27（Golden Gate），一键 Prepare / Cancel / Remove，Beta 阶段 |
 | NullMoth 1401 | [nullmoth](https://github.com/nullmoth/1401) | 构建 PC 上第一个 macOS 安装的基础工具 |
 | optC CI | [nvdorman](https://github.com/nvdorman/nvidia-macos-optc-ci) | NullMoth v3.0 混合 kext 构建 CI |
 | NullMoth Audio | [emirercan3459](https://github.com/emirercan3459/nullmoth-nvidia-audio) | NVIDIA 音频支持 |
 | nvmweb 备份 | [kir001684](https://github.com/kir001684-svg/nvmweb) | 驱动仓库 |
+| nvidia-macos-driver（衍生/镜像） | [riyueGHB](https://github.com/riyueGHB/nvidia-macos-driver) [Abdelhameed123](https://github.com/Abdelhameed123/nvidia-macos-driver) | 非官方作者维护，为 nullmoth/nvidia-macos-driver 的备份/衍生仓库 |
 | GPU Monitor | [moesuito](https://github.com/moesuito/gpu-monitor) | macOS 菜单栏 NVIDIA 监控 |
 | nvoffload | [anoshmisiosdev](https://github.com/anoshmisiosdev/nvoffload) | Muxless 笔记本离屏渲染 |
 | 3060 NVENC | [dixtdf](https://github.com/dixtdf/nvidia-macos-driver-3060-nvenc) | RTX 3060 H.264 NVENC 实验 |

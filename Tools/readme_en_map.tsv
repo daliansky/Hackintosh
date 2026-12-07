@@ -626,3 +626,7 @@ AMD 核显下修 Electron 应用（Discord/Slack/VSCode）花屏：生成关闭 
 OpenCore EFI 生成 Agent Skill：硬件审计 + SSDT + 两阶段 EFI	OpenCore EFI builder Agent Skill: hardware audit + SSDTs + two-stage EFI
 Corpnewt 工具链下载器	Corpnewt toolchain downloader
 华为笔记本电池健康维护	Huawei laptop battery health maintenance
+**主驱动仓库**（原作者），Metal 驱动本体	**Main driver repository** (original author), the Metal driver itself
+nvidia-macos-driver（衍生/镜像）	nvidia-macos-driver (derivative/mirror)
+非官方作者维护，为 nullmoth/nvidia-macos-driver 的备份/衍生仓库	Unofficial forks: backup/derivative repos of nullmoth/nvidia-macos-driver
+- 表格修正：NVIDIA（NullMoth 驱动）表首行改为原作者 nullmoth/nvidia-macos-driver (★4653)，riyueGHB、Abdelhameed123 调整为衍生/备份镜像仓库	- Table fix: the first row of the NVIDIA (NullMoth driver) table now points to the original author repo nullmoth/nvidia-macos-driver (★4653); riyueGHB and Abdelhameed123 moved down and marked as derivative/backup mirrors
