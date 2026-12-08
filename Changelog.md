@@ -35,6 +35,33 @@
      - AccelVK（Tesget512：AMD 显卡纯用户态 Vulkan 1.4 驱动，Mesa RADV + ACO，零 Metal、零 kext）
      - SyStats（Syuhadak27：菜单栏电源遥测 + 电池限充，YogaSMC / ThinkVPC 配套 + EFI / ACPI 检查）
      - yoga-fp（isaacmateosv / yoga920-fingerprint-macos：Synaptics / Validity 06cb:0081 指纹，锁屏 + sudo + 密码填充，Tahoe 全 SIP）
+   - 新增机型（笔记本）：
+     - 机械革命 翼龙 15 Pro（NekoMirra / Ryzen 7 8845H Phoenix / Radeon 780M 无驱动，NullMoth 解 H.264-HEVC 解码 / RTX 4060 Laptop / MT7922 / macOS Tahoe 26.7.2 25G332）
+     - Surface Pro 9（gavish124 / Iris Xe + patched WhateverXe 0.8.5 / AirportItlwm 尝鲜版 / SSDT_PNLF 亮度 / Tahoe 26.7.1）
+     - 三星 Samsung NC10 Plus（Caipe97 / Atom N450 / GMA 3150 用 GMA 950 kext 补丁开 QE+CI 44.44fps / OS X 10.6）
+     - Dell Latitude 5401（TeksuSiK / i7-9850H / UHD 630 / Fenvi BCM94360NG / Sequoia 15.5 / OC 1.0.5 + OCLP / 仓库已归档）
+     - Legion Y9000P 2025 IAX10H/83F5（wsjj-official / Ultra 9 275HX / RTX 5070 Ti Laptop / Arrow Lake 核显禁用 / BE200 / Sequoia 15.8 + Tahoe 26.7 / 4 份 EFI，78WW+83WW 双 BIOS）
+     - COLORFUL P16 23 MU5104（2484351960-dot / i7-13620H / RTX 4060 Laptop 0x28A0 / NullMoth + NullMothSafe 救援入口 / Sequoia 15.8.3 / OC 1.0.9）
+   - 补充链接：
+     - Gigabyte Z370N WIFI（jimpalompa / i7-8700K / RX 6600 + 核显 headless / Sequoia 原生无 OCLP / BIOS F14 需解锁 CFG）
+     - Dell Inspiron 5577（Wmyaaa / i5-7300HQ / HD 630 / GTX 1050 4G 屏蔽 / macOS 10.12–12 / ALC256 + BCM94360CD）
+     - MSI MAG B660M MORTAR WIFI DDR4（zemise / 12490F + RX 6600 / Tahoe 26.7.3 25G342 / AX211 + BCM94360CD）
+     - Dell Latitude 5410（amane1234 / P98G007，同一 EFI 亦覆盖 5310 / Sequoia + ForbiddenItlwm / 需先解 CFG-Lock 与 DVMT）
+     - Asus TUF F15 FX507ZC4（rty-ann / Sequoia 15.8.3 / OC 1.0.8 DEBUG / Iris Xe 80EU 144Hz Metal 2）
+     - RedmiBook Pro 14 2022 锐龙版 6600H（copws / Radeon 660M 魔改核显 kext / Tahoe 26.7 25G229）
+   - 新增台式机：
+     - ASUS ROG STRIX B760-G 小吹雪（lvxianchao / 12-14 代 CPU / I226 有线 DisableIoMapper / Tahoe 26 / OC 1.0.5）
+     - Asus Z170i Pro Gaming（jimpalompa / i5-6600K / RX 580 / HD 530 冒充 HD 630 headless / Ventura 13 / SMBIOS iMac18,3）
+     - Lenovo ThinkCentre E96（mcyaas / i5-8400 / UHD 630 HDMI 转 DVI / B360 联想 313A / ALC662 / Sequoia 15.8.2 / OC 1.0.8）
+     - Lenovo 小新 Pro 14 2021 锐龙版 82MS（LACHENNG / Ryzen 7 5800H / Vega 8 Cezanne / NootedRed fork v0.9.0-pre / OC 1.0.1）
+   - 新增驱动 & 工具：
+     - QuickEFI（OpenCore EFI 配置、引导生成与维护工具，Flutter，Windows x64 + macOS universal）
+     - Radeon 680M RembrandtGfx（wzh4869 / 680M Rembrandt rev 02/c7 / 源码快照 + 兼容补丁 + 测试工具 / Tahoe 26.7.2 / 内屏 120Hz）
+     - 660M Metal（rthh21 / Lilu 插件让 Navi 23 驱动栈跑在 660M / Tahoe 26.7 / OC 1.0.8）
+     - BroadTek（FranciumOS-org / 把 Realtek/Intel 蓝牙伪装成 Broadcom，AirDrop + Handoff，0.3.0 起 Apple Watch 解锁 / Tahoe 26.7）
+   - 修正链接：
+     - Intel NUC13VYKi5 死链 owner 拼写错误 bfyyk → bfykk（原链接 404）
+
 - 2026年 12月 7日
    - 新增机型（笔记本）：
      - 华为 MateBook E 2022（DRC-WXX / i5-1130G7 / Iris Xe 9A40 / macOS Tahoe 26.7.3 / 双路 MIPI DSI OLED + 外接 2K120 HBR3）
