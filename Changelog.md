@@ -1,5 +1,40 @@
 ## 更新日志：
 
+- 2026年 12月 8日
+   - 新增机型（笔记本）：
+     - Dell Precision 5550（SanelL112 / i7-10750H / UHD 630 / Tahoe 26.7.3 / OC 1.0.8 / SMBIOS MacBookPro16,1 / ForbiddenItlwm / 三屏 DP+TB3）
+     - Dell XPS 13 7390（Markus-StLine / i7-10510U / UHD 630 / AX200 / Tahoe 26.7.3 / OC 1.0.8）
+     - Dell XPS 13 9310（cuadra8998 / i7-1185G7 / Iris Xe / ALC289 SoundWire / Tahoe / OC 1.0.9）
+     - Dell XPS 15 9520（jkbuha / i9-12900HK / Alder Lake / Ventura 13.6.9 / OC 1.0.1，★28）
+     - Dell XPS 15z L511z（jkbuha / i7-2640M / Sandy Bridge / Monterey 12.7.6 / OC 1.0.3 / SMBIOS MacBookPro8,2）
+     - Asus Zenbook S 16 UM5606WA（NarYuki / Ryzen AI 9 HX 370 Zen 5 / Radeon 890M / Sequoia 15 可用、Tahoe 不稳 / OC 1.0.8）
+     - Asus Vivobook 16X M1603QA（thejoker95 / Ryzen 7 5800HS / Radeon 1638 / Tahoe / Metal 加速可用，GPU reset 不稳）
+     - HP 14-em0021la（HarveyYasuo / Ryzen 5 7520U Mendocino / Radeon 610M / Sequoia 15.8.3 / OC 1.0.8 / RembrandtGfx + BlueToolFixup）
+     - HP Pavilion 15-eh3174nw（csoftware-arigpt / Ryzen 7 7730U Barcelo-R / Vega / Sequoia 15.8.2 / Wi-Fi + BT + ACP 数字麦克风）
+     - Lenovo ThinkBook 14 G7+ IAH 21TK（Fromnowon / Core Ultra 9 285H / Arc 140T / 3072×1920 120Hz / Tahoe 26.0，源码栈无预编译 EFI）
+     - Lenovo IdeaPad L340-15API（BlackPantherSL / Ryzen 7 3700U / Vega 10 / NootedRed / Sonoma）
+     - Lenovo IdeaPad Gaming 3i 15IMH05 82CG（thallesgsrv / Ventura + Sonoma 实验性 / OC 1.0.8，葡语文档）
+     - 神舟战神 Z7-CT7PRO（gawinwong / i7-9750H / UHD 630 + GTX 1660 Ti / HM370 / 准系统 PB50_70RF RDRC，含中文安装教程）
+   - 补充链接：
+     - Dell XPS 15 9500（jkbuha / i9-10885H / Tahoe 26.2 / OC 1.0.7 / SMBIOS MacBookAir9,1，★46，与 zspherez 4K Monterey 版并列）
+     - Dell Latitude 5290 2-in-1（laofeng0476 / i5-8250U / AC8265 / Ventura 13.7.8 / SMBIOS MacBookPro15,2，与 laelsirus Clover 版并列）
+     - Intel NUC8-BEH/BEK（ZGCONG / NUC8i3/i5/i7BEK/BEH + BCM94360CS2 / Tahoe / OC 1.0.8，★13）
+     - 七彩虹 CVN B460i（Bemly / i5-10400 + RX 6800 / AX200 / Tahoe 26.6.2 / OC 1.0.7）
+     - Asus Prime A320M-K（PawanKumar-Dev / Ryzen 5 1600 + GTX 1650 / NullMoth 3.2 Metal 3 / Wi-Fi 自恢复 / Sequoia 15.8.3）
+   - 新增机型（台式机）：
+     - Lenovo ThinkCentre M900 SFF（caturskitkat / Kaby Lake iGPU 伪装 iMac18,1 / Tahoe 26.7.3 / OC 1.0.9 / AX210）
+     - Intel NUC9i9QNX Ghost Canyon（ayushere / Tahoe 26.7.3 / OC 1.0.9 / SMBIOS MacPro7,1 / ForbiddenItlwm / 全 SIP + FileVault）
+     - ASRock DeskMini A300（Yasin27878 / Ryzen 5 PRO 4650G Renoir / Vega 7 / NootedRed 0.9.0 / Sequoia 15.8.3 / OC 1.0.9 / SMBIOS MacPro7,1）
+     - i5-9400F + 技嘉 B365 HD3 + GTX 1660 Ti（wangmingfa / MacPro7,1 伪装 / NullMoth + AX210 / Sequoia 15.8.3，含多机维护手册）
+   - 新增驱动 & 工具：
+     - Stambha（garvitsurana271：在普通 Intel / AMD PC 上翻译运行原生 Apple-silicon macOS，NVIDIA 显卡加速，AMD / Intel 实验性，★249）
+     - OpCore XHUB Studio（yankuro025：OpenCore EFI 自动生成 + XHUB USB 端口映射（免 kext）+ AST DSDT 分析 + 单 SSDT 构建 + 实机硬件扫描）
+     - Eric-BlueToolFixup（Ersiter：Intel 蓝牙补丁，macOS 14–27 支持 AirDrop 发现 / 即时热点 / AirPods A2DP + 空间音频，配合 Eric-AirportItlwm，★8）
+     - GlassMonitor（iceunlim / hardware-monitor：macOS 26 菜单栏硬件监控，Liquid Glass 面板，免 root 读取传感器，★2）
+     - ASUSControl（ixboss：ASUS ROG / TUF 笔记本原生控制套件，性能模式 + EC 风扇曲线 + 电池限充 + 背光，Armoury Crate 替代，★5）
+     - AccelVK（Tesget512：AMD 显卡纯用户态 Vulkan 1.4 驱动，Mesa RADV + ACO，零 Metal、零 kext）
+     - SyStats（Syuhadak27：菜单栏电源遥测 + 电池限充，YogaSMC / ThinkVPC 配套 + EFI / ACPI 检查）
+     - yoga-fp（isaacmateosv / yoga920-fingerprint-macos：Synaptics / Validity 06cb:0081 指纹，锁屏 + sudo + 密码填充，Tahoe 全 SIP）
 - 2026年 12月 7日
    - 新增机型（笔记本）：
      - 华为 MateBook E 2022（DRC-WXX / i5-1130G7 / Iris Xe 9A40 / macOS Tahoe 26.7.3 / 双路 MIPI DSI OLED + 外接 2K120 HBR3）
