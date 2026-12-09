@@ -1,5 +1,26 @@
 ## 更新日志：
 
+- 2026年 12月 9日
+   - 新增机型（笔记本）：
+     - HUAWEI MateBook D14 2024（threefours / i5-13420H / UHD A7A8 / AX201 / SN6140 声卡 / Tahoe 26.7.1 / OC 1.0.8）
+     - 荣耀 MagicBook Art 14 2025（change-48 / Core Ultra 7 255H / Arc 140T / 3120×2080 OLED / Tahoe 26.7.3 / SMBIOS MacBookPro16,2）
+     - Redmi G 2022（qukial / i5-12450H + RTX 3050 / OpenCore EFI，仓库仅含 EFI）
+     - 神舟战神 ZX6-CU5DA（ludas114343 / OpenCore EFI，仓库仅含 EFI，未标注 macOS 版本）
+     - 拯救者 Y9000X 2022 Y9000X IAH7（tarnishedxx / i5-12500H / Iris Xe / RTX 3060 / 3840×2400 / Tahoe 26.7.3）
+     - Asus Vivobook 15 M1502YA（jacksproject / Ryzen 7 7730U / Vega 8 / NootedRed 0.9.0 / MT7902 Wi-Fi / Tahoe）
+     - Asus X451CAP（XeroMz69 / i3-3217U Ivy Bridge / HD 4000 / ALC270 / AC 7260HMW / OC 1.0.8 / Sonoma 14.8.9，需 OCLP 根补丁，实验性）
+     - Dynabook X40-J（shanthaprasanth / i7-1185G7 / Iris Xe / Tahoe）
+   - 补充链接：
+     - ThinkPad X1 Carbon Gen 9 2021 20XWA004CD（kreitab2812 / i7-1165G7 / 4K，追加至 MaoRM93 行）
+     - RX 9070 / 9060 XT 驱动合集（ekremx25 macOS27 仓库，追加至 ekremx25 行）
+     - Goodix 27c6:5125 指纹（HackintoshFPGUI：系统设置指纹与密码面板 + 管理员请求 Touch ID 式面板，需 hfpd ≥ 0.13）
+   - 新增机型（台式机 / 迷你主机）：
+     - RX 9070 XT 装机记录（806118964 / Ryzen 7 9850X3D Zen 5 + RX 9070 XT Navi 48 / Tahoe 26.7.3 / AMDRadeonRDNA4 0.6.0 无日志构建）
+     - ADVAN Workmate 1405（Budhycc / Ryzen 5 3500U Picasso / Vega 8 / NootedRed 0.9.0 / Sequoia 15.8.3 / SMBIOS MacBookPro16,3）
+     - Asus TUF Gaming B560M-PLUS WIFI（enexis1337 / i5-11400F / GTX 950 OCLP 补丁 / Monterey / OC 1.0.8，追加至 JoveYu 行）
+   - 新增驱动 & 工具：
+     - HackintoshFPGUI（brkbrlz16：HackintoshFP 的图形化配置面板，把 Fingerprint & Password 面板并入系统设置）
+     - AMDRadeonRDNA4 0.6.0 无日志构建（806118964：上游 1ce04c1 加两个补丁，附 SHA256 与 OC 注册步骤）
 - 2026年 12月 8日
    - 新增机型（笔记本）：
      - Dell Precision 5550（SanelL112 / i7-10750H / UHD 630 / Tahoe 26.7.3 / OC 1.0.8 / SMBIOS MacBookPro16,1 / ForbiddenItlwm / 三屏 DP+TB3）

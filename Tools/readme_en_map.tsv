@@ -681,3 +681,13 @@ Lenovo 小新 Pro 14 2021 锐龙版 (82MS)	Lenovo Xiaoxin Pro 14 2021 Ryzen Edit
 NootedRed fork v0.9.0-pre / OC 1.0.1 / CSM 配置多套可切	NootedRed fork v0.9.0-pre / OC 1.0.1 / multiple switchable CSM configs
 Realtek / Intel 蓝牙（Broadcom 特性）	Realtek / Intel Bluetooth (Broadcom features)
 Lilu 插件把 Realtek/Intel BT 伪装成 Broadcom，AirDrop/Handoff + 0.3.0 起支持 Apple Watch 解锁，Tahoe 26.7	Lilu plugin that spoofs Realtek/Intel BT as Broadcom, AirDrop/Handoff + Apple Watch unlock since 0.3.0, Tahoe 26.7
+- 补充链接：ThinkPad X1 Carbon Gen 9 (kreitab2812 / 4K)、RX 9070 XT 装机记录 (806118964 / Ryzen 7 9850X3D / Tahoe 26.7.3 / AMDRadeonRDNA4 0.6.0)、RX 9070 驱动 (ekremx25 macOS27)、Goodix 27c6:5125 (HackintoshFPGUI 指纹面板)	- Extra links: ThinkPad X1 Carbon Gen 9 (kreitab2812 / 4K), RX 9070 XT build log (806118964 / Ryzen 7 9850X3D / Tahoe 26.7.3 / AMDRadeonRDNA4 0.6.0), RX 9070 driver (ekremx25 macOS27), Goodix 27c6:5125 (HackintoshFPGUI fingerprint panel)
+- 新增驱动 & 工具：HackintoshFPGUI（Goodix 27c6:5125 系统设置指纹与密码面板，需 hfpd ≥ 0.13）、AMDRadeonRDNA4 0.6.0 无日志构建 (RX 9070 XT / Tahoe 26.7.3)	- New drivers & tools: HackintoshFPGUI (Goodix 27c6:5125 System Settings fingerprint and password panel, requires hfpd >= 0.13), AMDRadeonRDNA4 0.6.0 no-log build (RX 9070 XT / Tahoe 26.7.3)
+i3-3217U / HD 4000 / ALC270 / OC 1.0.8 / Sonoma 14.8.9（OCLP 补丁，实验性）	i3-3217U / HD 4000 / ALC270 / OC 1.0.8 / Sonoma 14.8.9 (OCLP root patch, experimental)
+OpenCore EFI（仓库仅含 EFI，未标注 macOS 版本）	OpenCore EFI (repo contains EFI only, macOS version not stated)
+i5-13420H / UHD A7A8 / AX201 / SN6140 声卡 / Tahoe 26.7.1 / OC 1.0.8	i5-13420H / UHD A7A8 / AX201 / SN6140 audio / Tahoe 26.7.1 / OC 1.0.8
+i5-12450H + RTX 3050 / OpenCore EFI（仓库仅含 EFI）	i5-12450H + RTX 3050 / OpenCore EFI (repo contains EFI only)
+RX 9070 XT 装机记录	RX 9070 XT build log
+华为 MateBook 16 指纹：fppair 自建 PSK + TLS 1.2 会话 + 80x64 采图（Tahoe）；GUI 需 hfpd ≥ 0.13	Huawei MateBook 16 fingerprint: fppair self-paired PSK + TLS 1.2 session + 80x64 capture (Tahoe); GUI requires hfpd >= 0.13
+ZooTycoon 于 Ryzen 7 9850X3D 上的 Tahoe 26.7.3 实装	ZooTycoon on a Ryzen 7 9850X3D running Tahoe 26.7.3
+i5-11400F + GTX 950（OCLP）/ Monterey / OC 1.0.8	i5-11400F + GTX 950 (OCLP) / Monterey / OC 1.0.8

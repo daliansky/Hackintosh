@@ -95,6 +95,7 @@ LINKS = {
     "oc版链接": "OC link",
     "1链接": "Link 1",
     "Eric 分支": "Eric fork",
+    "GUI 面板": "GUI panel",
     "Panther 驱动": "Panther driver",
     "AirportItlwm Tahoe 分支": "AirportItlwm Tahoe branch",
     "精解 OpenCore": "OpenCore in depth",
