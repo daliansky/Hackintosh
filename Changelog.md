@@ -21,6 +21,30 @@
    - 新增驱动 & 工具：
      - HackintoshFPGUI（brkbrlz16：HackintoshFP 的图形化配置面板，把 Fingerprint & Password 面板并入系统设置）
      - AMDRadeonRDNA4 0.6.0 无日志构建（806118964：上游 1ce04c1 加两个补丁，附 SHA256 与 OC 注册步骤）
+   - 新增机型（笔记本）：
+     - Huawei MateBook D 16 2024（HayaraLV / MCLG 平台 / i5-13420H / UHD 48EU / AX211 / Conexant + Intel SST 声卡 / Tahoe 26.7.1 / OC 1.0.8 / MacBookPro16,2 / WhateverXe + SSDT-PNLF + BrightnessKeys）
+     - Lenovo ThinkPad Z16 Gen 1（DocPang / 21D4FVT001 / Ryzen 7 PRO 6850H（另适配 6950H / 6650H）/ Radeon 680M（Rembrandt，主显 Metal 3 / 4K 3840×2400）+ RX 6500M / WCN6855 原生 WiFi / AMD ACP 6.0 麦克风 / Tahoe 26.7.3 / OC 1.0.8）
+     - Dell Precision 5540（sambow23 / i7-9850H / UHD 630 + Quadro T1000 4GB / AC 9260 / Sequoia 15.7.5 / 15.6" 4K 触屏 / NixOS + macOS 双系统）
+     - HP Elite x2 1012 G2（yjmd2222 / i5-7300U / HD 620 / BCM94360NG / BCM20702 / 2736×1824 / 已归档，Thunderbolt 3 见单独分支）
+     - Acer Nitro 5 AN515-56（Kleo08s / i7-11370H / Iris Xe + GTX 1650 Mobile（独显未验证）/ 16GB / 15.6" FHD 144Hz / OC 0.8.7 / Tahoe 26.7，OpenCore 版本偏旧需注意）
+   - 补充链接：
+     - Lenovo ThinkPad T530（sum1n-human / i5-3380M Ivy Bridge / HD 4000 OCLP 根补丁 / Centrino Ultimate-N 6300 / Sequoia 15.8.3 + Tahoe 26.7.3 / OC 1.0.7）
+     - Lenovo ThinkPad T580（athlonreg / i7-8550U / OC 1.0.8 / 目标 Tahoe 26.7.3 尚未实机验证）
+     - Mi Notebook 14 2020（jonymonejony / i5-10210U / Sequoia 15 / OC 1.0.8 DEBUG，未维护，README 推荐改用 itsabhishekolkha 版本）
+     - X99（Drovosek01 / Xeon E5-2666 v3 Haswell-EP / Sapphire RX580 Nitro+ 4GB 或 RX 6600 / OC + Clover / 附 B 站安装视频）
+     - ADVAN Workmate 1405（Budhycc 另发的 OC 1.0.8 版本：ADVAN-Workmate-1405-Ryzen5-3500U-OpenCore-HackinTosh / Sequoia 15.8.3 / Vega 8 全加速 / README 残留未解决冲突标记）
+   - 新增机型（台式机）：
+     - i7-9700KF + ASUS B360-G Gaming（elieserme / RX 6600XT / 32GB / OC 1.0.8 / Tahoe 26.7.3 / SMBIOS MacPro7,1）
+   - 新增驱动 & 工具：
+     - RidgeKey synatlsmoc（lppsuixn / Synaptics Tudor Match-In-Sensor 06cb:00d4 指纹：libfprint synatlsmoc 驱动移植 macOS x86_64 + RidgeKey GUI，锁屏解锁 / sudo 授权 / 密码填充，与 Windows Hello 共存）
+     - QCA61x4A Kext Suite（Tangerinne0 / Qualcomm Atheros 168C:003E（QCA6174A / Lite-On QCNFA344A）Ath10kMac 全套：ath10k Linux 端口移植 + ath10k-cli + Ath10k Connectivity.app，Recovery 安装器内即可联网，Sonoma 14 / Sequoia 15+）
+     - SimpleHDA（laobamac / macOS Tahoe 及以上 HDA 音频驱动：Lilu → SimpleHDA，内置 AppleALC 配置 + VoodooHDA 通用后端，HAL 自动检测 + 41 种设备名称本地化）
+     - OC-Little Translated（5T33Z0 / OC-Little ACPI 热补丁样例与指南的中文翻译适配版，OpenCore ≤ 1.0.9 / macOS ≤ 26.x）
+     - hackintosh-keyboard-fix（s17765152890-gif / Caps Lock 只负责大小写 + 轻点左 Shift 切换中英文，macOS 15.8.1 简体拼音实测）
+     - GenSMBIOS（corpnewt / 基于 acidanthera/macserial 的 SMBIOS 三码生成脚本，装机必备）
+     - Continuity Camera 能力补丁（Game-5040 / macOS 26 非 T2 非 Apple Silicon 下开启 Continuity Camera 的用户态 shim，无 kext、不改 SIP，USB 与 AWDL 均可用）
+     - Radeonized（FranciumOS-org / AMD Radeon Rembrandt（680M / 660M，1002:1681）官方 kext + Lilu 插件 + Framebuffer 三件套，Sequoia / Tahoe，MIT）
+     - WhateverXe Graphics 官方安装包（b00t0x / 签名 .pkg，重建 AuxKC 不改 System 快照，需 Lilu ≥ 1.7.2 + AMFIAnchor）
 - 2026年 12月 8日
    - 新增机型（笔记本）：
      - Dell Precision 5550（SanelL112 / i7-10750H / UHD 630 / Tahoe 26.7.3 / OC 1.0.8 / SMBIOS MacBookPro16,1 / ForbiddenItlwm / 三屏 DP+TB3）

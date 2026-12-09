@@ -94,6 +94,7 @@ LINKS = {
     "clover版链接": "Clover link",
     "oc版链接": "OC link",
     "1链接": "Link 1",
+    "OC 1.0.8 版": "OC 1.0.8 Edition",
     "Eric 分支": "Eric fork",
     "GUI 面板": "GUI panel",
     "Panther 驱动": "Panther driver",
