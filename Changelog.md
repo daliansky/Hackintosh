@@ -12,6 +12,7 @@
    - 补充链接：
      - Dynabook X40-J（shanthaprasanth / i7-1185G7 / Iris Xe / Tahoe，同机型新仓库 Toshiba-Dynabook-Portege-X40-J-Hackintosh 追加至原行）
      - Lenovo ThinkCentre M920X（asablue65 / i7-9700T + RX 560 / Tahoe 26.7.2 / OC 1.0.8，追加至原行）
+     - 联想小新 Pro 13 2019/2020（zhouxiangfeng / i5-10210U / UHD 620 Comet Lake / AX201 免 OCLP 原生可用 / Sequoia 15.8.3 / OC 1.0.8 / MacBookPro15,4，追加至原行）
    - 新增机型（台式机）：
      - Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI（GeekyCoder7 / RTX 5080 16GB NullMoth 3.4.1 / MT7922 Wi-Fi 6 + 蓝牙 + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / SMBIOS MacPro7,1）
    - 新增驱动 & 工具：

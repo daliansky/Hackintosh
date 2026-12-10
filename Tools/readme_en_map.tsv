@@ -744,3 +744,4 @@ QEngine 1.7.4 移植：RTX 3090 上跑 Qwen4-35B-A3B，直连 CUDA shim	Port of 
 一键解锁系统设置里的原生 Retina 缩放方块，支持 WhateverGreen / IntelXeFB（Arc 130V/140V）与多屏	One-key unlock of the native Retina scale tiles in System Settings, supports WhateverGreen / IntelXeFB (Arc 130V/140V) and multi-display
 6 个 Agent Skills 封装十余年装机经验：机型匹配 / EFI 挖掘清理 / 启动日志排障 + Python OpenCore/Clover 工具链	6 Agent Skills packaging a decade-plus of Hackintosh experience: model matching / EFI mining and cleanup / boot log troubleshooting + Python OpenCore/Clover toolchain
 OCAT 衍生的 Qt config.plist 编辑器 + EFI Builder	Qt config.plist editor + EFI Builder derived from OCAT
+- 补充链接：联想小新 Pro 13 2019/2020 (zhouxiangfeng / i5-10210U / Sequoia 15.8.3 / OC 1.0.8 / AX201 免 OCLP)	- Added links: Lenovo XiaoXin Pro 13 2019/2020 (zhouxiangfeng / i5-10210U / Sequoia 15.8.3 / OC 1.0.8 / AX201 without OCLP)
