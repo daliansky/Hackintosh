@@ -12,6 +12,7 @@
 
 更新日期：2026年12月10日
 
+- 新增机型（笔记本）：MSI Crosshair 16 HX D14VFKG（Amanyous / i7-14700HX / RTX 4060 Laptop / NullMoth / Tahoe 26.7.3 / 睡眠唤醒异常）
 - 新增机型（笔记本）：Acer Nitro V15 ANV15-41-R2M0 (R5 7535HS / Radeon 660M Metal 3 / RTX 2050 默认关闭)、Asus Vivobook X1605VA (i5-13500H 与 i9-13900H 双版本 / Iris Xe / WhateverXe)、Asus 天选 A15 FA507UV (8845H + RTX 4060 / NullMoth 3.3)、华为 MateBook D16 2024 MCLF-XX (i5-12450H / NootedGreen 真 Metal / Tahoe 26.7.1)、Dell XPS 15 9530 (i7-13700H / Iris Xe A7A0 / WhateverXe DSC)、机械革命 极光 X16 (i7-12800HX + RTX 4070 / Sequoia 15 / 无 Metal)、TECNO MEGABOOK T15DA (R5 5560U / Vega 7 / NootedRed 0.8.10 / Sequoia 15.6.1)
 - 补充链接：Dynabook X40-J (Portege-X40-J 为同机型新仓库)、Lenovo ThinkCentre M920X (asablue65 / i7-9700T + RX560 / Tahoe 26.7.2 / OC 1.0.8)
 - 新增台式机：Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI (RTX 5080 16GB / NullMoth 3.4.1 / MT7922 Wi-Fi 6 + BT + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / MacPro7,1)
@@ -1311,6 +1312,7 @@
 
 | 机型 | 链接 | 显卡 | 备注 |
 | --- | --- | --- | --- |
+| MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / Tahoe 26.7.3 / NullMoth 独显模式 / HiDPI / OhMyDSP 数字麦克风 / MSI Control / 睡眠唤醒异常 |
 | Legion Y7000P IRX10 | [UNDERDOG07](https://github.com/UNDERDOG07/hackintosh-lenovo-legion-y7000p-irx10) | RTX 5060 | i9-14900HX / Sequoia |
 | Lenovo R7000P 2025 | [WuChen33417](https://github.com/WuChen33417/Lenovo-R7000P-2025-Hackintosh-EFI) | RTX 5060 | Ryzen 9 8940HX / Tahoe |
 | Y9000P IRX9 | [ndh0408](https://github.com/ndh0408/Hackintosh-Y9000P) | RTX 4060 | i9-14900HX / Sequoia |
