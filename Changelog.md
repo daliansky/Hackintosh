@@ -1,5 +1,32 @@
 ## 更新日志：
 
+- 2026年 12月 10日
+   - 新增机型（笔记本）：
+     - Acer Nitro V15 ANV15-41-R2M0（nftcworks / Ryzen 5 7535HS / Radeon 660M（Navi 23 驱动栈，Metal 3）/ RTX 2050 默认关闭 / Tahoe）
+     - Asus Vivobook X1605VA（samuelnotfound / i5-13500H 与 i9-13900H 双版本 / Iris Xe / WhateverXe Graphics 0.4.6 + WhateverXe.kext 0.8.7 / MT7902 不稳 / ASUS Control 面板 BIOS 305 / 指纹不支持 / Tahoe）
+     - Asus 天选 A15 FA507UV（shir0ki / Ryzen 7 8845H / RTX 4060 / AX210 / ALC256 内置音频不可用 / NullMoth 3.3 / Tahoe 26.7.3 / SMBIOS MacBookPro16,2）
+     - HUAWEI MateBook D16 2024 MCLF-XX（simplemusic-repo / i5-12450H / UHD 46A3 伪装 9A49 / NootedGreen 真 Metal / Tahoe 26.7.1）
+     - Dell XPS 15 9530（maxt1907 / i7-13700H / Iris Xe A7A0 / WhateverXe DSC / Tahoe 26.7.3）
+     - 机械革命 极光 X16（LouisMaoKun / i7-12800HX + RTX 4070 无 Metal / HX 平台 UHD 770 不支持 / Sequoia 15）
+     - TECNO MEGABOOK T15DA（Valed01 / Ryzen 5 5560U / Vega 7 / NootedRed 0.8.10 / Sequoia 15.6.1）
+   - 补充链接：
+     - Dynabook X40-J（shanthaprasanth / i7-1185G7 / Iris Xe / Tahoe，同机型新仓库 Toshiba-Dynabook-Portege-X40-J-Hackintosh 追加至原行）
+     - Lenovo ThinkCentre M920X（asablue65 / i7-9700T + RX 560 / Tahoe 26.7.2 / OC 1.0.8，追加至原行）
+   - 新增机型（台式机）：
+     - Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI（GeekyCoder7 / RTX 5080 16GB NullMoth 3.4.1 / MT7922 Wi-Fi 6 + 蓝牙 + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / SMBIOS MacPro7,1）
+   - 新增驱动 & 工具：
+     - Strix Point Radeon（Shrewdzl / Radeon 880M / 890M（Strix Point RDNA 3.5）macOS 驱动实验，preview 阶段、AI 辅助生成）
+     - AirportItlwm-Continuity（YPuddin-Neko / 仅 Sequoia 15.2–15.8：AirportItlwm_Sequoia 2.5.13 走原生 IO80211Family V2 实现完整 AWDL 连续互通，免 OCLP 降级补丁，配 BlueToolFixup 2.7.4）
+     - GiMATE for macOS（Luminous418 / 技嘉 GAMING A16（GA6H）原生控制中心替代：键盘 RGB / 风扇曲线 / 充电限制 / 显示 MUX / 传感器，逆向 GiMATE.dll，WIP）
+     - AMDRM（buyddy / 临时把 FairPlay DRM 交给 AMD 独显，amdrm.sh on/off 切换，修 Safari Netflix S7706，免 boot-args / kext / 关 SIP）
+     - universal-macos-hidpi（yuanshuai2017 / 一键解锁系统设置原生 Retina 缩放方块，支持 WhateverGreen、IntelXeFB（Arc 130V / 140V）与多屏批量选择）
+     - hackintosh-agent-skills（momochisoundpost / 6 个 Agent Skills：机型匹配 / EFI 挖掘清理 / 启动日志排障 + Python OpenCore / Clover 工具链）
+     - HackinMac-Tool（minhnhan-tran / OCAT 衍生的 Qt config.plist 编辑器 + EFI Builder）
+     - intel-mac-cuda（buyddy / Intel Mac 与黑苹果上用 NVIDIA RTX 跑 CUDA 本地模型：kext + 用户态固件服务 + macuda 分支，支持 llama.cpp / whisper.cpp / stable-diffusion.cpp，v0.2.2）
+     - ToshLLM（engeldlgado / Intel Mac + AMD 独显原生跑本地大模型，SwiftUI + Metal 加速，修 A 卡输出损坏与 PCIe 权重读取慢，macOS 14+，★299）
+     - ToshLLM Metal 分支（Simonoonn / 上游个人分支：AMD 平台黑苹果（R5 3600 + RX 6800 16GB）本地视频生成 MiniMax-H3 / Wan 2.2 5B，全中文界面）
+     - PolyStrata-mc（buyddy / PolyStrata strata-poly 推理引擎移植：RTX 30 系走 intel-mac-cuda，AMD GPU 负责 Metal 编码）
+     - QEmac（buyddy / QEngine 1.7.4 移植：RTX 3090 上跑 Qwen4-35B-A3B，直连 CUDA shim）
 - 2026年 12月 9日
    - 新增机型（笔记本）：
      - HUAWEI MateBook D14 2024（threefours / i5-13420H / UHD A7A8 / AX201 / SN6140 声卡 / Tahoe 26.7.1 / OC 1.0.8）
