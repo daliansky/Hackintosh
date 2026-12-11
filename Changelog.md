@@ -19,6 +19,7 @@
 
 - 2026年 12月 10日
    - 新增机型（笔记本）：
+     - MSI Crosshair 16 HX D14VFKG（Amanyous / i7-14700HX / RTX 4060 Laptop / NullMoth 独显模式 / Tahoe 26.7.3 / HiDPI / OhMyDSP 数字麦克风 / MSI Control；睡眠唤醒异常，驱动需进入系统后另行安装）
      - Acer Nitro V15 ANV15-41-R2M0（nftcworks / Ryzen 5 7535HS / Radeon 660M（Navi 23 驱动栈，Metal 3）/ RTX 2050 默认关闭 / Tahoe）
      - Asus Vivobook X1605VA（samuelnotfound / i5-13500H 与 i9-13900H 双版本 / Iris Xe / WhateverXe Graphics 0.4.6 + WhateverXe.kext 0.8.7 / MT7902 不稳 / ASUS Control 面板 BIOS 305 / 指纹不支持 / Tahoe）
      - Asus 天选 A15 FA507UV（shir0ki / Ryzen 7 8845H / RTX 4060 / AX210 / ALC256 内置音频不可用 / NullMoth 3.3 / Tahoe 26.7.3 / SMBIOS MacBookPro16,2）

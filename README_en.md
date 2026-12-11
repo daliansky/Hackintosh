@@ -18,6 +18,7 @@ Last updated: December 11, 2026
 - New drivers & tools: RyzenXHCIBootFix (fixes random boot freezes on AMD Ryzen APUs), PC711Probe (fixes NVMe panics on hynix PC711 series), PCM Power Gadget for macOS (Intel PCM power monitoring)
 - December 10 update
 
+- Added laptop: MSI Crosshair 16 HX D14VFKG (Amanyous / i7-14700HX / RTX 4060 Laptop / NullMoth / Tahoe 26.7.3 / sleep and wake issues)
 - New laptop models: Acer Nitro V15 ANV15-41-R2M0 (R5 7535HS / Radeon 660M Metal 3 / RTX 2050 disabled by default), Asus Vivobook X1605VA (i5-13500H and i9-13900H versions / Iris Xe / WhateverXe), Asus Tianxuan A15 FA507UV (8845H + RTX 4060 / NullMoth 3.3), Huawei MateBook D16 2024 MCLF-XX (i5-12450H / NootedGreen real Metal / Tahoe 26.7.1), Dell XPS 15 9530 (i7-13700H / Iris Xe A7A0 / WhateverXe DSC), Mechrevo Aurora X16 (i7-12800HX + RTX 4070 / Sequoia 15 / no Metal), TECNO MEGABOOK T15DA (R5 5560U / Vega 7 / NootedRed 0.8.10 / Sequoia 15.6.1)
 - Added links: Dynabook X40-J (Portege-X40-J is a new repo for the same model), Lenovo ThinkCentre M920X (asablue65 / i7-9700T + RX560 / Tahoe 26.7.2 / OC 1.0.8)
 - New desktops: Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI (RTX 5080 16GB / NullMoth 3.4.1 / MT7922 Wi-Fi 6 + BT + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / MacPro7,1)
@@ -1316,6 +1317,7 @@ Laptops
 
 | Model | Link | GPU | Notes |
 | --- | --- | --- | --- |
+| MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / Tahoe 26.7.3 / NullMoth discrete GPU mode / HiDPI / OhMyDSP digital microphone / MSI Control / sleep and wake issues |
 | Legion Y7000P IRX10 | [UNDERDOG07](https://github.com/UNDERDOG07/hackintosh-lenovo-legion-y7000p-irx10) | RTX 5060 | i9-14900HX / Sequoia |
 | Lenovo R7000P 2025 | [WuChen33417](https://github.com/WuChen33417/Lenovo-R7000P-2025-Hackintosh-EFI) | RTX 5060 | Ryzen 9 8940HX / Tahoe |
 | Y9000P IRX9 | [ndh0408](https://github.com/ndh0408/Hackintosh-Y9000P) | RTX 4060 | i9-14900HX / Sequoia |
