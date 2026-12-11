@@ -1,5 +1,22 @@
 ## 更新日志：
 
+- 2026年 12月 11日
+   - 新增机型（笔记本）：
+     - ASUS ExpertBook B1402CBA（kohakutiger / i5-1235U / UHD 4628 Metal 2 / S0i3 深度睡眠 / HDMI 原生 / ALC256 / Intel Wi-Fi AirDrop / Tahoe 26.7.3 / MacBookPro16,2）
+     - HP EliteBook 630 G9 日版（hchyhchyxh / i5-1235U / UHD 4628 / OC 1.0.8 / Tahoe 26.7.3 / MacBookPro16,2）
+     - 华为 MateBook 14s 2023（yhao1029 / i9-13900H / Iris Xe A7A0 / AX211 / Tahoe 26.7.3 / S0i2 睡眠已验证，S0i3 待验证）
+     - Axioo Hype 7 AMD X8（ItzNeyruu / Ryzen 7 6800H / Radeon 680M Metal 3（RembrandtGPU + RBAMDFramebuffer）/ MT7921 / Tahoe 26.7.3 / OC 1.0.8 / MacBookPro16,2）
+   - 补充链接：
+     - ASUS TUF FX504GE（yisonsam / i7-8750H / UHD 630 / AC9560 / Tahoe 26.7.3，追加至原行）
+     - 联想小新 Pro 13 2019/2020（evan-zhou-888 / i5-10210U / Sequoia 15.8.3 / OC 1.0.8 / AX201 免 OCLP，追加至原行）
+   - 新增机型（台式机）：
+     - Ryzen 7 9700X + Radeon RX 9070 XT（S2340610 / AM5 MSI / RDNA 4 原生 Metal 3 / RTL8125 2.5G / Tahoe 26.6.2）
+     - X99-D3（shilongzhou / Xeon E5-2673 v3 + Radeon Pro VII / BCM94360 / ALC897 / Sequoia 15.4.1 / OC REL-108 RapidEFI 方案）
+   - 新增驱动 & 工具：
+     - RyzenXHCIBootFix（brkbrlz16 / kext：修 AMD Ryzen APU 随机开机冻结，xHCI 控制器交接，无需 Lilu，替代 macOS 26 上失效的 GUX-RyzenXHCIFix）
+     - PC711Probe（hrx114514x / Lilu 插件：修 SK hynix PC711/BC711/BC511、Samsung PM991 的 IONVMeFamily Identify 超时 panic；macOS 26 原生识别则不加载）
+     - PCM Power Gadget for macOS（RuyimgByCN / 基于 Intel PCM 的原生功耗 / 频率 / 温度监控，macOS 12–26）
+
 - 2026年 12月 10日
    - 新增机型（笔记本）：
      - Acer Nitro V15 ANV15-41-R2M0（nftcworks / Ryzen 5 7535HS / Radeon 660M（Navi 23 驱动栈，Metal 3）/ RTX 2050 默认关闭 / Tahoe）
