@@ -1,5 +1,9 @@
 ## 更新日志：
 
+- 2026年 12月 12日
+   - 新增机型（笔记本）：
+     - FUJITSU LIFEBOOK U9311/F（ppphp2218 / 机型代码 FMVU3403 / i5-1145G7 Tiger Lake / Iris Xe 8086:9A49 / **WhateverXe 自编译版 kext 0.8.7（含 HDMI EDID 净化补丁，非官方原版二进制）+ WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 (24H232) / OC 1.0.5 RELEASE / MacBookPro15,4 / boot-arg `-wex-hdmi-rgb8` / HDMI 外接显示器满屏花色修复：显示器 EDID 声明 YCbCr+10bpc 但 WEX TGL TMDS 路径不配置编码，内核层净化为 8-bit RGB（移植上游 fix/hdmi-8bit-rgb-edid，patch 与 sha256 见仓库 patches/）/ EM7430 蜂窝上网 + 短信（用户态 MBIM/NCM）/ NVMe TRIM / 中英双语踩坑档案：200+ 次开机试验、固件 AMT 缺陷与 InsydeH2O ExitBootServices 卡死排查）
+
 - 2026年 12月 11日
    - 新增机型（笔记本）：
      - ASUS ExpertBook B1402CBA（kohakutiger / i5-1235U / UHD 4628 Metal 2 / S0i3 深度睡眠 / HDMI 原生 / ALC256 / Intel Wi-Fi AirDrop / Tahoe 26.7.3 / MacBookPro16,2）

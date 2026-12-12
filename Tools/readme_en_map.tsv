@@ -756,3 +756,8 @@ Sequoia 15.4.1 / OC REL-108（RapidEFI 方案）/ BCM94360 / ALC897	Sequoia 15.4
 kext：修 AMD Ryzen APU 随机开机冻结（xHCI 控制器交接，无需 Lilu，替代失效的 GUX-RyzenXHCIFix）	kext: fixes random boot freezes on AMD Ryzen APUs (hands over the xHCI controllers, no Lilu needed, replaces the now-broken GUX-RyzenXHCIFix)
 Lilu 插件：修 SK hynix PC711/BC711/BC511、Samsung PM991 的 IONVMeFamily Identify 超时 panic（macOS 26 原生识别则不加载）	Lilu plugin: fixes IONVMeFamily Identify-timeout panics on SK hynix PC711/BC711/BC511 and Samsung PM991 (does not load when macOS 26 identifies the drive natively)
 基于 Intel PCM 的原生功耗 / 频率 / 温度 / 性能监控（macOS 12–26）	Native power / frequency / temperature / performance monitor based on Intel PCM (macOS 12-26)
+- 新增机型（笔记本）：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe 9A49 / WhateverXe 自编译版 kext（含 HDMI EDID 净化补丁）/ Sequoia 15.8.2)	- New laptop models: Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe 9A49 / custom-built WhateverXe kext (with HDMI EDID sanitization patch) / Sequoia 15.8.2)
+- 补充链接：无	- Added links: none
+- 新增台式机：无	- New desktops: none
+- 新增驱动 & 工具：无	- New drivers & tools: none
+i5-1145G7 / Iris Xe 9A49 / **WhateverXe 自编译版 kext 0.8.7（含 HDMI EDID 净化补丁）+ WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / 外接 HDMI 满屏花色修复（`-wex-hdmi-rgb8`）/ EM7430 蜂窝 + 短信 / NVMe TRIM / 中英双语踩坑档案	i5-1145G7 / Iris Xe 9A49 / **custom-built WhateverXe kext 0.8.7 (with HDMI EDID sanitization patch) + WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / external HDMI full-screen color corruption fixed (`-wex-hdmi-rgb8`) / EM7430 cellular data + SMS / NVMe TRIM / bilingual (CN-EN) troubleshooting archive

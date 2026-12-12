@@ -10,7 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月11日
+更新日期：2026年12月12日
+
+- 新增机型（笔记本）：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe 9A49 / WhateverXe 自编译版 kext（含 HDMI EDID 净化补丁）/ Sequoia 15.8.2)
+- 补充链接：无
+- 新增台式机：无
+- 新增驱动 & 工具：无
+- 以下为 12月11日 更新
 
 - 新增机型（笔记本）：ASUS ExpertBook B1402CBA (i5-1235U / UHD 4628 Metal 2 / Tahoe 26.7.3)、HP EliteBook 630 G9 日版 (i5-1235U / Tahoe 26.7.3)、华为 MateBook 14s 2023 (i9-13900H / Iris Xe / AX211 / Tahoe 26.7.3)、Axioo Hype 7 AMD X8 (R7 6800H / Radeon 680M Metal 3 / MT7921 / Tahoe 26.7.3)
 - 补充链接：ASUS TUF FX504GE (yisonsam / i7-8750H / Tahoe 26.7.3)、联想小新 Pro 13 2019/2020 (evan-zhou-888 / Sequoia 15.8.3)
@@ -23,12 +29,6 @@
 - 新增台式机：Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI (RTX 5080 16GB / NullMoth 3.4.1 / MT7922 Wi-Fi 6 + BT + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / MacPro7,1)
 - 新增驱动 & 工具：Strix Point Radeon（880M/890M，preview）、AirportItlwm-Continuity（Sequoia 15.2–15.8 完整 AWDL）、GiMATE for macOS（GA6H 控制中心替代）、AMDRM（FairPlay DRM 临时切换）、universal-macos-hidpi、hackintosh-agent-skills、HackinMac-Tool、intel-mac-cuda、ToshLLM、ToshLLM Metal 分支、PolyStrata-mc、QEmac
 - 补充链接：联想小新 Pro 13 2019/2020 (zhouxiangfeng / i5-10210U / Sequoia 15.8.3 / OC 1.0.8 / AX201 免 OCLP)
-- 以下为 12月9日 更新
-
-- 新增机型（笔记本）：华为 MateBook D14 2024 (i5-13420H / Tahoe 26.7.1)、荣耀 MagicBook Art 14 2025 (Ultra 7 255H / Arc 140T / 3120x2080 OLED / Tahoe 26.7.3)、Redmi G 2022 (i5-12450H + RTX 3050)、ZX6-CU5DA (OpenCore EFI)、拯救者 Y9000X 2022 (i5-12500H / RTX 3060 / 3840x2400 / Tahoe 26.7.3)、Asus Vivobook 15 M1502YA (Ryzen 7 7730U / NootedRed 0.9.0)、Asus X451CAP (i3-3217U / HD 4000 / Sonoma 14.8.9)、Dynabook X40-J (i7-1185G7 / Tahoe)、华为 MateBook D 16 2024 (i5-13420H / UHD 48EU / Tahoe 26.7.1 / OC 1.0.8)、ThinkPad Z16 Gen 1 (6850H / Radeon 680M + RX 6500M / Tahoe 26.7.3)、Dell Precision 5540 (i7-9850H / UHD 630 + Quadro T1000 / Sequoia 15.7.5)、HP Elite x2 1012 G2 (i5-7300U / HD 620 / 已归档)、Acer Nitro 5 AN515-56 (i7-11370H / Iris Xe + GTX 1650 Mobile / OC 0.8.7 / Tahoe 26.7)
-- 补充链接：ThinkPad X1 Carbon Gen 9 (kreitab2812 / 4K)、RX 9070 XT 装机记录 (806118964 / Ryzen 7 9850X3D / Tahoe 26.7.3 / AMDRadeonRDNA4 0.6.0)、RX 9070 驱动 (ekremx25 macOS27)、Goodix 27c6:5125 (HackintoshFPGUI 指纹面板)、ThinkPad T530 (sum1n-human / OC 1.0.7)、ThinkPad T580 (athlonreg / i7-8550U)、Mi Notebook 14 2020 (jonymonejony / Sequoia 15)、X99 (Drovosek01 / Xeon E5-2666 v3)、ADVAN Workmate 1405 (Budhycc OC 1.0.8 版)
-- 新增台式机：Asus TUF Gaming B560M PLUS (i5-11400F + GTX 950 OCLP / Monterey / OC 1.0.8)、ADVAN Workmate 1405 (Ryzen 5 3500U / Vega 8 / NootedRed 0.9.0 / Sequoia 15.8.3)、i7-9700KF + ASUS B360-G Gaming (RX 6600XT / OC 1.0.8 / Tahoe 26.7.3 / MacPro7,1)
-- 新增驱动 & 工具：HackintoshFPGUI（Goodix 27c6:5125 系统设置指纹与密码面板，需 hfpd ≥ 0.13）、AMDRadeonRDNA4 0.6.0 无日志构建 (RX 9070 XT / Tahoe 26.7.3)、RidgeKey synatlsmoc（Synaptics 06cb:00d4 指纹 GUI）、QCA61x4A Ath10kMac Kext Suite、SimpleHDA（Tahoe+ HDA 音频驱动）、OC-Little Translated（ACPI 热补丁中文版）、hackintosh-keyboard-fix（Caps Lock / 中英文切换修复）、GenSMBIOS（三码生成工具）、Continuity Camera 能力补丁 (Game-5040)、Radeonized（Rembrandt 680M/660M 上游）、WhateverXe Graphics 官方安装包
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
 
@@ -1310,6 +1310,7 @@
 | Unowhy Y13 | [链接](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake 加速 / Mojave |
 | TECNO MEGABOOK T15DA | [链接](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7（NootedRed 0.8.10）/ Sequoia 15.6.1 |
 | Axioo Hype 7 AMD X8 | [链接](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3（RembrandtGPU + RBAMDFramebuffer）/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |
+| FUJITSU LIFEBOOK U9311/F (FMVU3403) | [链接](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe 9A49 / **WhateverXe 自编译版 kext 0.8.7（含 HDMI EDID 净化补丁）+ WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / 外接 HDMI 满屏花色修复（`-wex-hdmi-rgb8`）/ EM7430 蜂窝 + 短信 / NVMe TRIM / 中英双语踩坑档案 |
 
 
 #### NVIDIA 机型（笔记本）

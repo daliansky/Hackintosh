@@ -10,7 +10,13 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 11, 2026
+Last updated: December 12, 2026
+
+- New laptop models: Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe 9A49 / custom-built WhateverXe kext (with HDMI EDID sanitization patch) / Sequoia 15.8.2)
+- Added links: none
+- New desktops: none
+- New drivers & tools: none
+- December 11 update
 
 - New laptop models: ASUS ExpertBook B1402CBA (i5-1235U / UHD 4628 Metal 2 / Tahoe 26.7.3), HP EliteBook 630 G9 Japan version (i5-1235U / Tahoe 26.7.3), Huawei MateBook 14s 2023 (i9-13900H / Iris Xe / AX211 / Tahoe 26.7.3), Axioo Hype 7 AMD X8 (R7 6800H / Radeon 680M Metal 3 / MT7921 / Tahoe 26.7.3)
 - Added links: ASUS TUF FX504GE (yisonsam / i7-8750H / Tahoe 26.7.3), LenovoXiaoxin Pro 13 2019/2020 (evan-zhou-888 / Sequoia 15.8.3)
@@ -23,12 +29,6 @@ Last updated: December 11, 2026
 - New desktops: Ryzen 7 9800X3D + Asus TUF X670E-PLUS WIFI (RTX 5080 16GB / NullMoth 3.4.1 / MT7922 Wi-Fi 6 + BT + AirDrop / Tahoe 26.7.3 / OC 1.0.9 / MacPro7,1)
 - New drivers & tools: Strix Point Radeon (880M/890M, preview), AirportItlwm-Continuity (full AWDL on Sequoia 15.2–15.8), GiMATE for macOS (GA6H control center replacement), AMDRM (temporary FairPlay DRM switch), universal-macos-hidpi, hackintosh-agent-skills, HackinMac-Tool, intel-mac-cuda, ToshLLM, ToshLLM Metal branch, PolyStrata-mc, QEmac
 - Added links: Lenovo XiaoXin Pro 13 2019/2020 (zhouxiangfeng / i5-10210U / Sequoia 15.8.3 / OC 1.0.8 / AX201 without OCLP)
-- December 9 update
-
-- New laptop models: Huawei MateBook D14 2024 (i5-13420H / Tahoe 26.7.1), Honor MagicBook Art 14 2025 (Ultra 7 255H / Arc 140T / 3120x2080 OLED / Tahoe 26.7.3), Redmi G 2022 (i5-12450H + RTX 3050), ZX6-CU5DA (OpenCore EFI), Lenovo Legion Y9000X 2022 (i5-12500H / RTX 3060 / 3840x2400 / Tahoe 26.7.3), Asus Vivobook 15 M1502YA (Ryzen 7 7730U / NootedRed 0.9.0), Asus X451CAP (i3-3217U / HD 4000 / Sonoma 14.8.9), Dynabook X40-J (i7-1185G7 / Tahoe), Huawei MateBook D 16 2024 (i5-13420H / UHD 48EU / Tahoe 26.7.1 / OC 1.0.8), ThinkPad Z16 Gen 1 (6850H / Radeon 680M + RX 6500M / Tahoe 26.7.3), Dell Precision 5540 (i7-9850H / UHD 630 + Quadro T1000 / Sequoia 15.7.5), HP Elite x2 1012 G2 (i5-7300U / HD 620 / archived), Acer Nitro 5 AN515-56 (i7-11370H / Iris Xe + GTX 1650 Mobile / OC 0.8.7 / Tahoe 26.7)
-- Added links: ThinkPad X1 Carbon Gen 9 (kreitab2812 / 4K), RX 9070 XT build log (806118964 / Ryzen 7 9850X3D / Tahoe 26.7.3 / AMDRadeonRDNA4 0.6.0), RX 9070 driver (ekremx25 macOS27), Goodix 27c6:5125 (HackintoshFPGUI fingerprint panel), ThinkPad T530 (sum1n-human / OC 1.0.7), ThinkPad T580 (athlonreg / i7-8550U), Mi Notebook 14 2020 (jonymonejony / Sequoia 15), X99 (Drovosek01 / Xeon E5-2666 v3), ADVAN Workmate 1405 (Budhycc OC 1.0.8 edition)
-- New desktops: Asus TUF Gaming B560M PLUS (i5-11400F + GTX 950 OCLP / Monterey / OC 1.0.8), ADVAN Workmate 1405 (Ryzen 5 3500U / Vega 8 / NootedRed 0.9.0 / Sequoia 15.8.3), i7-9700KF + ASUS B360-G Gaming (RX 6600XT / OC 1.0.8 / Tahoe 26.7.3 / MacPro7,1)
-- New drivers & tools: HackintoshFPGUI (Goodix 27c6:5125 System Settings fingerprint and password panel, requires hfpd >= 0.13), AMDRadeonRDNA4 0.6.0 no-log build (RX 9070 XT / Tahoe 26.7.3), RidgeKey synatlsmoc (Synaptics 06cb:00d4 fingerprint GUI), QCA61x4A Ath10kMac Kext Suite, SimpleHDA (HDA audio driver for Tahoe+), OC-Little Translated (Chinese translation of the ACPI hotpatch samples), hackintosh-keyboard-fix (Caps Lock / Chinese-English input switching fix), GenSMBIOS (SMBIOS code generator), Continuity Camera capability patch (Game-5040), Radeonized (upstream for Rembrandt 680M/660M), official WhateverXe Graphics installer package
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
 
@@ -1310,6 +1310,7 @@ Laptops
 | Unowhy Y13 | [Link](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake accel / Mojave |
 | TECNO MEGABOOK T15DA | [Link](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7 (NootedRed 0.8.10)/ Sequoia 15.6.1 |
 | Axioo Hype 7 AMD X8 | [Link](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3 (RembrandtGPU + RBAMDFramebuffer)/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |
+| FUJITSU LIFEBOOK U9311/F (FMVU3403) | [Link](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe 9A49 / **custom-built WhateverXe kext 0.8.7 (with HDMI EDID sanitization patch) + WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / external HDMI full-screen color corruption fixed (`-wex-hdmi-rgb8`) / EM7430 cellular data + SMS / NVMe TRIM / bilingual (CN-EN) troubleshooting archive |
 
 
 #### NVIDIA models (laptops)
