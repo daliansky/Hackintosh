@@ -756,3 +756,34 @@ Sequoia 15.4.1 / OC REL-108（RapidEFI 方案）/ BCM94360 / ALC897	Sequoia 15.4
 kext：修 AMD Ryzen APU 随机开机冻结（xHCI 控制器交接，无需 Lilu，替代失效的 GUX-RyzenXHCIFix）	kext: fixes random boot freezes on AMD Ryzen APUs (hands over the xHCI controllers, no Lilu needed, replaces the now-broken GUX-RyzenXHCIFix)
 Lilu 插件：修 SK hynix PC711/BC711/BC511、Samsung PM991 的 IONVMeFamily Identify 超时 panic（macOS 26 原生识别则不加载）	Lilu plugin: fixes IONVMeFamily Identify-timeout panics on SK hynix PC711/BC711/BC511 and Samsung PM991 (does not load when macOS 26 identifies the drive natively)
 基于 Intel PCM 的原生功耗 / 频率 / 温度 / 性能监控（macOS 12–26）	Native power / frequency / temperature / performance monitor based on Intel PCM (macOS 12-26)
+- 新增机型（笔记本）：ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3)、ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8)、Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2)、Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8)、MSI Modern 14 C12MO (i5-12450H / ALC256 定制音频)、RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe)、联想 Yoga Slim 7x (Snapdragon X Elite / ARM 黑苹果 / macOS 27.3)	- New laptop models: ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3), ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8), Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2), Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8), MSI Modern 14 C12MO (i5-12450H / ALC256 custom audio), RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe), Lenovo Yoga Slim 7x (Snapdragon X Elite / ARM Hackintosh / macOS 27.3)
+- 补充链接：Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3)、ASUS FX608JMR (czx666d / RTX 5060 / Sequoia)、dynabook G83 (yspcn 单C口版 + ershixiongdi-spec 双系统工具集)、HP EliteDesk 800 G4 DM (cmalf / G4+G5 DM 通用 EFI)、Dell Latitude 7410 (ddang770 / Sequoia 15)	- Added links: Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3), ASUS FX608JMR (czx666d / RTX 5060 / Sequoia), dynabook G83 (yspcn single-C port version + ershixiongdi-spec dual-system toolkit), HP EliteDesk 800 G4 DM (cmalf / EFI shared by G4 and G5 DM), Dell Latitude 7410 (ddang770 / Sequoia 15)
+- 其它机型：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝)、Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf 驱动合集)	- Other models: Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular), Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf driver collection)
+- 新增驱动 & 工具：Navi3Darwin（RDNA3 从零实现）、Radeon 610M Mendocino (Metal 3)、IOAudioHDA（原生 HDA 单 kext）、SharpScaler（HiDPI / Intel 缩放）、RTL8852AU-macOS（USB 无线网卡）、kraken-mac（NZXT 水冷）、EM7430 Cellular（4G 蜂窝）、AMDRyzenLPMEnabler（AMD 低电量模式）、AlienFanSuite（戴尔风扇）、USBInjectAll Tahoe 分支、YMTC PC41Q DriveKit、Mechrevo Toolbox、Hacki-Forge	- New drivers & tools: Navi3Darwin (RDNA3 from scratch), Radeon 610M Mendocino (Metal 3), IOAudioHDA (native HDA single kext), SharpScaler (HiDPI / Intel scaling), RTL8852AU-macOS (USB Wi-Fi), kraken-mac (NZXT liquid cooling), EM7430 Cellular (4G cellular), AMDRyzenLPMEnabler (AMD Low Power Mode), AlienFanSuite (Dell fans), USBInjectAll Tahoe branch, YMTC PC41Q DriveKit, Mechrevo Toolbox, Hacki-Forge
+i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝（用户态驱动栈）	i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular (userspace driver stack)
+骁龙 X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3（ARM 黑苹果）	Snapdragon X Elite Oryon 12-core / Adreno X1-85 / boot macOS 27.3 directly from UEFI (ARM Hackintosh)
+**RealTek 系列**	**Realtek series**
+i7-8700 级别 CFL/CFLR，G4/G5 DM 35W/65W 通用 EFI（Sonoma→Sequoia 15.5）	CFL/CFLR class (i7-8700), universal EFI for G4/G5 DM 35W/65W (Sonoma to Sequoia 15.5)
+单 C 口 / 板载 4G 内存 / SHP14B8 屏，Sequoia 15.8.3	Single Type-C port / onboard 4GB RAM / SHP14B8 screen, Sequoia 15.8.3
+双系统 / 单系统工具集 v1.4.0	Dual-system / single-system toolkit v1.4.0
+RX 7000 系 (RDNA3 Navi 31/32/33)	RX 7000 series (RDNA3 Navi 31/32/33)
+实验性从零实现的 RDNA3 驱动	Experimental RDNA3 driver written from scratch
+Metal 3 加速 + GPU 合成显示 / Sequoia 15.8.1	Metal 3 acceleration + GPU-composited display / Sequoia 15.8.1
+原生 HD Audio 单 kext（bootloader 注入，非 Lilu 插件，无需 AppleALC / alcid），macOS 11–27	Native HD Audio single kext (injected by the bootloader, not a Lilu plugin, no AppleALC / alcid), macOS 11-27
+PrismUI V3 原生 HiDPI & Intel Pipe Scaler 工作室：任意屏 2× HiDPI / SKL-KBL-CFL-ICL 硬件缩放 / macOS 13–26	PrismUI V3 native HiDPI & Intel Pipe Scaler studio: 2x HiDPI on any display / SKL-KBL-CFL-ICL hardware scaling / macOS 13-26
+Realtek RTL8852AU/RTL8832AU USB 无线网卡 kext（linux rtl8852au 移植）+ 菜单栏 App，macOS 26	Realtek RTL8852AU/RTL8832AU USB Wi-Fi kext (ported from linux rtl8852au) + menu bar app, macOS 26
+NZXT Kraken Z53/Z63/Z73 一体式水冷风扇 / 水泵 / LCD 控制（Rust 原生服务）	NZXT Kraken Z53/Z63/Z73 AIO liquid cooler fan / pump / LCD control (native Rust service)
+Sierra EM7430 4G WWAN 用户态蜂窝驱动栈：MBIM/NCM + AT 遥测 + 短信收发	Sierra EM7430 4G WWAN userspace cellular driver stack: MBIM/NCM + AT telemetry + SMS
+kext：让 macOS 低电量模式在 AMD Ryzen 上真正生效（切 EPP）	kext: makes macOS Low Power Mode actually work on AMD Ryzen (switches EPP)
+戴尔 / Alienware 全系风扇控制套件：AlienFan.kext（ACPI/WMI WMAX 直读 EC）+ FanControl GUI	Fan control suite for the whole Dell / Alienware lineup: AlienFan.kext (reads the EC directly via ACPI/WMI WMAX) + FanControl GUI
+RehabMan USBInjectAll 的 Tahoe 维护分支（0.7.5 构建 + CorpNewt 补丁）	Tahoe-maintained branch of RehabMan's USBInjectAll (0.7.5 build + CorpNewt patches)
+长江存储 PC41Q（1E49:1081）在 macOS 恢复界面不可识别的分析 + 驱动尝试包	Analysis + driver attempt kit for the YMTC PC41Q (1E49:1081) not being recognized in the macOS Recovery screen
+机械革命原生 macOS 硬件控制中心（键盘 / 风扇 / 性能模式，参考 thinkbook-toolbox）	Native macOS hardware control center for Mechrevo (keyboard / fans / performance modes, modeled on thinkbook-toolbox)
+Windows 端 OpenCore EFI 自动构建 + 全功能原生 macOS 选择器 + 可启动恢复 U 盘制作	Windows OpenCore EFI auto-builder + full native macOS auto-selector + bootable recovery USB creator
+Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8（EFI v18c）	Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8 (EFI v18c)
+i3-1115G4 / UHD 48EU / Sequoia 15.8 双系统（内置 EFI 启动）	i3-1115G4 / UHD 48EU / Sequoia 15.8 dual-boot (internal EFI boot)
+Ryzen 7 7735H / Radeon 680M / AX210 / ALC257 / Tahoe 26.7.2 / OC 1.0.9（版本锁定 25G332）	Ryzen 7 7735H / Radeon 680M / AX210 / ALC257 / Tahoe 26.7.2 / OC 1.0.9 (build pinned to 25G332)
+Ryzen 7 7735HS / Radeon 680M / Sequoia 15.8 / MacBookPro16,3	Ryzen 7 7735HS / Radeon 680M / Sequoia 15.8 / MacBookPro16,3
+i5-12450H / ALC256 / Sequoia（定制 AppleALC + TGLDmic 麦克风驱动）	i5-12450H / ALC256 / Sequoia (custom AppleALC + TGLDmic microphone driver)
+i5-12450H / UHD GT1 48EU / RTX 2050 / Sequoia & Tahoe	i5-12450H / UHD GT1 48EU / RTX 2050 / Sequoia & Tahoe
+120Hz 内屏 + VRR / Tahoe（核显驱动合集 BigSurf）	120Hz internal screen + VRR / Tahoe (iGPU driver collection BigSurf)

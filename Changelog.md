@@ -1,5 +1,39 @@
 ## 更新日志：
 
+- 2026年 12月 14日
+   - 新增机型（笔记本）：
+     - ThinkPad A485（Rembosss / Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8，EFI v18c）
+     - Lenovo IdeaPad Slim 3 15APR10（ivan-32682 / Ryzen 7 7735HS / Radeon 680M / Sequoia 15.8 / MacBookPro16,3）
+     - ThinkPad E14 Gen2 Intel（Shalinijha1 / i3-1115G4 / UHD 48EU / Sequoia 15.8 双系统，内置 EFI 启动）
+     - Lenovo ThinkBook 14+ 2023 AMD（CarlShen114514 / Ryzen 7 7735H / Radeon 680M / AX210 / ALC257 / Tahoe 26.7.2 / OC 1.0.9，版本锁定 25G332）
+     - MSI Modern 14 C12MO（developerasaad / i5-12450H / ALC256 定制 AppleALC + TGLDmic 麦克风驱动 / Sequoia）
+     - RedmiBook Pro 15 2022（XingKong746 / i5-12450H / UHD GT1 48EU / RTX 2050 / Sequoia & Tahoe）
+     - 联想 Yoga Slim 7x（sqlsec / Snapdragon X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3，ARM 黑苹果）
+   - 补充链接：
+     - Dell XPS 15 7590（rickyramadhan / i7-8750H 级 / Tahoe 26.7.3 / MacBookPro16,1，追加至原行）
+     - ASUS FX608JMR（czx666d / 天选 6 Pro / RTX 5060 Metal / RTL8852CE / Sequoia，追加至原行）
+     - dynabook G83/HS（yspcn / 单 C 口 / 板载 4G 内存 / SHP14B8 屏 / Sequoia 15.8.3，追加至原行）
+     - Dynabook G83（ershixiongdi-spec / G83/HU 双系统 + 单系统工具集 v1.4.0，追加至原行）
+     - HP EliteDesk 800 G4 DM（cmalf / G4+G5 DM 35W/65W 通用 EFI / Sonoma→Sequoia 15.5，追加至原行）
+     - Dell Latitude 7410（ddang770 / i7-10610U / Sequoia 15 / OC 1.0.8，追加至原行）
+   - 其它机型：
+     - Fujitsu LIFEBOOK U9311/F（ppphp2218 / FMVU3403 / i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝用户态驱动栈）
+     - Surface Pro 11 Intel（SForeKeeper / 120Hz 内屏 + VRR / Tahoe，BigSurf 核显驱动合集）
+   - 新增驱动 & 工具：
+     - Navi3Darwin（vv1raq / 实验性 RDNA3 Navi 31/32/33 从零实现的 macOS 驱动）
+     - Radeon 610M Mendocino（RLuf / Metal 3 加速 + GPU 合成显示 / Sequoia 15.8.1）
+     - IOAudioHDA（chris1111 / 原生 HD Audio 单 kext，bootloader 注入，macOS 11–27）
+     - SharpScaler（ConradZn / PrismUI V3 原生 HiDPI & Intel Pipe Scaler 工作室，macOS 13–26）
+     - RTL8852AU-macOS（ozzylac / Realtek RTL8852AU/RTL8832AU USB 无线网卡 kext + 菜单栏 App）
+     - kraken-mac（zreedeecom / NZXT Kraken Z53/Z63/Z73 水冷风扇 / 水泵 / LCD 控制）
+     - EM7430 macOS Cellular（pphp2218 / Sierra EM7430 4G WWAN 用户态蜂窝驱动栈，MBIM/NCM + 短信）
+     - AMDRyzenLPMEnabler（brkbrlz16 / kext：让 macOS 低电量模式在 AMD Ryzen 上生效）
+     - AlienFanSuite（GeLith / 戴尔 Alienware 全系风扇控制：AlienFan.kext + FanControl GUI）
+     - USBInjectAll（kaoskinkae / RehabMan 项目的 Tahoe 维护分支）
+     - YMTC PC41Q DriveKit（QAQxiaoyu14 / 长江存储 PC41Q 恢复界面识别修复包）
+     - Mechrevo Toolbox（Lawrence629 / 机械革命原生 macOS 硬件控制中心）
+     - Hacki-Forge（KTApex / Windows 端 OpenCore EFI 自动构建 + 恢复 U 盘制作）
+
 - 2026年 12月 11日
    - 新增机型（笔记本）：
      - ASUS ExpertBook B1402CBA（kohakutiger / i5-1235U / UHD 4628 Metal 2 / S0i3 深度睡眠 / HDMI 原生 / ALC256 / Intel Wi-Fi AirDrop / Tahoe 26.7.3 / MacBookPro16,2）
