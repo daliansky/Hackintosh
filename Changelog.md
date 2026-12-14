@@ -9,6 +9,7 @@
      - MSI Modern 14 C12MO（developerasaad / i5-12450H / ALC256 定制 AppleALC + TGLDmic 麦克风驱动 / Sequoia）
      - RedmiBook Pro 15 2022（XingKong746 / i5-12450H / UHD GT1 48EU / RTX 2050 / Sequoia & Tahoe）
      - 联想 Yoga Slim 7x（sqlsec / Snapdragon X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3，ARM 黑苹果）
+     - MSI Crosshair 16 HX D14VFKG（Amanyous / i7-14700HX / RTX 4060 Laptop / 独显模式 / Tahoe 26.7.3 / MacBookPro16,2，NullMoth 1401 修改 EFI，睡眠唤醒异常）
    - 补充链接：
      - Dell XPS 15 7590（rickyramadhan / i7-8750H 级 / Tahoe 26.7.3 / MacBookPro16,1，追加至原行）
      - ASUS FX608JMR（czx666d / 天选 6 Pro / RTX 5060 Metal / RTL8852CE / Sequoia，追加至原行）
@@ -17,7 +18,7 @@
      - HP EliteDesk 800 G4 DM（cmalf / G4+G5 DM 35W/65W 通用 EFI / Sonoma→Sequoia 15.5，追加至原行）
      - Dell Latitude 7410（ddang770 / i7-10610U / Sequoia 15 / OC 1.0.8，追加至原行）
    - 其它机型：
-     - Fujitsu LIFEBOOK U9311/F（ppphp2218 / FMVU3403 / i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝用户态驱动栈）
+     - Fujitsu LIFEBOOK U9311/F（pphp2218 / FMVU3403 / i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝用户态驱动栈；自编译 WhateverXe kext 含 HDMI EDID 净化补丁）
      - Surface Pro 11 Intel（SForeKeeper / 120Hz 内屏 + VRR / Tahoe，BigSurf 核显驱动合集）
    - 新增驱动 & 工具：
      - Navi3Darwin（vv1raq / 实验性 RDNA3 Navi 31/32/33 从零实现的 macOS 驱动）

@@ -12,7 +12,8 @@
 
 更新日期：2026年12月14日
 
-- 新增机型（笔记本）：ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3)、ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8)、Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2)、Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8)、MSI Modern 14 C12MO (i5-12450H / ALC256 定制音频)、RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe)、联想 Yoga Slim 7x (Snapdragon X Elite / ARM 黑苹果 / macOS 27.3)
+- 新增机型（笔记本）：ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3)、ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8)、Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2)、Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8)、MSI Modern 14 C12MO (i5-12450H / ALC256 定制音频)、RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe)、联想 Yoga Slim 7x (Snapdragon X Elite / ARM 黑苹果 / macOS 27.3)、MSI Crosshair 16 HX D14VFKG (i7-14700HX / RTX 4060 / Tahoe 26.7.3)
+- 补充说明：Fujitsu LIFEBOOK U9311/F 使用自编译 WhateverXe kext（含 HDMI EDID 净化补丁）
 - 补充链接：Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3)、ASUS FX608JMR (czx666d / RTX 5060 / Sequoia)、dynabook G83 (yspcn 单C口版 + ershixiongdi-spec 双系统工具集)、HP EliteDesk 800 G4 DM (cmalf / G4+G5 DM 通用 EFI)、Dell Latitude 7410 (ddang770 / Sequoia 15)
 - 其它机型：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝)、Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf 驱动合集)
 - 新增驱动 & 工具：Navi3Darwin（RDNA3 从零实现）、Radeon 610M Mendocino (Metal 3)、IOAudioHDA（原生 HDA 单 kext）、SharpScaler（HiDPI / Intel 缩放）、RTL8852AU-macOS（USB 无线网卡）、kraken-mac（NZXT 水冷）、EM7430 Cellular（4G 蜂窝）、AMDRyzenLPMEnabler（AMD 低电量模式）、AlienFanSuite（戴尔风扇）、USBInjectAll Tahoe 分支、YMTC PC41Q DriveKit、Mechrevo Toolbox、Hacki-Forge
@@ -1298,7 +1299,7 @@
 | 未来人类 T5                  | [链接](https://github.com/jojo176/TerransForce-T5SKYLAKE-67SH1-Hackintosh-OpenCore) |                                                                              |                                                                                                             |
 | 未来人类 X599 初款           | [链接](https://github.com/WarsFeng/P750ZM-Hackintosh)                               |                                                                              | 关联蓝天 P750ZM                                                                                             |
 | FUJITSU 富士通 S762          | [链接](https://github.com/hongweizhu163/Hackintosh-EFI-for-FUJITSU-S762)            |                                                                              |                                                                                                             |
-| Fujitsu LIFEBOOK U9311/F (FMVU3403) | [链接](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝（用户态驱动栈） |
+| Fujitsu LIFEBOOK U9311/F (FMVU3403) | [链接](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝（用户态驱动栈）/ 自编译 WhateverXe kext（含 HDMI EDID 净化补丁） |
 | 51nb X210 ThinkPad 副厂主板  | [链接](https://github.com/lulujyc/51nb-X210-Hackintosh)                             |                                                                              |                                                                                                             |
 | CHUWI Minibook               | [链接](https://github.com/THEDEVIOUS1/CHUWI-MINIBOOK-HACKINTOSH)                    |                                                                              |                                                                                                             |
 | Chuwi CoreBookX 14 | [链接](https://github.com/weachy/CoreBookX-14-Hackintosh) | | |
@@ -1348,6 +1349,7 @@
 | MECHREVO 极光X | [YSKeLi](https://github.com/YSKeLi/MECHREVO-JIGUANG-Hackintosh-EFI) | RTX 5060 | i7-13700HX / 混合显卡 |
 | MECHREVO 蛟龙 | [gqm321](https://github.com/gqm321/macos15-rtx5070-jiaolong) | RTX 5070 | Ryzen 9 7845HX / MUX / QEMU+裸机 |
 | MSI GF63 Thin 9SCX | [nvsaim](https://github.com/nvsaim/mothbridge-630) | GTX | Muxless / UHD 630 |
+| MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / 独显模式（混合未测）/ Tahoe 26.7.3 / MacBookPro16,2 / NullMoth 1401 修改 EFI，睡眠唤醒异常 |
 | OEMN15 1082TX | [Shadowjavis](https://github.com/Shadowjavis/OEMN15-1082TX_Hackintosh_EFI) | RTX 2070 | i5-9750H / 暗影精灵5 |
 | ROG Strix SCAR17 | [0xJunpeng](https://github.com/0xJunpeng/ROG-Strix-SCAR17-Hackintosh-EFI) | RTX 3060 | i9-12900H / Tahoe / Metal 4 |
 | ASUS ROG Strix FX607VJ | [luchina-gabriel](https://github.com/luchina-gabriel/EFI-NOTEBOOK-ASUS-ROG-STRIX-FX607VJ-CORE-5-210H-RTX-3050-20261111-PUBLIC) | RTX 3050 6GB | Core 5 210H / Tahoe |

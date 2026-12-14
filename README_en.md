@@ -12,7 +12,8 @@
 
 Last updated: December 14, 2026
 
-- New laptop models: ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3), ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8), Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2), Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8), MSI Modern 14 C12MO (i5-12450H / ALC256 custom audio), RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe), Lenovo Yoga Slim 7x (Snapdragon X Elite / ARM Hackintosh / macOS 27.3)
+- New laptop models: ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3), ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8), Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2), Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8), MSI Modern 14 C12MO (i5-12450H / ALC256 custom audio), RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe), Lenovo Yoga Slim 7x (Snapdragon X Elite / ARM Hackintosh / macOS 27.3), MSI Crosshair 16 HX D14VFKG (i7-14700HX / RTX 4060 / Tahoe 26.7.3)
+- Note: Fujitsu LIFEBOOK U9311/F uses a self-compiled WhateverXe kext (with HDMI EDID cleanup patch)
 - Added links: Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3), ASUS FX608JMR (czx666d / RTX 5060 / Sequoia), dynabook G83 (yspcn single-C port version + ershixiongdi-spec dual-system toolkit), HP EliteDesk 800 G4 DM (cmalf / EFI shared by G4 and G5 DM), Dell Latitude 7410 (ddang770 / Sequoia 15)
 - Other models: Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular), Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf driver collection)
 - New drivers & tools: Navi3Darwin (RDNA3 from scratch), Radeon 610M Mendocino (Metal 3), IOAudioHDA (native HDA single kext), SharpScaler (HiDPI / Intel scaling), RTL8852AU-macOS (USB Wi-Fi), kraken-mac (NZXT liquid cooling), EM7430 Cellular (4G cellular), AMDRyzenLPMEnabler (AMD Low Power Mode), AlienFanSuite (Dell fans), USBInjectAll Tahoe branch, YMTC PC41Q DriveKit, Mechrevo Toolbox, Hacki-Forge
@@ -1298,7 +1299,7 @@ Laptops
 | Terrans Force T5                  | [Link](https://github.com/jojo176/TerransForce-T5SKYLAKE-67SH1-Hackintosh-OpenCore) |                                                                              |                                                                                                             |
 | Terrans Force X599 first edition           | [Link](https://github.com/WarsFeng/P750ZM-Hackintosh)                               |                                                                              | Related to Clevo P750ZM                                                                                             |
 | FUJITSU Fujitsu S762          | [Link](https://github.com/hongweizhu163/Hackintosh-EFI-for-FUJITSU-S762)            |                                                                              |                                                                                                             |
-| Fujitsu LIFEBOOK U9311/F (FMVU3403) | [Link](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular (userspace driver stack) |
+| Fujitsu LIFEBOOK U9311/F (FMVU3403) | [Link](https://github.com/ppphp2218/hackintosh-fujitsu-lifebook-u9311) | | i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular (userspace driver stack) / self-compiled WhateverXe kext (with HDMI EDID cleanup patch) |
 | 51nb X210 ThinkPad third-party motherboard  | [Link](https://github.com/lulujyc/51nb-X210-Hackintosh)                             |                                                                              |                                                                                                             |
 | CHUWI Minibook               | [Link](https://github.com/THEDEVIOUS1/CHUWI-MINIBOOK-HACKINTOSH)                    |                                                                              |                                                                                                             |
 | Chuwi CoreBookX 14 | [Link](https://github.com/weachy/CoreBookX-14-Hackintosh) | | |
@@ -1348,6 +1349,7 @@ Laptops
 | Mechrevo Aurora X | [YSKeLi](https://github.com/YSKeLi/MECHREVO-JIGUANG-Hackintosh-EFI) | RTX 5060 | i7-13700HX / hybrid graphics |
 | Mechrevo Jiaolong | [gqm321](https://github.com/gqm321/macos15-rtx5070-jiaolong) | RTX 5070 | Ryzen 9 7845HX / MUX / QEMU + bare metal |
 | MSI GF63 Thin 9SCX | [nvsaim](https://github.com/nvsaim/mothbridge-630) | GTX | Muxless / UHD 630 |
+| MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / dGPU mode (hybrid untested) / Tahoe 26.7.3 / MacBookPro16,2 / EFI based on NullMoth 1401, sleep/wake issues |
 | OEMN15 1082TX | [Shadowjavis](https://github.com/Shadowjavis/OEMN15-1082TX_Hackintosh_EFI) | RTX 2070 | i5-9750H / OMEN5 |
 | ROG Strix SCAR17 | [0xJunpeng](https://github.com/0xJunpeng/ROG-Strix-SCAR17-Hackintosh-EFI) | RTX 3060 | i9-12900H / Tahoe / Metal 4 |
 | ASUS ROG Strix FX607VJ | [luchina-gabriel](https://github.com/luchina-gabriel/EFI-NOTEBOOK-ASUS-ROG-STRIX-FX607VJ-CORE-5-210H-RTX-3050-20261111-PUBLIC) | RTX 3050 6GB | Core 5 210H / Tahoe |
