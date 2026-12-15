@@ -1,5 +1,22 @@
 ## 更新日志：
 
+- 2026年 12月 15日
+   - 新增机型（笔记本）：
+     - Dell Inspiron 15 7580（appstor678 / i5-8265U Whiskey Lake / MX150 独显屏蔽 / OC 1.0.6 / Sonoma 稳定 & Sequoia 实验性 / 默认 AirPortitlwm 无线）
+     - Lenovo IdeaPad 320-14 IKB（Budhycc / i7-7567U Kaby Lake / HD 620 WhateverGreen + device-id spoof / 双系统 Windows+macOS Ventura / OC）
+     - Lenovo ThinkBook 14 G7+ IAH Core Ultra 5 225H（SorasakiHinaHusband / 21TK / Arc 130T / BOE 3K 120Hz / WTLIntelGfx（XeGfx+XeMTLDriver）/ OC 1.0.8 / Tahoe 26.0 / SMBIOS 已脱敏需自生成）
+     - HP Zhan 66 Pro 14 G5（YangZhou91 / HP 8979 主板 / i5-1240P / Iris Xe 96EU 46A6 / OC / Tahoe 26.7.3 内置 SSD 启动实测，公开版 EFI 待 U 盘启动测试）
+     - HP 14s-dq5xxx（AbyanDimas / 主板 8A1F / i3-1215U / UHD 96EU 46B3 / RTL8822CE / Sonoma 14.8.9 / OC 1.0.8，个人项目，不对外通用）
+     - ASUS VivoBook Max X441U（imam-muwatok / X441UA/UV/UR 系列 / i3-6006U / HD 520 / 920MX 屏蔽 / OpenCore 基础配置）
+   - 补充链接：
+     - Dell Inspiron 7580（appstor678 / Whiskey Lake i5-8265U / MX150 屏蔽 / OC 1.0.6，追加至原行）
+   - 新增台式机：
+     - ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT（MrWater233 / Alder Lake / Navi 21 / AX210 / OC 1.0.8 / Tahoe 26.7.3 实测 25G342）
+   - 新增驱动 & 工具：
+     - IrisXeMetal-Driver-macOS（zep245 / TGL Iris Xe 8086:9a49 从零实现 macOS 驱动，Metal 加速 + 显示合成，macOS 15/16）
+     - sidecar-fit-macos（Game-5040 / macOS 26 Tahoe + NullMoth 下 Sidecar 虚拟显示器 HiDPI 布局守护，自动恢复 WindowServer 重配置 bug）
+     - Hackintosh Audio Guide（kaoskinkae / macOS Tahoe 12 月 Intel HDA 五种音频方案横向评测与安装指南，含 IOAudioHDA 等 14 种方案对比）
+
 - 2026年 12月 14日
    - 新增机型（笔记本）：
      - ThinkPad A485（Rembosss / Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8，EFI v18c）
