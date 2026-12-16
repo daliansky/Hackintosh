@@ -807,3 +807,18 @@ macOS 26 Tahoe + NullMoth 下 Sidecar 虚拟显示器 HiDPI 布局守护（全�
 macOS Tahoe 12 月 Intel HDA 五种音频方案横向评测与安装指南	Side-by-side comparison + install guide for five Intel HDA audio options on macOS Tahoe (Dec 2026)
 链接1和链接2支持`Big Sur`，链接3为 Whiskey Lake i5-8265U / MX150 屏蔽 / Sonoma–Sequoia	Links 1 and 2 support `Big Sur`; link 3 is Whiskey Lake i5-8265U / MX150 disabled / Sonoma–Sequoia
 i5-1145G7 / Iris Xe 9A49 / **WhateverXe 自编译版 kext 0.8.7（含 HDMI EDID 净化补丁）+ WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / 外接 HDMI 满屏花色修复（`-wex-hdmi-rgb8`）/ EM7430 蜂窝 + 短信 / NVMe TRIM / 中英双语踩坑档案	i5-1145G7 / Iris Xe 9A49 / **custom-built WhateverXe kext 0.8.7 (with HDMI EDID sanitization patch) + WhateverXe Graphics 0.4.6** / Sequoia 15.8.2 / OC 1.0.5 / MacBookPro15,4 / external HDMI full-screen color corruption fixed (`-wex-hdmi-rgb8`) / EM7430 cellular data + SMS / NVMe TRIM / bilingual (CN-EN) troubleshooting archive
+- 新增机型（笔记本）：机械革命翼龙 15 Pro（Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3）、Lenovo 83DG（i7-14700HX + RTX 4060 / Sequoia 15）、Dell Inspiron 14 7472（UHD 620 / Tahoe）	- New laptop models: MECHREVO Yilong 15 Pro (Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3), Lenovo 83DG (i7-14700HX + RTX 4060 / Sequoia 15), Dell Inspiron 14 7472 (UHD 620 / Tahoe)
+- 补充链接：Beelink SER5 MAX（passenger-9dev / 6800H / 680M / Sequoia 15.8.4，追加至原行）、HP EliteDesk 800 G3 Mini（MkaliezZ / i5-6500T / Sequoia 15.8.3，追加至原行）	- Added links: Beelink SER5 MAX (passenger-9dev / 6800H / 680M / Sequoia 15.8.4, appended to the original row), HP EliteDesk 800 G3 Mini (MkaliezZ / i5-6500T / Sequoia 15.8.3, appended to the original row)
+- 新增台式机：Dell OptiPlex 3000（i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60）	- New desktop: Dell OptiPlex 3000 (i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60)
+- 新增驱动 & 工具：STAY-hackintosh（Windows 端 EFI 生成工具）、RTL8192EEAirport（Realtek 有线网卡 kext）、MT7927/MT6639 驱动（Wi-Fi 7 + 蓝牙）、USBPortMapper（USB 端口映射）、ryzenpm（AMD 性能模式 CLI）	- New drivers & tools: STAY-hackintosh (Windows EFI builder), RTL8192EEAirport (Realtek wired NIC kext), MT7927/MT6639 drivers (Wi-Fi 7 + Bluetooth), USBPortMapper (USB port mapping), ryzenpm (AMD performance mode CLI)
+i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60 / SSD 脱离 U 盘启动	i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60 / SSD boot without USB
+Ryzen 7 8845H / RTX 4060 Laptop 独显直连 / Tahoe 26.7.3（SMBIOS 已脱敏）	Ryzen 7 8845H / RTX 4060 Laptop direct GPU / Tahoe 26.7.3 (SMBIOS scrubbed)
+i7-14700HX / RTX 4060 Laptop / Sequoia 15 / OC（ELAN06FA 触控板 + 13 USB 端口）	i7-14700HX / RTX 4060 Laptop / Sequoia 15 / OC (ELAN06FA touchpad + 13 USB ports)
+UHD 620 / Tahoe / OC（i5-8250U 级 Kaby Lake 平台）	UHD 620 / Tahoe / OC (i5-8250U-class Kaby Lake platform)
+Windows 端 OpenCore EFI 生成与管理工具（WinUI 3 单文件版，内置 .NET 8 / Python 运行时）	Windows OpenCore EFI generator & manager (WinUI 3 single-file, with .NET 8 / Python runtime)
+Realtek RTL8192EE 有线网卡原生 kext（macOS 26 Tahoe）	Realtek RTL8192EE wired NIC native kext (macOS 26 Tahoe)
+MediaTek MT7927 Wi-Fi 7 + MT6639/MT7925 蓝牙驱动源码（x86_64 macOS，Native 组件接入 Wi-Fi 系统）	MediaTek MT7927 Wi-Fi 7 + MT6639/MT7925 Bluetooth driver source (x86_64 macOS, Native components plug into the Wi-Fi system)
+OpenCore Hackintosh 原生 USB 端口映射工具（IORegistry 实时高亮 + 成对 USB 配对）	Native USB port mapping tool for OpenCore Hackintosh (IORegistry live highlighting + paired USB mapping)
+AMD Ryzen 黑苹果 CLI 工具：Core Performance Boost + 低功耗 P-state 切换（免 root）	AMD Ryzen Hackintosh CLI tool: Core Performance Boost + low-power P-state switching (no root required)
+机械革命翼龙 15 Pro	MECHREVO Yilong 15 Pro
+MT7927 / MT6639 驱动	MT7927 / MT6639 drivers

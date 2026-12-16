@@ -10,8 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月15日
+更新日期：2026年12月16日
 
+- 新增机型（笔记本）：机械革命翼龙 15 Pro（Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3）、Lenovo 83DG（i7-14700HX + RTX 4060 / Sequoia 15）、Dell Inspiron 14 7472（UHD 620 / Tahoe）
+- 补充链接：Beelink SER5 MAX（passenger-9dev / 6800H / 680M / Sequoia 15.8.4，追加至原行）、HP EliteDesk 800 G3 Mini（MkaliezZ / i5-6500T / Sequoia 15.8.3，追加至原行）
+- 新增台式机：Dell OptiPlex 3000（i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60）
+- 新增驱动 & 工具：STAY-hackintosh（Windows 端 EFI 生成工具）、RTL8192EEAirport（Realtek 有线网卡 kext）、MT7927/MT6639 驱动（Wi-Fi 7 + 蓝牙）、USBPortMapper（USB 端口映射）、ryzenpm（AMD 性能模式 CLI）
+- 以下为 12月15日 更新
 - 新增机型（笔记本）：Dell Inspiron 15 7580（i5-8265U/MX150 屏蔽/Sonoma–Sequoia）、Lenovo IdeaPad 320-14 IKB（i7-7567U/HD620/Ventura 双系统）、ThinkBook 14 G7+ IAH 225H（Arc 130T/Tahoe 26.0）、HP Zhan 66 Pro 14 G5（i5-1240P/Iris Xe 96EU/Tahoe 26.7.3）、HP 14s-dq5xxx（i3-1215U/Sonoma 14.8.9）、ASUS VivoBook Max X441U（i3-6006U/HD520）
 - 补充链接：Dell Inspiron 7580（appstor678 / Whiskey Lake i5-8265U / Sonoma–Sequoia，追加至原行）
 - 新增台式机：ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT（Navi 21）/ Tahoe 26.7.3
@@ -22,11 +27,6 @@
 - 补充链接：Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3)、ASUS FX608JMR (czx666d / RTX 5060 / Sequoia)、dynabook G83 (yspcn 单C口版 + ershixiongdi-spec 双系统工具集)、HP EliteDesk 800 G4 DM (cmalf / G4+G5 DM 通用 EFI)、Dell Latitude 7410 (ddang770 / Sequoia 15)
 - 其它机型：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝)、Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf 驱动合集)
 - 新增驱动 & 工具：Navi3Darwin（RDNA3 从零实现）、Radeon 610M Mendocino (Metal 3)、IOAudioHDA（原生 HDA 单 kext）、SharpScaler（HiDPI / Intel 缩放）、RTL8852AU-macOS（USB 无线网卡）、kraken-mac（NZXT 水冷）、EM7430 Cellular（4G 蜂窝）、AMDRyzenLPMEnabler（AMD 低电量模式）、AlienFanSuite（戴尔风扇）、USBInjectAll Tahoe 分支、YMTC PC41Q DriveKit、Mechrevo Toolbox、Hacki-Forge
-- 以下为 12月11日 更新
-- 新增机型（笔记本）：ASUS ExpertBook B1402CBA (i5-1235U / UHD 4628 Metal 2 / Tahoe 26.7.3)、HP EliteBook 630 G9 日版 (i5-1235U / Tahoe 26.7.3)、华为 MateBook 14s 2023 (i9-13900H / Iris Xe / AX211 / Tahoe 26.7.3)、Axioo Hype 7 AMD X8 (R7 6800H / Radeon 680M Metal 3 / MT7921 / Tahoe 26.7.3)
-- 补充链接：ASUS TUF FX504GE (yisonsam / i7-8750H / Tahoe 26.7.3)、联想小新 Pro 13 2019/2020 (evan-zhou-888 / Sequoia 15.8.3)
-- 新增台式机：Ryzen 7 9700X + Radeon RX 9070 XT (AM5 / RDNA 4 原生 Metal 3 / Tahoe 26.6.2)、X99-D3 (Xeon E5-2673 v3 + Radeon Pro VII / Sequoia 15.4.1)
-- 新增驱动 & 工具：RyzenXHCIBootFix（AMD APU 随机开机冻结修复）、PC711Probe（hynix PC711 系列 NVMe panic 修复）、PCM Power Gadget for macOS（Intel PCM 功耗监控）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
 
@@ -542,7 +542,7 @@
 | Dortania | [链接](https://github.com/IMAXZ/OpenCore-Dortania-EFI) |  | OpenCore | Ryzen 5 3600X |
 | Dell-Latitude-7490 | [链接](https://github.com/Spikesee3/Dell-Latitude-7490-EFI-Hackintosh) |  |  |
 | Gigabyte Z370XP | [链接](https://github.com/luchina-gabriel/EFI-GIGABYTE-Z370XP-SLI-i7-8700-RX-590-iGPU-BCM94360-20260710-PUBLIC) |  | OpenCore | i7-8700 | Intel UHD Graphics |
-| l7472 | [链接](https://github.com/kaelthasmanu/EFI-Hackintosh-Dell7472) |  |  |
+| Dell Inspiron 14 7472 | [链接](https://github.com/kaelthasmanu/EFI-Hackintosh-Dell7472) | | UHD 620 / Tahoe / OC（i5-8250U 级 Kaby Lake 平台） |
 | Precision T1700 | [链接](https://github.com/Lost-Entrepreneur439/precision-t1700-hackintosh) |  | OpenCore | Xeon |
 | Dell Latitude 5320 | [链接](https://github.com/riffallday/Dell-5320-Hackintosh) |  | i5-1135G7 / Iris Xe / macOS Tahoe 26.7.1 / 日常可用 |
 | Dell Vostro 3420 | [链接](https://github.com/yangweijie/Dell-Vostro-3420-Hackintosh) |  | i5-1135G7 / Iris Xe / Tahoe 26.7.2 / 内屏+WiFi+BT+睡眠 |
@@ -925,6 +925,7 @@
 | ThinkPad T14 G2 (Intel) | [链接](https://github.com/itzfurizugg/T14G2-Intel-EFI) [链接](https://github.com/BrunoBBS/thinkpad-T14-Gen2-hackintosh) | | OpenCore / OpCore-Simplify |
 | ThinkPad T14 Gen 1 | [链接](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) [链接](https://github.com/MultimediaLucario/Lenovo-ThinkPad-T14-Gen-1-Intel) | | i7-10510U / UHD 620 / Sequoia 15.8.3 / OC 1.0.8 |
 | ThinkPad T14 Gen 4 (Intel 13th) | [链接](https://github.com/chxnathanaels/T14g4-hackintosh) | | i7-1355U / Iris Xe / Tahoe 26.7.1 |
+| Lenovo 83DG (i7-14700HX) | [链接](https://github.com/a67676767/lenovo-83dg-sequoia) | | i7-14700HX / RTX 4060 Laptop / Sequoia 15 / OC（ELAN06FA 触控板 + 13 USB 端口） |
 | ThinkPad A485 | [链接](https://github.com/Rembosss/A485-Hackintosh) | | Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8（EFI v18c） |
 | Lenovo ThinkBook 14+ 2023 AMD | [链接](https://github.com/CarlShen114514/Thinkbook-14p-2023-hackintosh) | | Ryzen 7 7735H / Radeon 680M / AX210 / ALC257 / Tahoe 26.7.2 / OC 1.0.9（版本锁定 25G332） |
 | ThinkPad X380 Yoga | [链接](https://github.com/kotakbiasa/ThinkPad-X380-Yoga-Hackintosh) | | OpenCore |
@@ -1352,6 +1353,7 @@
 | Acer AN515 | [CGR-MIX](https://github.com/CGR-MIX/AN515-macOS-Tahoe) | RTX | Tahoe |
 | MECHREVO 极光X | [YSKeLi](https://github.com/YSKeLi/MECHREVO-JIGUANG-Hackintosh-EFI) | RTX 5060 | i7-13700HX / 混合显卡 |
 | MECHREVO 蛟龙 | [gqm321](https://github.com/gqm321/macos15-rtx5070-jiaolong) | RTX 5070 | Ryzen 9 7845HX / MUX / QEMU+裸机 |
+| 机械革命翼龙 15 Pro | [链接](https://github.com/edge07cjy-svg/MECHREVO-Yilong-15-Pro-Hackintosh-EFI) | RTX 4060 Laptop | Ryzen 7 8845H / RTX 4060 Laptop 独显直连 / Tahoe 26.7.3（SMBIOS 已脱敏） |
 | MSI GF63 Thin 9SCX | [nvsaim](https://github.com/nvsaim/mothbridge-630) | GTX | Muxless / UHD 630 |
 | MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / 独显模式（混合未测）/ Tahoe 26.7.3 / MacBookPro16,2 / NullMoth 1401 修改 EFI，睡眠唤醒异常 |
 | OEMN15 1082TX | [Shadowjavis](https://github.com/Shadowjavis/OEMN15-1082TX_Hackintosh_EFI) | RTX 2070 | i5-9750H / 暗影精灵5 |
@@ -1557,6 +1559,7 @@
 | Asus ROG STRIX B560-I GAMING WIFI | [链接](https://github.com/NOXCIS/OpenCore-ROG-B560I) | | |
 | Asus TUF Gaming B560M PLUS | [链接](https://github.com/JoveYu/ASUS-TUF-GAMING-B560M-PLUS-WIFI-EFI) [链接](https://github.com/enexis1337/Hackintosh) | | i5-11400F + GTX 950（OCLP） / Monterey / OC 1.0.8 |
 | ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT | [链接](https://github.com/MrWater233/Hackintosh-EFI-H610MA-12600KF-AX210-6800XT) | | i5-12600KF / RX 6800 XT (Navi 21) / AX210 / Tahoe 26.7.3 / OC 1.0.8 |
+| Dell OptiPlex 3000 (i5-12500/UHD 770) | [链接](https://github.com/tuniren/optiplex-3000-uhd770-hackintosh) | | i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60 / SSD 脱离 U 盘启动 |
 | Asus TUF Gaming B660M PLUS | [链接](https://github.com/Xmingbai/ASUS-TUF-GAMING-B660M-PLUS-Wi-Fi-D4-Hackintosh) | | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Asus H110M-C2 MoBo | [链接](https://github.com/mrmac189/OpenCore-H110M-HD530) | |  |
 | Asus H170M-PLUS | [链接](https://github.com/riccardo4zan/Opencore-EFI) | | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
@@ -1771,7 +1774,7 @@
 | HP EliteDesk 800 G2 Tower PC | [链接](https://github.com/sakoula/HP-EliteDesk-800-G2-6700)  |          | i7-6700 (Skylake) |
 | HP EliteDesk 800 G3          | [链接](https://github.com/lavjamanxd/hp-elitedesk-g3-hackintosh) |          |                   |
 | HP EliteDesk 800 G3 DM       | [链接](https://github.com/randyzhong/OS-X-HP-EliteDesk-800-G3-DM-Clover) |          |                   |
-| HP EliteDesk 800 G3 Mini     | [链接](https://github.com/francoisminh/Hackintosh-EliteDesk-800-G3-Mini-65W) |          |                   |
+| HP EliteDesk 800 G3 Mini     | [链接](https://github.com/francoisminh/Hackintosh-EliteDesk-800-G3-Mini-65W) [链接](https://github.com/MkaliezZ/HP-EliteDesk-800-G3-Mini-Hackintosh-EFI-Sequoia) |          |                   |
 | HP EliteDesk 800 G4 DM       | [链接](https://github.com/jerry31279/HP-EliteDesk-800-G4-DM-35W-RX560) [链接](https://github.com/cmalf/HP-EliteDesk-800-G4-G5-Hackintosh) |          | i7-8700 级别 CFL/CFLR，G4/G5 DM 35W/65W 通用 EFI（Sonoma→Sequoia 15.5） |
 | HP EliteDesk 800 G4 Mini     | [链接](https://github.com/itskaizad/Elitedesk-800-G4-Hackintosh) [链接](https://github.com/Shadowghost/elitedesk-800-g4-mini-macos-efi) |          |                   |
 | HP EliteDesk 800 G5 Mini     | [链接](https://github.com/Haveacry/OpenCore_HP-EliteDesk-800-G5-DM) [链接](https://github.com/m-zaw/HP-EliteDesk-800-G5-Mini-Hackintosh) |          |                   |
@@ -1946,7 +1949,7 @@
 | TinyMonster ECO              | [链接](https://github.com/daliansky/TinyMonsterECO-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | TinyMonster PRO              | [链接](https://github.com/daliansky/TinyMonsterPro-Hackintosh) |                                                          | 小兵长期维护机型<br />网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | Chuwi AuBox (8745HS) | [链接](https://github.com/DevMau5x/Chuwi-Aubox-8745HS-Hackintosh-Tahoe) | | Ryzen 7 8745HS / Radeon 780M / nullarc / 4K@60 / Tahoe 26.7.x |
-| Beelink SER5 5600H | [链接](https://github.com/stellar-gemini/ser5-5600h-hackintosh-tahoe) | | Ryzen 5 5600H / AX210 修复 / Tahoe |
+| Beelink SER5 5600H | [链接](https://github.com/stellar-gemini/ser5-5600h-hackintosh-tahoe) [链接](https://github.com/passenger-9dev/beelink-ser5max-680m-hackintosh) | | Ryzen 5 5600H / AX210 修复 / Tahoe |
 | ASRock DeskMini A300 | [链接](https://github.com/Yasin27878/Hackintosh-Asrock-A300) | | Ryzen 5 PRO 4650G / Vega 7 (NootedRed 0.9.0) / Sequoia 15.8.3 / OC 1.0.9 / MacPro7,1 |
 
 ### NVIDIA 机型（台式机）
@@ -2454,6 +2457,11 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | YMTC PC41Q DriveKit | [QAQxiaoyu14](https://github.com/QAQxiaoyu14/ymtc-pc41q-drivekit) | 长江存储 PC41Q（1E49:1081）在 macOS 恢复界面不可识别的分析 + 驱动尝试包 |
 | Mechrevo Toolbox | [Lawrence629](https://github.com/Lawrence629/mechrevo-toolbox) | 机械革命原生 macOS 硬件控制中心（键盘 / 风扇 / 性能模式，参考 thinkbook-toolbox） |
 | Hacki-Forge | [KTApex](https://github.com/KTApex/Hacki-Forge) | Windows 端 OpenCore EFI 自动构建 + 全功能原生 macOS 选择器 + 可启动恢复 U 盘制作 |
+| STAY-hackintosh | [STAy](https://github.com/Everywhere-of-STAy/STAY-hackintosh) | Windows 端 OpenCore EFI 生成与管理工具（WinUI 3 单文件版，内置 .NET 8 / Python 运行时） |
+| RTL8192EEAirport | [macslopper](https://github.com/macslopper/RTL8192EEAirport) | Realtek RTL8192EE 有线网卡原生 kext（macOS 26 Tahoe） |
+| MT7927 / MT6639 驱动 | [zzzyy678](https://github.com/zzzyy678/mt7927-macos-driver-kit) | MediaTek MT7927 Wi-Fi 7 + MT6639/MT7925 蓝牙驱动源码（x86_64 macOS，Native 组件接入 Wi-Fi 系统） |
+| USBPortMapper | [akom1976](https://github.com/akom1976/USBPortMapper) | OpenCore Hackintosh 原生 USB 端口映射工具（IORegistry 实时高亮 + 成对 USB 配对） |
+| ryzenpm | [tarikkemalyanik](https://github.com/tarikkemalyanik/ryzenpm) | AMD Ryzen 黑苹果 CLI 工具：Core Performance Boost + 低功耗 P-state 切换（免 root） |
 | IrisXeMetal-Driver-macOS | [zep245](https://github.com/zep245/IrisXeMetal-Driver-macOS) | Tiger Lake Iris Xe（8086:9a49）从零实现的 macOS 核显驱动（Metal 加速 + 显示合成），macOS 15/16 |
 | sidecar-fit-macos | [Game-5040](https://github.com/Game-5040/sidecar-fit-macos) | macOS 26 Tahoe + NullMoth 下 Sidecar 虚拟显示器 HiDPI 布局守护（全屏/Sidebar/Touch Bar 自动恢复） |
 | Hackintosh Audio Guide | [kaoskinkae](https://github.com/kaoskinkae/Hackintosh-Audio-Guide) | macOS Tahoe 12 月 Intel HDA 五种音频方案横向评测与安装指南 |

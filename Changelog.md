@@ -1,5 +1,22 @@
 ## 更新日志：
 
+- 2026年 12月 16日
+   - 新增机型（笔记本）：
+     - 机械革命翼龙 15 Pro（edge07cjy-svg / Ryzen 7 8845H / RTX 4060 Laptop 独显直连 / Tahoe 26.7.3 / SMBIOS 已脱敏）
+     - Lenovo 83DG（a67676767 / i7-14700HX / RTX 4060 Laptop / Sequoia 15 / OC，ELAN06FA 触控板 + 13 USB 端口）
+     - Dell Inspiron 14 7472（kaelthasmanu / UHD 620 / Tahoe / OC）
+   - 补充链接：
+     - Beelink SER5 MAX（passenger-9dev / Ryzen 7 6800H / 680M / Sequoia 15.8.4 / RembrandtGfx，追加至原行）
+     - HP EliteDesk 800 G3 Mini（MkaliezZ / i5-6500T / HD 530 / Sequoia 15.8.3 / Broadcom 802.11n SimpleBCM，追加至原行）
+   - 新增台式机：
+     - Dell OptiPlex 3000（tuniren / i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60 / SSD 脱离 U 盘启动）
+   - 新增驱动 & 工具：
+     - STAY-hackintosh（Everywhere-of-STAy / Windows 端 OpenCore EFI 生成与管理工具，WinUI 3 单文件版，内置 .NET 8 / Python 运行时）
+     - RTL8192EEAirport（macslopper / Realtek RTL8192EE 有线网卡原生 kext，macOS 26 Tahoe x86_64）
+     - MT7927 / MT6639 驱动（zzzyy678 / MediaTek MT7927 Wi-Fi 7 + MT6639/MT7925 蓝牙驱动源码，x86_64 macOS Native 组件）
+     - USBPortMapper（akom1976 / OpenCore Hackintosh 原生 USB 端口映射工具，IORegistry 实时高亮 + 成对 USB 配对）
+     - ryzenpm（tarikkemalyanik / AMD Ryzen 黑苹果 CLI 工具：Core Performance Boost + 低功耗 P-state 切换，免 root）
+
 - 2026年 12月 15日
    - 新增机型（笔记本）：
      - Dell Inspiron 15 7580（appstor678 / i5-8265U Whiskey Lake / MX150 独显屏蔽 / OC 1.0.6 / Sonoma 稳定 & Sequoia 实验性 / 默认 AirPortitlwm 无线）

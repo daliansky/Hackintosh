@@ -10,8 +10,13 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 15, 2026
+Last updated: December 16, 2026
 
+- New laptop models: MECHREVO Yilong 15 Pro (Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3), Lenovo 83DG (i7-14700HX + RTX 4060 / Sequoia 15), Dell Inspiron 14 7472 (UHD 620 / Tahoe)
+- Added links: Beelink SER5 MAX (passenger-9dev / 6800H / 680M / Sequoia 15.8.4, appended to the original row), HP EliteDesk 800 G3 Mini (MkaliezZ / i5-6500T / Sequoia 15.8.3, appended to the original row)
+- New desktop: Dell OptiPlex 3000 (i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60)
+- New drivers & tools: STAY-hackintosh (Windows EFI builder), RTL8192EEAirport (Realtek wired NIC kext), MT7927/MT6639 drivers (Wi-Fi 7 + Bluetooth), USBPortMapper (USB port mapping), ryzenpm (AMD performance mode CLI)
+- December 15 update
 - New laptop models: Dell Inspiron 15 7580 (i5-8265U/MX150 disabled/Sonoma–Sequoia), Lenovo IdeaPad 320-14 IKB (i7-7567U/HD620/Ventura dual-boot), ThinkBook 14 G7+ IAH 225H (Arc 130T/Tahoe 26.0), HP Zhan 66 Pro 14 G5 (i5-1240P/Iris Xe 96EU/Tahoe 26.7.3), HP 14s-dq5xxx (i3-1215U/Sonoma 14.8.9), ASUS VivoBook Max X441U (i3-6006U/HD520)
 - Added link: Dell Inspiron 7580 (appstor678 / Whiskey Lake i5-8265U / Sonoma–Sequoia, appended to the original row)
 - New desktop: ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT (Navi 21) / Tahoe 26.7.3
@@ -22,11 +27,6 @@ Last updated: December 15, 2026
 - Added links: Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3), ASUS FX608JMR (czx666d / RTX 5060 / Sequoia), dynabook G83 (yspcn single-C port version + ershixiongdi-spec dual-system toolkit), HP EliteDesk 800 G4 DM (cmalf / EFI shared by G4 and G5 DM), Dell Latitude 7410 (ddang770 / Sequoia 15)
 - Other models: Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G cellular), Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf driver collection)
 - New drivers & tools: Navi3Darwin (RDNA3 from scratch), Radeon 610M Mendocino (Metal 3), IOAudioHDA (native HDA single kext), SharpScaler (HiDPI / Intel scaling), RTL8852AU-macOS (USB Wi-Fi), kraken-mac (NZXT liquid cooling), EM7430 Cellular (4G cellular), AMDRyzenLPMEnabler (AMD Low Power Mode), AlienFanSuite (Dell fans), USBInjectAll Tahoe branch, YMTC PC41Q DriveKit, Mechrevo Toolbox, Hacki-Forge
-- December 11 update
-- New laptop models: ASUS ExpertBook B1402CBA (i5-1235U / UHD 4628 Metal 2 / Tahoe 26.7.3), HP EliteBook 630 G9 Japan version (i5-1235U / Tahoe 26.7.3), Huawei MateBook 14s 2023 (i9-13900H / Iris Xe / AX211 / Tahoe 26.7.3), Axioo Hype 7 AMD X8 (R7 6800H / Radeon 680M Metal 3 / MT7921 / Tahoe 26.7.3)
-- Added links: ASUS TUF FX504GE (yisonsam / i7-8750H / Tahoe 26.7.3), LenovoXiaoxin Pro 13 2019/2020 (evan-zhou-888 / Sequoia 15.8.3)
-- New desktops: Ryzen 7 9700X + Radeon RX 9070 XT (AM5 / native RDNA 4 Metal 3 / Tahoe 26.6.2), X99-D3 (Xeon E5-2673 v3 + Radeon Pro VII / Sequoia 15.4.1)
-- New drivers & tools: RyzenXHCIBootFix (fixes random boot freezes on AMD Ryzen APUs), PC711Probe (fixes NVMe panics on hynix PC711 series), PCM Power Gadget for macOS (Intel PCM power monitoring)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
 
@@ -542,7 +542,7 @@ Laptops
 | Dortania | [Link](https://github.com/IMAXZ/OpenCore-Dortania-EFI) |  | OpenCore | Ryzen 5 3600X |
 | Dell-Latitude-7490 | [Link](https://github.com/Spikesee3/Dell-Latitude-7490-EFI-Hackintosh) |  |  |
 | Gigabyte Z370XP | [Link](https://github.com/luchina-gabriel/EFI-GIGABYTE-Z370XP-SLI-i7-8700-RX-590-iGPU-BCM94360-20260710-PUBLIC) |  | OpenCore | i7-8700 | Intel UHD Graphics |
-| l7472 | [Link](https://github.com/kaelthasmanu/EFI-Hackintosh-Dell7472) |  |  |
+| Dell Inspiron 14 7472 | [Link](https://github.com/kaelthasmanu/EFI-Hackintosh-Dell7472) | | UHD 620 / Tahoe / OC (i5-8250U-class Kaby Lake platform) |
 | Precision T1700 | [Link](https://github.com/Lost-Entrepreneur439/precision-t1700-hackintosh) |  | OpenCore | Xeon |
 | Dell Latitude 5320 | [Link](https://github.com/riffallday/Dell-5320-Hackintosh) |  | i5-1135G7 / Iris Xe / macOS Tahoe 26.7.1 / daily-drivable |
 | Dell Vostro 3420 | [Link](https://github.com/yangweijie/Dell-Vostro-3420-Hackintosh) |  | i5-1135G7 / Iris Xe / Tahoe 26.7.2 / internal display + Wi-Fi + BT + sleep |
@@ -925,6 +925,7 @@ Laptops
 | ThinkPad T14 G2 (Intel) | [Link](https://github.com/itzfurizugg/T14G2-Intel-EFI) [Link](https://github.com/BrunoBBS/thinkpad-T14-Gen2-hackintosh) | | OpenCore / OpCore-Simplify |
 | ThinkPad T14 Gen 1 | [Link](https://github.com/yuxunyang/ThinkPad-T14-Gen1-Hackintosh) [Link](https://github.com/MultimediaLucario/Lenovo-ThinkPad-T14-Gen-1-Intel) | | i7-10510U / UHD 620 / Sequoia 15.8.3 / OC 1.0.8 |
 | ThinkPad T14 Gen 4 (Intel 13th) | [Link](https://github.com/chxnathanaels/T14g4-hackintosh) | | i7-1355U / Iris Xe / Tahoe 26.7.1 |
+| Lenovo 83DG (i7-14700HX) | [Link](https://github.com/a67676767/lenovo-83dg-sequoia) | | i7-14700HX / RTX 4060 Laptop / Sequoia 15 / OC (ELAN06FA touchpad + 13 USB ports) |
 | ThinkPad A485 | [Link](https://github.com/Rembosss/A485-Hackintosh) | | Ryzen 3 PRO 2300U / Vega 6 / RTL8822BE / Tahoe 26.7.3 / OC 1.0.8 (EFI v18c) |
 | Lenovo ThinkBook 14+ 2023 AMD | [Link](https://github.com/CarlShen114514/Thinkbook-14p-2023-hackintosh) | | Ryzen 7 7735H / Radeon 680M / AX210 / ALC257 / Tahoe 26.7.2 / OC 1.0.9 (build pinned to 25G332) |
 | ThinkPad X380 Yoga | [Link](https://github.com/kotakbiasa/ThinkPad-X380-Yoga-Hackintosh) | | OpenCore |
@@ -1352,6 +1353,7 @@ Laptops
 | Acer AN515 | [CGR-MIX](https://github.com/CGR-MIX/AN515-macOS-Tahoe) | RTX | Tahoe |
 | Mechrevo Aurora X | [YSKeLi](https://github.com/YSKeLi/MECHREVO-JIGUANG-Hackintosh-EFI) | RTX 5060 | i7-13700HX / hybrid graphics |
 | Mechrevo Jiaolong | [gqm321](https://github.com/gqm321/macos15-rtx5070-jiaolong) | RTX 5070 | Ryzen 9 7845HX / MUX / QEMU + bare metal |
+| MECHREVO Yilong 15 Pro | [Link](https://github.com/edge07cjy-svg/MECHREVO-Yilong-15-Pro-Hackintosh-EFI) | RTX 4060 Laptop | Ryzen 7 8845H / RTX 4060 Laptop direct GPU / Tahoe 26.7.3 (SMBIOS scrubbed) |
 | MSI GF63 Thin 9SCX | [nvsaim](https://github.com/nvsaim/mothbridge-630) | GTX | Muxless / UHD 630 |
 | MSI Crosshair 16 HX D14VFKG | [Amanyous](https://github.com/Amanyous/MSI-Crosshair16HX-D14VFKG-EFI) | RTX 4060 Laptop | i7-14700HX / dGPU mode (hybrid untested) / Tahoe 26.7.3 / MacBookPro16,2 / EFI based on NullMoth 1401, sleep/wake issues |
 | OEMN15 1082TX | [Shadowjavis](https://github.com/Shadowjavis/OEMN15-1082TX_Hackintosh_EFI) | RTX 2070 | i5-9750H / OMEN5 |
@@ -1557,6 +1559,7 @@ Laptops
 | Asus ROG STRIX B560-I GAMING WIFI | [Link](https://github.com/NOXCIS/OpenCore-ROG-B560I) | | |
 | Asus TUF Gaming B560M PLUS | [Link](https://github.com/JoveYu/ASUS-TUF-GAMING-B560M-PLUS-WIFI-EFI) [Link](https://github.com/enexis1337/Hackintosh) | | i5-11400F + GTX 950 (OCLP) / Monterey / OC 1.0.8 |
 | ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT | [Link](https://github.com/MrWater233/Hackintosh-EFI-H610MA-12600KF-AX210-6800XT) | | i5-12600KF / RX 6800 XT (Navi 21) / AX210 / Tahoe 26.7.3 / OC 1.0.8 |
+| Dell OptiPlex 3000 (i5-12500/UHD 770) | [Link](https://github.com/tuniren/optiplex-3000-uhd770-hackintosh) | | i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60 / SSD boot without USB |
 | Asus TUF Gaming B660M PLUS | [Link](https://github.com/Xmingbai/ASUS-TUF-GAMING-B660M-PLUS-Wi-Fi-D4-Hackintosh) | | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Asus H110M-C2 MoBo | [Link](https://github.com/mrmac189/OpenCore-H110M-HD530) | |  |
 | Asus H170M-PLUS | [Link](https://github.com/riccardo4zan/Opencore-EFI) | | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
@@ -1771,7 +1774,7 @@ Laptops
 | HP EliteDesk 800 G2 Tower PC | [Link](https://github.com/sakoula/HP-EliteDesk-800-G2-6700)  |          | i7-6700 (Skylake) |
 | HP EliteDesk 800 G3          | [Link](https://github.com/lavjamanxd/hp-elitedesk-g3-hackintosh) |          |                   |
 | HP EliteDesk 800 G3 DM       | [Link](https://github.com/randyzhong/OS-X-HP-EliteDesk-800-G3-DM-Clover) |          |                   |
-| HP EliteDesk 800 G3 Mini     | [Link](https://github.com/francoisminh/Hackintosh-EliteDesk-800-G3-Mini-65W) |          |                   |
+| HP EliteDesk 800 G3 Mini     | [Link](https://github.com/francoisminh/Hackintosh-EliteDesk-800-G3-Mini-65W) [Link](https://github.com/MkaliezZ/HP-EliteDesk-800-G3-Mini-Hackintosh-EFI-Sequoia) |          |                   |
 | HP EliteDesk 800 G4 DM       | [Link](https://github.com/jerry31279/HP-EliteDesk-800-G4-DM-35W-RX560) [Link](https://github.com/cmalf/HP-EliteDesk-800-G4-G5-Hackintosh) |          | CFL/CFLR class (i7-8700), universal EFI for G4/G5 DM 35W/65W (Sonoma to Sequoia 15.5) |
 | HP EliteDesk 800 G4 Mini     | [Link](https://github.com/itskaizad/Elitedesk-800-G4-Hackintosh) [Link](https://github.com/Shadowghost/elitedesk-800-g4-mini-macos-efi) |          |                   |
 | HP EliteDesk 800 G5 Mini     | [Link](https://github.com/Haveacry/OpenCore_HP-EliteDesk-800-G5-DM) [Link](https://github.com/m-zaw/HP-EliteDesk-800-G5-Mini-Hackintosh) |          |                   |
@@ -1946,7 +1949,7 @@ Laptops
 | TinyMonster ECO              | [Link](https://github.com/daliansky/TinyMonsterECO-Hackintosh) |                                                          | Maintained long-term by daliansky<br />Recommended Wi-Fi card: [BCM94360Z4](https://hackintosher.taobao.com) |
 | TinyMonster PRO              | [Link](https://github.com/daliansky/TinyMonsterPro-Hackintosh) |                                                          | Maintained long-term by daliansky<br />Recommended Wi-Fi card: [BCM94360Z4](https://hackintosher.taobao.com) |
 | Chuwi AuBox (8745HS) | [Link](https://github.com/DevMau5x/Chuwi-Aubox-8745HS-Hackintosh-Tahoe) | | Ryzen 7 8745HS / Radeon 780M / nullarc / 4K@60 / Tahoe 26.7.x |
-| Beelink SER5 5600H | [Link](https://github.com/stellar-gemini/ser5-5600h-hackintosh-tahoe) | | Ryzen 5 5600H / AX210 fix / Tahoe |
+| Beelink SER5 5600H | [Link](https://github.com/stellar-gemini/ser5-5600h-hackintosh-tahoe) [Link](https://github.com/passenger-9dev/beelink-ser5max-680m-hackintosh) | | Ryzen 5 5600H / AX210 fix / Tahoe |
 | ASRock DeskMini A300 | [Link](https://github.com/Yasin27878/Hackintosh-Asrock-A300) | | Ryzen 5 PRO 4650G / Vega 7 (NootedRed 0.9.0) / Sequoia 15.8.3 / OC 1.0.9 / MacPro7,1 |
 
 ### NVIDIA models (desktops)
@@ -2454,6 +2457,11 @@ Reference projects:
 | YMTC PC41Q DriveKit | [QAQxiaoyu14](https://github.com/QAQxiaoyu14/ymtc-pc41q-drivekit) | Analysis + driver attempt kit for the YMTC PC41Q (1E49:1081) not being recognized in the macOS Recovery screen |
 | Mechrevo Toolbox | [Lawrence629](https://github.com/Lawrence629/mechrevo-toolbox) | Native macOS hardware control center for Mechrevo (keyboard / fans / performance modes, modeled on thinkbook-toolbox) |
 | Hacki-Forge | [KTApex](https://github.com/KTApex/Hacki-Forge) | Windows OpenCore EFI auto-builder + full native macOS auto-selector + bootable recovery USB creator |
+| STAY-hackintosh | [STAy](https://github.com/Everywhere-of-STAy/STAY-hackintosh) | Windows OpenCore EFI generator & manager (WinUI 3 single-file, with .NET 8 / Python runtime) |
+| RTL8192EEAirport | [macslopper](https://github.com/macslopper/RTL8192EEAirport) | Realtek RTL8192EE wired NIC native kext (macOS 26 Tahoe) |
+| MT7927 / MT6639 drivers | [zzzyy678](https://github.com/zzzyy678/mt7927-macos-driver-kit) | MediaTek MT7927 Wi-Fi 7 + MT6639/MT7925 Bluetooth driver source (x86_64 macOS, Native components plug into the Wi-Fi system) |
+| USBPortMapper | [akom1976](https://github.com/akom1976/USBPortMapper) | Native USB port mapping tool for OpenCore Hackintosh (IORegistry live highlighting + paired USB mapping) |
+| ryzenpm | [tarikkemalyanik](https://github.com/tarikkemalyanik/ryzenpm) | AMD Ryzen Hackintosh CLI tool: Core Performance Boost + low-power P-state switching (no root required) |
 | IrisXeMetal-Driver-macOS | [zep245](https://github.com/zep245/IrisXeMetal-Driver-macOS) | macOS iGPU driver for Tiger Lake Iris Xe (8086:9a49) built from scratch (Metal acceleration + display compositing), macOS 15/16 |
 | sidecar-fit-macos | [Game-5040](https://github.com/Game-5040/sidecar-fit-macos) | Sidecar virtual display HiDPI layout keeper for macOS 26 Tahoe + NullMoth (auto-recovers Full Screen / Sidebar / Touch Bar modes) |
 | Hackintosh Audio Guide | [kaoskinkae](https://github.com/kaoskinkae/Hackintosh-Audio-Guide) | Side-by-side comparison + install guide for five Intel HDA audio options on macOS Tahoe (Dec 2026) |
