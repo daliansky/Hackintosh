@@ -822,3 +822,25 @@ OpenCore Hackintosh 原生 USB 端口映射工具（IORegistry 实时高亮 + �
 AMD Ryzen 黑苹果 CLI 工具：Core Performance Boost + 低功耗 P-state 切换（免 root）	AMD Ryzen Hackintosh CLI tool: Core Performance Boost + low-power P-state switching (no root required)
 机械革命翼龙 15 Pro	MECHREVO Yilong 15 Pro
 MT7927 / MT6639 驱动	MT7927 / MT6639 drivers
+- 新增机型（笔记本）：ThinkPad X280（补链 91nedlawnavi）、MECHREVO 无界14 Lunar Lake（Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3）、Lenovo XiaoXin Pro 14 AHP9（Ryzen 7 8745H / 780M / Tahoe 26.7.2）、Acer Swift 3 SF314-56（Sequoia 15.8.1）、Lenovo 3785 NVIDIA（i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3）、ThinkPad T470s（Ventura）、HP EliteBook 850 G4（Ventura）、HP 15s-du1040tx、Lenovo 82NC（i5-11320H / Sequoia 15）	- New laptop models: ThinkPad X280 (added link 91nedlawnavi), MECHREVO Wujie 14 Lunar Lake (Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3), Lenovo XiaoXin Pro 14 AHP9 (Ryzen 7 8745H / 780M / Tahoe 26.7.2), Acer Swift 3 SF314-56 (Sequoia 15.8.1), Lenovo 3785 NVIDIA (i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3), ThinkPad T470s (Ventura), HP EliteBook 850 G4 (Ventura), HP 15s-du1040tx, Lenovo 82NC (i5-11320H / Sequoia 15)
+- 补充链接：ThinkPad X280（91nedlawnavi，追加至原行）、MateBook D16 2024 MCLF-XX（alessandroamodei90-code / Tahoe 26.7.3，追加至原行）、ThinkStation P320 Tiny（jonnnnnny / QQLT 黑苹果 EFI，追加至原行）	- Added links: ThinkPad X280 (91nedlawnavi, appended to the original row), MateBook D16 2024 MCLF-XX (alessandroamodei90-code / Tahoe 26.7.3, appended to the original row), ThinkStation P320 Tiny (jonnnnnny / QQLT Hackintosh EFI, appended to the original row)
+- 新增台式机：Acer Aspire TC-780（Ventura）	- New desktop: Acer Aspire TC-780 (Ventura)
+- 新增驱动 & 工具：XeGfx-intel-drivers（Linux i915 内核驱动替代 WhateverXe）、Ice-Lake-Audio（Infinix INBOOK X2 SOF 音频）、IntelBTIdle（Intel USB 蓝牙 idle suspend）、HuaweiSMC（华为 MateBook 16 AMD 硬件功能）、QCA9377-Monterey（Qualcomm Wi-Fi Monterey）、UniXNU-latitude-7455（Snapdragon X Elite macOS 27.3 arm64e）、ocvalidate-action（OCValidate GitHub Action）、OpCore-XHUB-Studio（config.plist 编辑器）、Macdows-Switcher（双系统启动选择器）、ForbiddenItlwm-AC8260（Intel AC 8260 AWDL）	- New drivers & tools: XeGfx-intel-drivers (Linux i915 kernel driver replacing WhateverXe), Ice-Lake-Audio (Infinix INBOOK X2 SOF audio), IntelBTIdle (Intel USB BT idle suspend), HuaweiSMC (Huawei MateBook 16 AMD hardware features), QCA9377-Monterey (Qualcomm Wi-Fi Monterey), UniXNU-latitude-7455 (Snapdragon X Elite macOS 27.3 arm64e), ocvalidate-action (OCValidate GitHub Action), OpCore-XHUB-Studio (config.plist editor), Macdows-Switcher (dual-boot boot target switcher), ForbiddenItlwm-AC8260 (Intel AC 8260 AWDL)
+Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3 / AWDL 08 / OC	Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3 / AWDL 08 / OC
+Ryzen 7 8745H / Radeon 780M / Tahoe 26.7.2 / OC	Ryzen 7 8745H / Radeon 780M / Tahoe 26.7.2 / OC
+Sequoia 15.8.1 / OC 1.0.8 / MacBookPro15,2	Sequoia 15.8.1 / OC 1.0.8 / MacBookPro15,2
+i7-14650HX / RTX 4070 Ti SUPER / Tahoe 26.7.3 / OC 1.0.9 / AX201	i7-14650HX / RTX 4070 Ti SUPER / Tahoe 26.7.3 / OC 1.0.9 / AX201
+Ventura / OC / Sunrise Point	Ventura / OC / Sunrise Point
+Ventura / OC	Ventura / OC
+OC / macOS	OC / macOS
+i5-11320H / Sequoia 15 / OC 1.0.8 / 16GB / PC711 NVMe	i5-11320H / Sequoia 15 / OC 1.0.8 / 16GB / PC711 NVMe
+Linux i915 驱动运行在 macOS 内核，替代 WhateverXe，Metal 经 Mesa Vulkan (ANV)	Linux i915 driver running inside the macOS kernel, replacing WhateverXe; Metal via Mesa Vulkan (ANV)
+Infinix INBOOK X2 (Ice Lake-LP) SOF 音频驱动：扬声器 + 3.5mm 耳机 / ES8336 codec	Infinix INBOOK X2 (Ice Lake-LP) SOF audio driver: internal speakers + 3.5mm headphone / ES8336 codec
+Intel USB 蓝牙 idle suspend Lilu 插件（macOS Monterey–Tahoe），可同时挂起 USB 摄像头	Intel USB Bluetooth idle suspend Lilu plugin (macOS Monterey-Tahoe), can also idle-suspend USB cameras
+华为 MateBook 16 (Ryzen 7 5800H) 硬件功能 kext：热键 / Fn / 风扇传感器 / 充电控制 / 电源键	Huawei MateBook 16 (Ryzen 7 5800H) hardware feature kext: hotkeys / Fn / fan sensors / charging control / power button
+Qualcomm Atheros QCA9377 Wi-Fi + 蓝牙 macOS Monterey 12 实验套件	Qualcomm Atheros QCA9377 Wi-Fi + Bluetooth macOS Monterey 12 experimental kit
+Dell Latitude 7455 上 Snapdragon X Elite 原生 macOS 27.3 (arm64e) bring-up	Native macOS 27.3 (arm64e) bring-up for Dell Latitude 7455 on Snapdragon X Elite
+GitHub Action：自动运行 ocvalidate 校验 OpenCore config.plist	GitHub Action: auto-runs ocvalidate to validate OpenCore config.plist
+Python 跨平台 config.plist 编辑器 + EFI 构建器（macOS / Windows / Linux）	Python cross-platform config.plist editor + EFI builder (macOS / Windows / Linux)
+Windows 托盘 + macOS 菜单栏双端启动目标选择器（OpenCore 双系统）	Windows tray + macOS menu bar dual-end boot target selector (OpenCore dual-boot)
+Intel Dual Band Wireless-AC 8260 AWDL 双向 + Wi-Fi 2.4/5 GHz（hal_iwm）	Intel Dual Band Wireless-AC 8260 AWDL bidirectional + Wi-Fi 2.4/5 GHz (hal_iwm)

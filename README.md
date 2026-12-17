@@ -10,8 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月16日
+更新日期：2026年12月17日
 
+- 新增机型（笔记本）：ThinkPad X280（补链 91nedlawnavi）、MECHREVO 无界14 Lunar Lake（Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3）、Lenovo XiaoXin Pro 14 AHP9（Ryzen 7 8745H / 780M / Tahoe 26.7.2）、Acer Swift 3 SF314-56（Sequoia 15.8.1）、Lenovo 3785 NVIDIA（i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3）、ThinkPad T470s（Ventura）、HP EliteBook 850 G4（Ventura）、HP 15s-du1040tx、Lenovo 82NC（i5-11320H / Sequoia 15）
+- 补充链接：ThinkPad X280（91nedlawnavi，追加至原行）、MateBook D16 2024 MCLF-XX（alessandroamodei90-code / Tahoe 26.7.3，追加至原行）、ThinkStation P320 Tiny（jonnnnnny / QQLT 黑苹果 EFI，追加至原行）
+- 新增台式机：Acer Aspire TC-780（Ventura）
+- 新增驱动 & 工具：XeGfx-intel-drivers（Linux i915 内核驱动替代 WhateverXe）、Ice-Lake-Audio（Infinix INBOOK X2 SOF 音频）、IntelBTIdle（Intel USB 蓝牙 idle suspend）、HuaweiSMC（华为 MateBook 16 AMD 硬件功能）、QCA9377-Monterey（Qualcomm Wi-Fi Monterey）、UniXNU-latitude-7455（Snapdragon X Elite macOS 27.3 arm64e）、ocvalidate-action（OCValidate GitHub Action）、OpCore-XHUB-Studio（config.plist 编辑器）、Macdows-Switcher（双系统启动选择器）、ForbiddenItlwm-AC8260（Intel AC 8260 AWDL）
+- 以下为 12月16日 更新
 - 新增机型（笔记本）：机械革命翼龙 15 Pro（Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3）、Lenovo 83DG（i7-14700HX + RTX 4060 / Sequoia 15）、Dell Inspiron 14 7472（UHD 620 / Tahoe）
 - 补充链接：Beelink SER5 MAX（passenger-9dev / 6800H / 680M / Sequoia 15.8.4，追加至原行）、HP EliteDesk 800 G3 Mini（MkaliezZ / i5-6500T / Sequoia 15.8.3，追加至原行）
 - 新增台式机：Dell OptiPlex 3000（i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60）
@@ -21,12 +26,6 @@
 - 补充链接：Dell Inspiron 7580（appstor678 / Whiskey Lake i5-8265U / Sonoma–Sequoia，追加至原行）
 - 新增台式机：ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT（Navi 21）/ Tahoe 26.7.3
 - 新增驱动 & 工具：IrisXeMetal-Driver-macOS（TGL Iris Xe 从零实现）、sidecar-fit-macos（Tahoe Sidecar HiDPI 守护）、Hackintosh Audio Guide（kaoskinkae 横向评测）
-- 以下为 12月14日 更新
-- 新增机型（笔记本）：ThinkPad A485 (Ryzen 3 PRO 2300U / Vega 6 / Tahoe 26.7.3)、ThinkPad E14 Gen2 Intel (i3-1115G4 / Sequoia 15.8)、Lenovo ThinkBook 14+ 2023 AMD (7735H / 680M / Tahoe 26.7.2)、Lenovo IdeaPad Slim 3 15APR10 (Ryzen 7 7735HS / 680M / Sequoia 15.8)、MSI Modern 14 C12MO (i5-12450H / ALC256 定制音频)、RedmiBook Pro 15 2022 (i5-12450H / Sequoia & Tahoe)、联想 Yoga Slim 7x (Snapdragon X Elite / ARM 黑苹果 / macOS 27.3)、MSI Crosshair 16 HX D14VFKG (i7-14700HX / RTX 4060 / Tahoe 26.7.3)
-- 补充说明：Fujitsu LIFEBOOK U9311/F 使用自编译 WhateverXe kext（含 HDMI EDID 净化补丁）
-- 补充链接：Dell XPS 15 7590 (rickyramadhan / Tahoe 26.7.3)、ASUS FX608JMR (czx666d / RTX 5060 / Sequoia)、dynabook G83 (yspcn 单C口版 + ershixiongdi-spec 双系统工具集)、HP EliteDesk 800 G4 DM (cmalf / G4+G5 DM 通用 EFI)、Dell Latitude 7410 (ddang770 / Sequoia 15)
-- 其它机型：Fujitsu LIFEBOOK U9311/F (i5-1145G7 / Iris Xe / Sequoia / EM7430 4G 蜂窝)、Surface Pro 11 (Intel / 120Hz VRR / Tahoe BigSurf 驱动合集)
-- 新增驱动 & 工具：Navi3Darwin（RDNA3 从零实现）、Radeon 610M Mendocino (Metal 3)、IOAudioHDA（原生 HDA 单 kext）、SharpScaler（HiDPI / Intel 缩放）、RTL8852AU-macOS（USB 无线网卡）、kraken-mac（NZXT 水冷）、EM7430 Cellular（4G 蜂窝）、AMDRyzenLPMEnabler（AMD 低电量模式）、AlienFanSuite（戴尔风扇）、USBInjectAll Tahoe 分支、YMTC PC41Q DriveKit、Mechrevo Toolbox、Hacki-Forge
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
 
@@ -166,6 +165,7 @@
 | Acer Swift 3                | [链接](https://github.com/FallenChromium/Acer-Swift3-2018-hackintosh) |                                                              | SF315-51-518S                                    |
 | Acer Swift 3 52G            | [链接](https://github.com/geekcjj/Clover-Acer-Swift3-SF315-52G) |                                                              | Acer-Swift3-SF315-52G                            |
 | Acer Swift 3 SF314-54       | [链接](https://github.com/diepeterpan/Acer-Swift-3-SF314-54-2018-MacOS-Big-Sur) |                                                              |                                                  |
+| Acer Swift 3 SF314-56 | [链接](https://github.com/mahmutburaktansu/Acer-Swift-3-SF314-56-Hackintosh-EFI) | | Sequoia 15.8.1 / OC 1.0.8 / MacBookPro15,2 |
 | Acer Swift 3 SF314-55G      | [链接](https://github.com/cjtim/SF314-55G-hackintosh) [链接](https://github.com/cjtim/SF314-55G-hackintosh) |                                                              | Acer Swift 3 2019 SF314-55G                      |
 | Acer Swift 5                | [链接](https://github.com/ghayyem/acer_swift_5_1065g7)       |                                                              | i7-1065G7                                        |
 | Acer Veriton D430 Gen4/6    | [链接](https://github.com/SummerEmber/ACER-Veriton-D430-Gen4) [链接](https://github.com/SummerEmber/ACER-Veriton-D430-Gen6) |                                                              |                                                  |
@@ -620,6 +620,7 @@
 | ----------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | HP ProBook 4x30s | [链接](https://github.com/ubihazard/probook-4x30s-oc) |  | OpenCore |
 | HP 15s-dy0xxx | [链接](https://github.com/Emilelu/Hackintosh-EFI-HP-15s-dy0xxx) | | i7-8565U / UHD 620 / Tahoe |
+| HP 15s-du1040tx | [链接](https://github.com/Nguyen12345tt/OpenCore-HP-15s-du1040tx-hackintosh) | | OC / macOS |
 | HP ZBook Power G10 | [链接](https://github.com/EnormousKnob/zbook-g10-hackintosh) | | i7-13700H / Tahoe / eDP 内屏修复 |
 | HP ENVY x360 13-bf0xxx | [链接](https://github.com/lamjiidii1/HP-Envy-X360-13bf0xxx-EFI) | | Sequoia 15.8.2 / Tahoe 26.7.1 |
 | HP EliteBook 830 G7 (Tahoe) | [链接](https://github.com/reyaansh-mishra/HP-Elitebook-G7-830-Hackintosh) | | macOS Tahoe 实测 |
@@ -682,6 +683,7 @@
 | HP EliteBook 840 G6                             | [链接](https://github.com/mahdose/Hackintosh-HP-EliteBook-840-G6) |                                                              |                                                              |
 | HP EliteBook 840 G7                             | [链接](https://github.com/pdff/Hackintosh-HP-Elitebook840G7) [链接](https://github.com/adrianjagielak/HP-Elitebook-850-G7-Hackintosh) |                                                              |                                                              |
 | HP EliteBook 850 G5                             | [链接](https://github.com/kinoute/Hack-HP-EliteBook-850-G5)  |                                                              |                                                              |
+| HP EliteBook 850 G4 | [链接](https://github.com/Lost-Entrepreneur439/elitebook-850-g4-hackintosh) | | Ventura / OC |
 | HP Elitebook 850 G7                             | [链接](https://github.com/adrianjagielak/HP-Elitebook-850-G7-Hackintosh) |                                                              |                                                              |
 | HP EliteBook Folio 9470m                        | [链接](https://github.com/hackintosh107/Hackintosh-OpenCore-HP-9470m-1366x768) [链接](https://github.com/hackintosh107/Hackintosh-OpenCore-HP-9470m-1600x900) |                                                              |                                                              |
 | HP Elitebook 9480m                              | [链接](https://github.com/mrpapersonic/hp-eb-9480m-oc-efi)   |                                                              |                                                              |
@@ -768,7 +770,7 @@
 | HUAWEI MateBook D15 (2020) | [链接](https://github.com/1769588795/huawei-matebook-d15-hackintosh-tahoe-efi) | | i5-10210U / Comet Lake / Tahoe |
 | HUAWEI MateBook D16 | [链接](https://github.com/akiffurkan/Huawei-MateBook-D16-Hackintosh-Guide) | | i9-13900H / Raptor Lake |
 | HUAWEI MateBook D16 2024 | [链接](https://github.com/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh) | | i5-13420H / UHD 48EU / AX211 / Conexant+Intel SST 声卡 / Tahoe 26.7.1 / OC 1.0.8 / MacBookPro16,2 |
-| HUAWEI MateBook D16 2024 (MCLF-XX) | [链接](https://github.com/simplemusic-repo/Hackintosh---Matebook-D16-2024) | | i5-12450H / UHD 46A3 伪装 9A49 / NootedGreen 真 Metal / Tahoe 26.7.1（仅此版本）/ 16GB 板载 LPDDR5 |
+| HUAWEI MateBook D16 2024 (MCLF-XX) | [链接](https://github.com/simplemusic-repo/Hackintosh---Matebook-D16-2024) [链接](https://github.com/alessandroamodei90-code/Hackintosh-Tahoe-Matebook-D16-2024) | | i5-12450H / UHD 46A3 伪装 9A49 / NootedGreen 真 Metal / Tahoe 26.7.1（仅此版本）/ 16GB 板载 LPDDR5 |
 | MateStation B520 | [链接](https://github.com/Sanqing678/Huawei-MateStation-B520-Hackintosh) |  | OpenCore | i7-10700 | AMD Radeon RX 6750 |
 | 华为 Matebook X Pro 2020 | [链接](https://github.com/RepoWeaver/MateBook-X-Pro-2020-OpenCore) |                                                              |                                                              |
 | 华为 Matebook X Pro 2019 | [链接](https://github.com/laozhiang/MateBook_X_Pro_2019-Hackintosh) | [链接](https://github.com/laozhiang/MateBook_X_Pro_2019-Hackintosh) | 华为 Matebook X Pro 2019                                     |
@@ -800,6 +802,8 @@
 | Lenovo Lecoo Pro 14 2025 (N155A) | [链接](https://github.com/iicto/Lecoo-N155A-2025-AMD-Hackintosh) | | AMD Ryzen 7 H 255 / Radeon 780M / macOS Tahoe 26.6.2 / OC 1.0.8 |
 | Lenovo ThinkPad B490 | [链接](https://github.com/sardax40-debug/Lenovo-B490-Hackintosh-Sonoma-NWL) | | Sonoma / Wi-Fi 白名单移除 |
 | Lenovo IdeaPad 3 15ITL6 | [链接](https://github.com/mor3a/Lenovo-IdeaPad-3-15ITL6-Hackintosh-EFI) | | i5-1135G7 / WhateverXe 0.8.3 / ForbiddenItlwm / Tahoe 26.7.1 |
+| Lenovo 82NC | [链接](https://github.com/ayuanStear/Lenovo-82NC-Hackintosh) | | i5-11320H / Sequoia 15 / OC 1.0.8 / 16GB / PC711 NVMe |
+| Lenovo XiaoXin Pro 14 AHP9 | [链接](https://github.com/YYY887/Lenovo-Xiaoxin-Pro14-AHP9-Hackintosh) | | Ryzen 7 8745H / Radeon 780M / Tahoe 26.7.2 / OC |
 | Lenovo ThinkBook 14 G7+ IAH (21TK) | [链接](https://github.com/Fromnowon/ThinkBook-14-G7-IAH-Hackintosh) | | Ultra 9 285H / Arc 140T / 3072×1920 120Hz / Tahoe（源码栈，无预编译 EFI） |
 | Lenovo ThinkBook 14 G7+ IAH (Core Ultra 5 225H) | [链接](https://github.com/SorasakiHinaHusband/ThinkBook-14-G7-IAH-225H-Hackintosh) | | Core Ultra 5 225H / Arc 130T / 3K 120Hz / Tahoe 26.0 / OC 1.0.8（WTLIntelGfx XeGfx+XeMTLDriver，SMBIOS 已脱敏） |
 | Lenovo IdeaPad L340-15API | [链接](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI) | | Ryzen 7 3700U / Vega 10 (NootedRed) / Sonoma |
@@ -859,7 +863,7 @@
 | Thinkpad L570 | [链接](https://github.com/mati4693/thinkpad_L570_hackintosh) |  | OpenCore |
 | Thinkpad X1 | [链接](https://github.com/Eridani075/thinkpad-x1c6-hackintosh-efi) |  |  |
 | Thinkpad-t460s Sonoma | [链接](https://github.com/Asadexto/Thinkpad-t460s-hackintosh-Sonoma-EFI) |  |  |
-| Lenovo ThinkPad X280 | [链接](https://github.com/Sanqing678/Lenovo-ThinkPad-X280-Hackintosh) |  | OpenCore |
+| Lenovo ThinkPad X280 | [链接](https://github.com/Sanqing678/Lenovo-ThinkPad-X280-Hackintosh) [链接](https://github.com/91nedlawnavi/ThinkPad-X280-Hackintosh) |  | OpenCore |
 | Lenovo-ThinkBook14IML | [链接](https://github.com/Karthik-kannekanti/Lenovo-ThinkBook14IML-EFI) |  | OpenCore |
 | ThinkCentre M710q | [链接](https://github.com/Sanqing678/Lenovo-ThinkCentre-M710q-Hackintosh) |  | OpenCore |
 | ThinkPad-P53 Sequoia | [链接](https://github.com/cucu-labs/ThinkPad-P53-Hackintosh-Sequoia-EFI) |  | OpenCore |
@@ -1031,6 +1035,7 @@
 | Lenovo Yoga 9 15IMH5 | [链接](https://github.com/sunbos/Yoga-9-15IMH5-Hackintosh) | | I9-10980HK |
 | Lenovo Z410                        | [链接](https://github.com/chencaidy/Hackintosh-OC-Lenovo-Z410) |                                                              |                                                              |
 | ThinkPad T470 | [链接](https://github.com/ShimotsukiMerin/T470-Hackintosh) |  | OpenCore |
+| ThinkPad T470s | [链接](https://github.com/Alexljz789/Thinkpad-T470s-Ventura-EFI) | | Ventura / OC / Sunrise Point |
 | Lenovo Legion 5 Pro 2025 | [链接](https://github.com/KSLengYu/Legion5Pro-2025-Hackintosh) |  | Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3（实验） |
 | Lenovo Yoga Slim 6 14IRH8 | [链接](https://github.com/palermostest25/lenovo-yoga-slim-6-14irh8-hackintosh) |  | i7-13700H / Iris Xe (WhateverXe) / OLED / Tahoe 26.7.2 |
 
@@ -1158,6 +1163,7 @@
 | ASUS TUF Gaming A15 FA507UU | [链接](https://github.com/Winston-zzx/ASUS-FA507UU-Tahoe-EFI) | | Ryzen 7 8845H + RTX 4050 / Tahoe |
 | ASUS FX608JMR | [链接](https://github.com/z1537076810-akks/efi-publish) [链接](https://github.com/czx666d/ASUS-FX608JMR-Hackintosh-Multiboot) | | Hackintosh OpenCore EFI，RTX 5060 Metal / RTL8852CE / Sequoia |
 | MECHREVO 无界14 2023（R7-7735H / 680M） | [链接](https://github.com/zhengyun21/MECHREVO-WUJIE-14-2023-R7-7735H-Hackintosh-OpenCore) | | Radeon 680M / AX210 / Sequoia |
+| MECHREVO 无界14 Lunar Lake | [链接](https://github.com/EndStarry/Mechrevo-Wujie14-LunarLake-Hackintosh) | | Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3 / AWDL 08 / OC |
 | Lenovo Rescuer R720 / Y520 | [链接](https://github.com/happylzyy/Hackintosh-Lenovo-R720) | | OpenCore EFI |
 | HUAWEI MateBook 13 (2020) | [链接](https://github.com/yal3ay/MateBook13-2020-Hackintosh) | | i5-10210U / UHD 620 / Sequoia |
 | 三星 Samsung NP300E4C           |                                                              |          |      |
@@ -1346,6 +1352,7 @@
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
 | Dell G15 5530 | [rodgod-rr](https://github.com/rodgod-rr/Dell-G15-5530-Hackintosh) | RTX 4050 | i5-13450HX / Tahoe |
 | Dell G15 5511 | [Wetgoto](https://github.com/Wetgoto/Dell-G15-5511-macOS-15-EFI) | RTX 3060 | i7-11800H / Sequoia |
+| Lenovo 3785 (i7-14650HX) | [链接](https://github.com/s17765152890-gif/Hackintosh-2-i7-14650HX-RTX4070TiSUPER) | RTX 4070 Ti SUPER | i7-14650HX / RTX 4070 Ti SUPER / Tahoe 26.7.3 / OC 1.0.9 / AX201 |
 | HP Victus 15 fa2xxx | [utsabzz](https://github.com/utsabzz/HP-Victus-15-EFI-Sequoia) | RTX 4050 | Muxless / Sequoia |
 | HP Victus 15 fa0xxx | [TrDiTu](https://github.com/TrDiTu/Hackintosh-victus-15-fa0xxx-i7-12650H) | RTX 3050 Ti | i7-12650H / Tahoe |
 | ASUS TUF A14 | [LiamZhaofor](https://github.com/LiamZhaofor/asus-tuf-a14-fa401uu-hackintosh) [链接](https://github.com/tianang051-art/ASUS-FA401UU-Tahoe-EFI) | RTX 4050 | Ryzen 7 8845H / Sequoia + Tahoe 26.7.3（睡眠不可用 / 780M 未驱动） |
@@ -1840,7 +1847,7 @@
 | Lenovo Thinkcentre M910x                   | [链接](https://github.com/ylen0l/Hackintosh-Lenovo-Thinkcentre-M910x-OpenCore-Efi) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | Lenovo ThinkCentre M920X | [链接](https://github.com/immwind/m920x-efi) [链接](https://github.com/asablue65/Lenovo-M920X-Tiny) | | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | Lenovo ThinkCentre M900 SFF | [链接](https://github.com/caturskitkat/M900SFF-Hackintosh-OpenCore) | | Kaby Lake iGPU 伪装 (iMac18,1) / Tahoe 26.7.3 / OC 1.0.9 / AX210 |
-| Lenovo ThinkStation P320 Tiny              | [链接](https://github.com/chencaidy/Hackintosh-OC-Lenovo-P320-Tiny) |                                                              |                                                              |
+| Lenovo ThinkStation P320 Tiny              | [链接](https://github.com/chencaidy/Hackintosh-OC-Lenovo-P320-Tiny) [链接](https://github.com/jonnnnnny/P320-QQLT-EFI) |                                                              |                                                              |
 | Lenovo ThinkStation P340 Tiny | [链接](https://github.com/juebanlin/P340_Tiny_Opencore_EFI) | | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | Lenovo Thinkcentre M920q                   | [链接](https://github.com/yuppiesnotzhuhao/Lenovo_M920Q_Hackintosh_Bigsur_OC) |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
 | Lenovo Thinkpad P1 <br />MobileWorkStation | [链接](https://github.com/p455555555/Thinkpad-P1-EFI)        |                                                              | 网卡推荐：[BCM94360Z4](https://hackintosher.taobao.com) |
@@ -1975,6 +1982,7 @@
 | 机型名称                         | 发布地址                                                     | 教程地址                                                     | 备注             |
 | -------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------- |
 | ACER Veriton D430                | [链接](https://github.com/SummerEmber/ACER-Veriton-D430)     |                                                              |                  |
+| Acer Aspire TC-780 | [链接](https://github.com/Lost-Entrepreneur439/aspire-tc-780-hackintosh) | | Ventura / OC |
 | Sony PS5 (Zen 2 SoC) | [链接](https://github.com/Forte500/PS5-Hackintosh) | | OpenCore + 原生 kext（Metal/WiFi/BT/Ethernet） |
 | 七彩虹 CVN B450M GAMING + 3500X + RTX 2080 Ti | [链接](https://github.com/sjqwert/cvn-b450m-hackintosh) | | NullMoth + SimpleHDA / Tahoe 26.7.2 |
 | QNCT 台式机 | [链接](https://github.com/shubolab/qnct-tahoe-hackintosh) | | macOS 26 Tahoe EFI |
@@ -2465,6 +2473,16 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | IrisXeMetal-Driver-macOS | [zep245](https://github.com/zep245/IrisXeMetal-Driver-macOS) | Tiger Lake Iris Xe（8086:9a49）从零实现的 macOS 核显驱动（Metal 加速 + 显示合成），macOS 15/16 |
 | sidecar-fit-macos | [Game-5040](https://github.com/Game-5040/sidecar-fit-macos) | macOS 26 Tahoe + NullMoth 下 Sidecar 虚拟显示器 HiDPI 布局守护（全屏/Sidebar/Touch Bar 自动恢复） |
 | Hackintosh Audio Guide | [kaoskinkae](https://github.com/kaoskinkae/Hackintosh-Audio-Guide) | macOS Tahoe 12 月 Intel HDA 五种音频方案横向评测与安装指南 |
+| XeGfx-intel-drivers | [rodgod-rr](https://github.com/rodgod-rr/XeGfx-intel-drivers) | Linux i915 驱动运行在 macOS 内核，替代 WhateverXe，Metal 经 Mesa Vulkan (ANV) |
+| Ice-Lake-Audio | [ItzKazuki](https://github.com/ItzKazuki/Ice-Lake-Audio) | Infinix INBOOK X2 (Ice Lake-LP) SOF 音频驱动：扬声器 + 3.5mm 耳机 / ES8336 codec |
+| IntelBTIdle | [brkbrlz16](https://github.com/brkbrlz16/IntelBTIdle) | Intel USB 蓝牙 idle suspend Lilu 插件（macOS Monterey–Tahoe），可同时挂起 USB 摄像头 |
+| HuaweiSMC | [brkbrlz16](https://github.com/brkbrlz16/HuaweiSMC) | 华为 MateBook 16 (Ryzen 7 5800H) 硬件功能 kext：热键 / Fn / 风扇传感器 / 充电控制 / 电源键 |
+| QCA9377-Monterey | [sahilyadav3616](https://github.com/sahilyadav3616/QCA9377-Monterey) | Qualcomm Atheros QCA9377 Wi-Fi + 蓝牙 macOS Monterey 12 实验套件 |
+| UniXNU-latitude-7455 | [haol666](https://github.com/haol666/UniXNU-latitude-7455) | Dell Latitude 7455 上 Snapdragon X Elite 原生 macOS 27.3 (arm64e) bring-up |
+| ocvalidate-action | [brokeyourbike](https://github.com/brokeyourbike/ocvalidate-action) | GitHub Action：自动运行 ocvalidate 校验 OpenCore config.plist |
+| OpCore-XHUB-Studio | [yankuro025](https://github.com/yankuro025/OpCore-XHUB-Studio) | Python 跨平台 config.plist 编辑器 + EFI 构建器（macOS / Windows / Linux） |
+| Macdows-Switcher | [ShirokoTvT](https://github.com/ShirokoTvT/Macdows-Switcher) | Windows 托盘 + macOS 菜单栏双端启动目标选择器（OpenCore 双系统） |
+| ForbiddenItlwm-AC8260 | [xSiwy](https://github.com/xSiwy/ForbiddenItlwm-AC8260) | Intel Dual Band Wireless-AC 8260 AWDL 双向 + Wi-Fi 2.4/5 GHz（hal_iwm） |
 
 #### 选购建议
 

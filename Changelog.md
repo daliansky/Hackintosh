@@ -1,5 +1,34 @@
 ## 更新日志：
 
+- 2026年 12月 17日
+   - 新增机型（笔记本）：
+     - ThinkPad X280（91nedlawnavi / i5-8350U / UHD 620 / OC，追加至原行）
+     - MECHREVO 无界14 Lunar Lake（EndStarry / Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3 / AWDL 08 / OC）
+     - Lenovo XiaoXin Pro 14 AHP9（YYY887 / Ryzen 7 8745H / Radeon 780M / Tahoe 26.7.2 / OC）
+     - Acer Swift 3 SF314-56（mahmutburaktansu / Sequoia 15.8.1 / OC 1.0.8 / MacBookPro15,2）
+     - Lenovo 3785 NVIDIA（s17765152890-gif / i7-14650HX / RTX 4070 Ti SUPER / Tahoe 26.7.3 / OC 1.0.9 / AX201）
+     - ThinkPad T470s（Alexljz789 / Ventura / OC / Sunrise Point）
+     - HP EliteBook 850 G4（Lost-Entrepreneur439 / Ventura / OC）
+     - HP 15s-du1040tx（Nguyen12345tt / OC / macOS）
+     - Lenovo 82NC（ayuanStear / i5-11320H / Sequoia 15 / OC 1.0.8 / 16GB / PC711 NVMe）
+   - 补充链接：
+     - ThinkPad X280（91nedlawnavi，追加至原行）
+     - MateBook D16 2024 MCLF-XX（alessandroamodei90-code / i5-12450H / Tahoe 26.7.3，追加至原行）
+     - ThinkStation P320 Tiny（jonnnnnny / QQLT 黑苹果 EFI / Sequoia 15，追加至原行）
+   - 新增台式机：
+     - Acer Aspire TC-780（Lost-Entrepreneur439 / Ventura / OC）
+   - 新增驱动 & 工具：
+     - XeGfx-intel-drivers（rodgod-rr / Linux i915 驱动运行在 macOS 内核，替代 WhateverXe，Metal 经 Mesa Vulkan ANV）
+     - Ice-Lake-Audio（ItzKazuki / Infinix INBOOK X2 Ice Lake-LP SOF 音频驱动：扬声器 + 3.5mm 耳机 / ES8336 codec）
+     - IntelBTIdle（brkbrlz16 / Intel USB 蓝牙 idle suspend Lilu 插件，macOS Monterey–Tahoe，可挂起 USB 摄像头）
+     - HuaweiSMC（brkbrlz16 / 华为 MateBook 16 Ryzen 7 5800H 硬件功能 kext：热键 / Fn / 风扇传感器 / 充电控制 / 电源键）
+     - QCA9377-Monterey（sahilyadav3616 / Qualcomm Atheros QCA9377 Wi-Fi + 蓝牙 macOS Monterey 12 实验套件）
+     - UniXNU-latitude-7455（haol666 / Dell Latitude 7455 上 Snapdragon X Elite 原生 macOS 27.3 arm64e bring-up）
+     - ocvalidate-action（brokeyourbike / GitHub Action：自动运行 ocvalidate 校验 OpenCore config.plist）
+     - OpCore-XHUB-Studio（yankuro025 / Python 跨平台 config.plist 编辑器 + EFI 构建器，macOS / Windows / Linux）
+     - Macdows-Switcher（ShirokoTvT / Windows 托盘 + macOS 菜单栏双端启动目标选择器，OpenCore 双系统）
+     - ForbiddenItlwm-AC8260（xSiwy / Intel Dual Band Wireless-AC 8260 AWDL 双向 + Wi-Fi 2.4/5 GHz，hal_iwm）
+
 - 2026年 12月 16日
    - 新增机型（笔记本）：
      - 机械革命翼龙 15 Pro（edge07cjy-svg / Ryzen 7 8845H / RTX 4060 Laptop 独显直连 / Tahoe 26.7.3 / SMBIOS 已脱敏）
