@@ -17,6 +17,7 @@
      - ThinkStation P320 Tiny（jonnnnnny / QQLT 黑苹果 EFI / Sequoia 15，追加至原行）
    - 新增台式机：
      - Acer Aspire TC-780（Lost-Entrepreneur439 / Ventura / OC）
+     - ASUS TUF GAMING Z890-PLUS WIFI（daliansky / Core Ultra 7 265K / RTX 3060 NullMoth 3.4.1 / 原生 TB4 Z890USB4 / Sequoia 15.8.1 / MacPro7,1）
    - 新增驱动 & 工具：
      - XeGfx-intel-drivers（rodgod-rr / Linux i915 驱动运行在 macOS 内核，替代 WhateverXe，Metal 经 Mesa Vulkan ANV）
      - Ice-Lake-Audio（ItzKazuki / Infinix INBOOK X2 Ice Lake-LP SOF 音频驱动：扬声器 + 3.5mm 耳机 / ES8336 codec）
@@ -28,6 +29,7 @@
      - OpCore-XHUB-Studio（yankuro025 / Python 跨平台 config.plist 编辑器 + EFI 构建器，macOS / Windows / Linux）
      - Macdows-Switcher（ShirokoTvT / Windows 托盘 + macOS 菜单栏双端启动目标选择器，OpenCore 双系统）
      - ForbiddenItlwm-AC8260（xSiwy / Intel Dual Band Wireless-AC 8260 AWDL 双向 + Wi-Fi 2.4/5 GHz，hal_iwm）
+     - Z890USB4（daliansky / Z890 Arrow Lake-S 原生 Thunderbolt 4 / USB4 kext：40 Gb/s 双通道、PCIe 隧道、System Information 原生识别）
 
 - 2026年 12月 16日
    - 新增机型（笔记本）：

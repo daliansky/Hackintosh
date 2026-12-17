@@ -14,8 +14,8 @@
 
 - 新增机型（笔记本）：ThinkPad X280（补链 91nedlawnavi）、MECHREVO 无界14 Lunar Lake（Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3）、Lenovo XiaoXin Pro 14 AHP9（Ryzen 7 8745H / 780M / Tahoe 26.7.2）、Acer Swift 3 SF314-56（Sequoia 15.8.1）、Lenovo 3785 NVIDIA（i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3）、ThinkPad T470s（Ventura）、HP EliteBook 850 G4（Ventura）、HP 15s-du1040tx、Lenovo 82NC（i5-11320H / Sequoia 15）
 - 补充链接：ThinkPad X280（91nedlawnavi，追加至原行）、MateBook D16 2024 MCLF-XX（alessandroamodei90-code / Tahoe 26.7.3，追加至原行）、ThinkStation P320 Tiny（jonnnnnny / QQLT 黑苹果 EFI，追加至原行）
-- 新增台式机：Acer Aspire TC-780（Ventura）
-- 新增驱动 & 工具：XeGfx-intel-drivers（Linux i915 内核驱动替代 WhateverXe）、Ice-Lake-Audio（Infinix INBOOK X2 SOF 音频）、IntelBTIdle（Intel USB 蓝牙 idle suspend）、HuaweiSMC（华为 MateBook 16 AMD 硬件功能）、QCA9377-Monterey（Qualcomm Wi-Fi Monterey）、UniXNU-latitude-7455（Snapdragon X Elite macOS 27.3 arm64e）、ocvalidate-action（OCValidate GitHub Action）、OpCore-XHUB-Studio（config.plist 编辑器）、Macdows-Switcher（双系统启动选择器）、ForbiddenItlwm-AC8260（Intel AC 8260 AWDL）
+- 新增台式机：Acer Aspire TC-780（Ventura）、ASUS TUF GAMING Z890-PLUS WIFI（Core Ultra 7 265K / RTX 3060 NullMoth 3.4.1 / 原生 TB4 Z890USB4 / Sequoia 15.8.1 / MacPro7,1）
+- 新增驱动 & 工具：XeGfx-intel-drivers（Linux i915 内核驱动替代 WhateverXe）、Ice-Lake-Audio（Infinix INBOOK X2 SOF 音频）、IntelBTIdle（Intel USB 蓝牙 idle suspend）、HuaweiSMC（华为 MateBook 16 AMD 硬件功能）、QCA9377-Monterey（Qualcomm Wi-Fi Monterey）、UniXNU-latitude-7455（Snapdragon X Elite macOS 27.3 arm64e）、ocvalidate-action（OCValidate GitHub Action）、OpCore-XHUB-Studio（config.plist 编辑器）、Macdows-Switcher（双系统启动选择器）、ForbiddenItlwm-AC8260（Intel AC 8260 AWDL）、Z890USB4（Z890 原生 Thunderbolt 4 / USB4 kext）
 - 以下为 12月16日 更新
 - 新增机型（笔记本）：机械革命翼龙 15 Pro（Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3）、Lenovo 83DG（i7-14700HX + RTX 4060 / Sequoia 15）、Dell Inspiron 14 7472（UHD 620 / Tahoe）
 - 补充链接：Beelink SER5 MAX（passenger-9dev / 6800H / 680M / Sequoia 15.8.4，追加至原行）、HP EliteDesk 800 G3 Mini（MkaliezZ / i5-6500T / Sequoia 15.8.3，追加至原行）
@@ -1621,6 +1621,7 @@
 | ASUS ProArt Z790 CREATOR WIFI | [链接](https://github.com/cuihairu/ProArt-Z790-CREATOR-WIFI-RX6950XT-i914900K-Hackintosh) | | i9-14900k + RX6950XT <br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | ASUS Z890 MAX GAMING WIFI7 | [链接](https://github.com/rodgomesc/hackintosh-z890-gaming-x-wifi7) | |  |
 | Asus PRIME Z890M-PLUS WIFI | [链接](https://github.com/WT2072861996/EFI-ASUS-PRIME-Z890M-PLUS-WIFI-CORE-ULTRA-7-265K-open-core1.04) | |  |
+| ASUS TUF GAMING Z890-PLUS WIFI | [链接](https://github.com/daliansky/ASUS-TUF-GAMING-Z890-PLUS-WIFI-Hackintosh) | | Core Ultra 7 265K / RTX 3060 (NullMoth 3.4.1) / 原生 TB4 (Z890USB4) / Sequoia 15.8.1 / MacPro7,1 |
 | ASUS PRIME Z890-P | [链接](https://github.com/serhiicherepanov/ASUS-PRIME-Z890-P-OPENCORE-EFI) | |  |
 | Asus ROG Strix Z890-A Gaming WiFi S | [链接](https://github.com/alucard-dracula/hackintosh-intel-u7-265k-ASUS-ROG-STRIX-Z890-A-GAMING-WIFI-S) | |  |
 | Asus X299 PRIME DELUXE II      | [链接](https://github.com/yifan-gu/hackintosh)               |          | i9 7980XE + Radeon VII<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
@@ -2483,6 +2484,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | OpCore-XHUB-Studio | [yankuro025](https://github.com/yankuro025/OpCore-XHUB-Studio) | Python 跨平台 config.plist 编辑器 + EFI 构建器（macOS / Windows / Linux） |
 | Macdows-Switcher | [ShirokoTvT](https://github.com/ShirokoTvT/Macdows-Switcher) | Windows 托盘 + macOS 菜单栏双端启动目标选择器（OpenCore 双系统） |
 | ForbiddenItlwm-AC8260 | [xSiwy](https://github.com/xSiwy/ForbiddenItlwm-AC8260) | Intel Dual Band Wireless-AC 8260 AWDL 双向 + Wi-Fi 2.4/5 GHz（hal_iwm） |
+| Z890USB4 | [daliansky](https://github.com/daliansky/ASUS-TUF-GAMING-Z890-PLUS-WIFI-Hackintosh) | Z890 Arrow Lake-S 原生 Thunderbolt 4 / USB4 kext：40 Gb/s 双通道、PCIe 隧道、System Information 原生识别（SPThunderboltDataType） |
 
 #### 选购建议
 

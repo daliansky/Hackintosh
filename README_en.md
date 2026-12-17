@@ -14,8 +14,8 @@ Last updated: December 17, 2026
 
 - New laptop models: ThinkPad X280 (added link 91nedlawnavi), MECHREVO Wujie 14 Lunar Lake (Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3), Lenovo XiaoXin Pro 14 AHP9 (Ryzen 7 8745H / 780M / Tahoe 26.7.2), Acer Swift 3 SF314-56 (Sequoia 15.8.1), Lenovo 3785 NVIDIA (i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3), ThinkPad T470s (Ventura), HP EliteBook 850 G4 (Ventura), HP 15s-du1040tx, Lenovo 82NC (i5-11320H / Sequoia 15)
 - Added links: ThinkPad X280 (91nedlawnavi, appended to the original row), MateBook D16 2024 MCLF-XX (alessandroamodei90-code / Tahoe 26.7.3, appended to the original row), ThinkStation P320 Tiny (jonnnnnny / QQLT Hackintosh EFI, appended to the original row)
-- New desktop: Acer Aspire TC-780 (Ventura)
-- New drivers & tools: XeGfx-intel-drivers (Linux i915 kernel driver replacing WhateverXe), Ice-Lake-Audio (Infinix INBOOK X2 SOF audio), IntelBTIdle (Intel USB BT idle suspend), HuaweiSMC (Huawei MateBook 16 AMD hardware features), QCA9377-Monterey (Qualcomm Wi-Fi Monterey), UniXNU-latitude-7455 (Snapdragon X Elite macOS 27.3 arm64e), ocvalidate-action (OCValidate GitHub Action), OpCore-XHUB-Studio (config.plist editor), Macdows-Switcher (dual-boot boot target switcher), ForbiddenItlwm-AC8260 (Intel AC 8260 AWDL)
+- New desktop: Acer Aspire TC-780 (Ventura), ASUS TUF GAMING Z890-PLUS WIFI (Core Ultra 7 265K / RTX 3060 NullMoth 3.4.1 / native TB4 Z890USB4 / Sequoia 15.8.1 / MacPro7,1)
+- New drivers & tools: XeGfx-intel-drivers (Linux i915 kernel driver replacing WhateverXe), Ice-Lake-Audio (Infinix INBOOK X2 SOF audio), IntelBTIdle (Intel USB BT idle suspend), HuaweiSMC (Huawei MateBook 16 AMD hardware features), QCA9377-Monterey (Qualcomm Wi-Fi Monterey), UniXNU-latitude-7455 (Snapdragon X Elite macOS 27.3 arm64e), ocvalidate-action (OCValidate GitHub Action), OpCore-XHUB-Studio (config.plist editor), Macdows-Switcher (dual-boot boot target switcher), ForbiddenItlwm-AC8260 (Intel AC 8260 AWDL), Z890USB4 (Z890 native Thunderbolt 4 / USB4 kext)
 - December 16 update
 - New laptop models: MECHREVO Yilong 15 Pro (Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3), Lenovo 83DG (i7-14700HX + RTX 4060 / Sequoia 15), Dell Inspiron 14 7472 (UHD 620 / Tahoe)
 - Added links: Beelink SER5 MAX (passenger-9dev / 6800H / 680M / Sequoia 15.8.4, appended to the original row), HP EliteDesk 800 G3 Mini (MkaliezZ / i5-6500T / Sequoia 15.8.3, appended to the original row)
@@ -1621,6 +1621,7 @@ Laptops
 | ASUS ProArt Z790 CREATOR WIFI | [Link](https://github.com/cuihairu/ProArt-Z790-CREATOR-WIFI-RX6950XT-i914900K-Hackintosh) | | i9-14900k + RX6950XT <br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | ASUS Z890 MAX GAMING WIFI7 | [Link](https://github.com/rodgomesc/hackintosh-z890-gaming-x-wifi7) | |  |
 | Asus PRIME Z890M-PLUS WIFI | [Link](https://github.com/WT2072861996/EFI-ASUS-PRIME-Z890M-PLUS-WIFI-CORE-ULTRA-7-265K-open-core1.04) | |  |
+| ASUS TUF GAMING Z890-PLUS WIFI | [Link](https://github.com/daliansky/ASUS-TUF-GAMING-Z890-PLUS-WIFI-Hackintosh) | | Core Ultra 7 265K / RTX 3060 (NullMoth 3.4.1) / native TB4 (Z890USB4) / Sequoia 15.8.1 / MacPro7,1 |
 | ASUS PRIME Z890-P | [Link](https://github.com/serhiicherepanov/ASUS-PRIME-Z890-P-OPENCORE-EFI) | |  |
 | Asus ROG Strix Z890-A Gaming WiFi S | [Link](https://github.com/alucard-dracula/hackintosh-intel-u7-265k-ASUS-ROG-STRIX-Z890-A-GAMING-WIFI-S) | |  |
 | Asus X299 PRIME DELUXE II      | [Link](https://github.com/yifan-gu/hackintosh)               |          | i9 7980XE + Radeon VII<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
@@ -2483,6 +2484,7 @@ Reference projects:
 | OpCore-XHUB-Studio | [yankuro025](https://github.com/yankuro025/OpCore-XHUB-Studio) | Python cross-platform config.plist editor + EFI builder (macOS / Windows / Linux) |
 | Macdows-Switcher | [ShirokoTvT](https://github.com/ShirokoTvT/Macdows-Switcher) | Windows tray + macOS menu bar dual-end boot target selector (OpenCore dual-boot) |
 | ForbiddenItlwm-AC8260 | [xSiwy](https://github.com/xSiwy/ForbiddenItlwm-AC8260) | Intel Dual Band Wireless-AC 8260 AWDL bidirectional + Wi-Fi 2.4/5 GHz (hal_iwm) |
+| Z890USB4 | [daliansky](https://github.com/daliansky/ASUS-TUF-GAMING-Z890-PLUS-WIFI-Hackintosh) | Z890 Arrow Lake-S native Thunderbolt 4 / USB4 kext: 40 Gb/s dual-lane, PCIe tunneling, native System Information reporting (SPThunderboltDataType) |
 
 #### Buying advice
 
