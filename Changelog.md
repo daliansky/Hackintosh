@@ -1,5 +1,35 @@
 ## 更新日志：
 
+- 2026年 12月 18日
+   - 新增机型（笔记本）：
+     - Acer Aspire E5-523（Lost-Entrepreneur439 / Ventura 13 / OC / MacBookPro14,1）
+     - Dell Precision 5520（GUNNERSx / OC 1.0.8 / Win+macOS+Ubuntu 三系统 / MacBookPro16,4）
+     - HP EliteBook x360 1040 G7（Starford06 / Sonoma 14.8.9 / AX201 / AirDrop+Continuity / OC 1.0.8）
+     - ThinkPad T14s Gen 6（jiachao2020 / 骁龙 X1E-78-100 / macOS 27 arm64e 原生适配，基于 sqlsec/Snapdragon-Hackintosh 增量迁移）
+     - ThinkPad T14 Gen3（kiki59665 / i5-1250P / Iris Xe WhateverXe / Tahoe 26.7.3 / OC 1.0.8 / MacBookPro16,2）
+     - Lenovo IdeaPad Slim 5 14AKP10（farhnkrnapratma / Ryzen AI 5 330 Zen 5 / Tahoe 26 安装笔记与脚本）
+     - Lenovo Legion R9000P 2025 ADR10（keqiangxiao520 / Ryzen 9 8945HX / RTX 5060 / RTL8922AE / Tahoe 无线修复记录）
+     - 机械革命 旷世 X（encoXJH / i7-14650HX / RTX 5060 需 1401 驱动 / AX201 / Tahoe 26.7.1）
+     - 机械革命 耀世 16Ultra（hantong1 / Core Ultra 7 255HX / RTX 5060 需 1401 驱动 / Tahoe 26.7.3 / OC 1.0.9 / MacBookPro16,2）
+     - 机械革命 蛟龙 15 Pro（QAQxiaoyu14 / Ryzen 7 7435H / RTX 4060 / MT7922 / Sequoia 15.8.4 实机历程记录，不发布完整 EFI）
+   - 补充链接：
+     - HP ProBook 450 G5（skippydream / i7-8550U / Sequoia 15.8.4 / OC 1.0.8 / MacBookPro15,2，追加至原行）
+     - HP EliteBook 840 G7（RumiDaNeko / i7-10510U / AX201 / Tahoe 26.7.4 / OC 1.0.8 / S0ix 深睡，追加至原行）
+     - ThinkPad L490（Budhycc / i5-8265U / Sequoia / OC 1.0.8，追加至原行）
+     - ThinkPad T530（5T33Z0 / OC 1.0.9 / macOS 10.13–26.x，追加至原行）
+     - Lenovo LOQ 15IAX9（peter14l / 15IRX9+15IAX9 (83GS) 就绪 EFI，追加至原行）
+     - Google Pixelbook Go（o2606063-cyber / i5-8200Y / macOS 12 Monterey 保姆级教程 + coreboot 固件，追加至原行）
+   - 新增台式机：
+     - Dell OptiPlex 7090 Micro（hazur84 / i3-10305 / UHD 630 / Ventura 13.7.8 / OC 1.0.8）
+     - Gigabyte H81M-S2PV（blu5krins / Tahoe 26.3 / OC 1.0.5 / Win10 Pro 双系统 / FileVault preboot 修复）
+   - 新增驱动 & 工具：
+     - OpenUSB4（yuanshuai2017 / Intel 核显原生 USB4/TB4 SW CM kext，Tiger Lake – Core Ultra Series 2/3，H3C MegaBook 14 Lunar Lake 实测 Tahoe 26.7.3）
+     - VCPHWUnlock（GaryOAO / Lilu 插件：无 T2 MacPro7,1 / iMacPro1,1 + AMD Navi 解锁本地 HEVC 硬件编码，Sidecar / AirPlay）
+     - OpenCore_NO_ACPI_Build（wjz304 / OpenCore Mod 自动构建，★107）
+     - MHelper（FranciumOS-org / GHelper macOS 版：ASUS 笔记本性能模式 / 风扇 / 电池限充 / RGB 背光）
+     - TheHackintosher（akom1976 / 原生 macOS 诊断 App，Intel/AMD 七模块硬件扫描 + 修复建议）
+     - oneclickmac（nathanaellbc / Windows 端一键安装 macOS：硬件检查 / 下载系统 / 写 OpenCore U 盘）
+     - Nullmoth-Liberator-Manual-Install（Litemint09 / NullMoth Golden Gate 手动安装脚本）
 - 2026年 12月 17日
    - 新增机型（笔记本）：
      - ThinkPad X280（91nedlawnavi / i5-8350U / UHD 620 / OC，追加至原行）

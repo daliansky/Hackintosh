@@ -10,22 +10,17 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 17, 2026
+Last updated: December 18, 2026
 
-- New laptop models: ThinkPad X280 (added link 91nedlawnavi), MECHREVO Wujie 14 Lunar Lake (Core Ultra 7 256V / Arc 140V / Tahoe 26.7.3), Lenovo XiaoXin Pro 14 AHP9 (Ryzen 7 8745H / 780M / Tahoe 26.7.2), Acer Swift 3 SF314-56 (Sequoia 15.8.1), Lenovo 3785 NVIDIA (i7-14650HX + RTX 4070 Ti SUPER / Tahoe 26.7.3), ThinkPad T470s (Ventura), HP EliteBook 850 G4 (Ventura), HP 15s-du1040tx, Lenovo 82NC (i5-11320H / Sequoia 15)
-- Added links: ThinkPad X280 (91nedlawnavi, appended to the original row), MateBook D16 2024 MCLF-XX (alessandroamodei90-code / Tahoe 26.7.3, appended to the original row), ThinkStation P320 Tiny (jonnnnnny / QQLT Hackintosh EFI, appended to the original row)
-- New desktop: Acer Aspire TC-780 (Ventura), ASUS TUF GAMING Z890-PLUS WIFI (Core Ultra 7 265K / RTX 3060 NullMoth 3.4.1 / native TB4 Z890USB4 / Sequoia 15.8.1 / MacPro7,1)
-- New drivers & tools: XeGfx-intel-drivers (Linux i915 kernel driver replacing WhateverXe), Ice-Lake-Audio (Infinix INBOOK X2 SOF audio), IntelBTIdle (Intel USB BT idle suspend), HuaweiSMC (Huawei MateBook 16 AMD hardware features), QCA9377-Monterey (Qualcomm Wi-Fi Monterey), UniXNU-latitude-7455 (Snapdragon X Elite macOS 27.3 arm64e), ocvalidate-action (OCValidate GitHub Action), OpCore-XHUB-Studio (config.plist editor), Macdows-Switcher (dual-boot boot target switcher), ForbiddenItlwm-AC8260 (Intel AC 8260 AWDL), Z890USB4 (Z890 native Thunderbolt 4 / USB4 kext)
-- December 16 update
+- New laptop models: Acer Aspire E5-523 (Ventura / OC), Dell Precision 5520 (OC 1.0.8 / triple boot), HP EliteBook x360 1040 G7 (Sonoma 14.8.9 / AX201), ThinkPad T14s Gen 6 (Snapdragon X1E-78-100 / macOS 27 arm64e), ThinkPad T14 Gen3 (i5-1250P / Iris Xe / Tahoe 26.7.3), Lenovo IdeaPad Slim 5 14AKP10 (Ryzen AI 5 330 / Tahoe 26), Lenovo Legion R9000P 2025 (Ryzen 9 8945HX / RTX 5060 / Tahoe), Mechrevo Kuangshi X (i7-14650HX / RTX 5060 / Tahoe 26.7.1), Mechrevo Yaoshi 16Ultra (Core Ultra 7 255HX / RTX 5060 / Tahoe 26.7.3), Mechrevo Jiaolong 15 Pro (Ryzen 7 7435H / RTX 4060 / Sequoia 15.8.4)
+- Additional links: HP ProBook 450 G5 (skippydream / i7-8550U / Sequoia 15.8.4, appended to existing row), HP EliteBook 840 G7 (RumiDaNeko / i7-10510U / AX201 / Tahoe 26.7.4, appended to existing row), ThinkPad L490 (Budhycc / i5-8265U / Sequoia, appended to existing row), ThinkPad T530 (5T33Z0 / OC 1.0.9 / macOS 10.13–26.x, appended to existing row), Lenovo LOQ 15IAX9 (peter14l / 15IRX9+15IAX9, appended to existing row), Google Pixelbook Go (o2606063-cyber / i5-8200Y / macOS 12 Monterey step-by-step guide, appended to existing row)
+- New desktops: Dell OptiPlex 7090 Micro (i3-10305 / UHD 630 / Ventura 13.7.8 / OC 1.0.8), Gigabyte H81M-S2PV (Tahoe 26.3 / OC 1.0.5 / dual boot)
+- New drivers & tools: OpenUSB4 (native Intel iGPU USB4/TB4 driver), VCPHWUnlock (AMD Navi HEVC hardware encoding unlock), OpenCore_NO_ACPI_Build (OpenCore Mod auto build), MHelper (GHelper for macOS on ASUS laptops), TheHackintosher (native diagnostics tool), oneclickmac (one-click macOS installer on Windows), Nullmoth-Liberator-Manual-Install (NullMoth manual install script)
+- December 17 update
 - New laptop models: MECHREVO Yilong 15 Pro (Ryzen 7 8845H + RTX 4060 / Tahoe 26.7.3), Lenovo 83DG (i7-14700HX + RTX 4060 / Sequoia 15), Dell Inspiron 14 7472 (UHD 620 / Tahoe)
 - Added links: Beelink SER5 MAX (passenger-9dev / 6800H / 680M / Sequoia 15.8.4, appended to the original row), HP EliteDesk 800 G3 Mini (MkaliezZ / i5-6500T / Sequoia 15.8.3, appended to the original row)
 - New desktop: Dell OptiPlex 3000 (i5-12500 / UHD 770 / Sequoia 15.8.3 / Metal / HDMI 1080p60)
 - New drivers & tools: STAY-hackintosh (Windows EFI builder), RTL8192EEAirport (Realtek wired NIC kext), MT7927/MT6639 drivers (Wi-Fi 7 + Bluetooth), USBPortMapper (USB port mapping), ryzenpm (AMD performance mode CLI)
-- December 15 update
-- New laptop models: Dell Inspiron 15 7580 (i5-8265U/MX150 disabled/Sonoma–Sequoia), Lenovo IdeaPad 320-14 IKB (i7-7567U/HD620/Ventura dual-boot), ThinkBook 14 G7+ IAH 225H (Arc 130T/Tahoe 26.0), HP Zhan 66 Pro 14 G5 (i5-1240P/Iris Xe 96EU/Tahoe 26.7.3), HP 14s-dq5xxx (i3-1215U/Sonoma 14.8.9), ASUS VivoBook Max X441U (i3-6006U/HD520)
-- Added link: Dell Inspiron 7580 (appstor678 / Whiskey Lake i5-8265U / Sonoma–Sequoia, appended to the original row)
-- New desktop: ASUS PRIME H610M-A + i5-12600KF + RX 6800 XT (Navi 21) / Tahoe 26.7.3
-- New drivers & tools: IrisXeMetal-Driver-macOS (TGL Iris Xe from scratch), sidecar-fit-macos (Tahoe Sidecar HiDPI daemon), Hackintosh Audio Guide (kaoskinkae side-by-side comparison)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
 
@@ -166,6 +161,7 @@ Laptops
 | Acer Swift 3 52G            | [Link](https://github.com/geekcjj/Clover-Acer-Swift3-SF315-52G) |                                                              | Acer-Swift3-SF315-52G                            |
 | Acer Swift 3 SF314-54       | [Link](https://github.com/diepeterpan/Acer-Swift-3-SF314-54-2018-MacOS-Big-Sur) |                                                              |                                                  |
 | Acer Swift 3 SF314-56 | [Link](https://github.com/mahmutburaktansu/Acer-Swift-3-SF314-56-Hackintosh-EFI) | | Sequoia 15.8.1 / OC 1.0.8 / MacBookPro15,2 |
+| Acer Aspire E5-523 | [Link](https://github.com/Lost-Entrepreneur439/aspire-e5-523-hackintosh) | | Ventura 13 / OC / MacBookPro14,1 |
 | Acer Swift 3 SF314-55G      | [Link](https://github.com/cjtim/SF314-55G-hackintosh) [Link](https://github.com/cjtim/SF314-55G-hackintosh) |                                                              | Acer Swift 3 2019 SF314-55G                      |
 | Acer Swift 5                | [Link](https://github.com/ghayyem/acer_swift_5_1065g7)       |                                                              | i7-1065G7                                        |
 | Acer Veriton D430 Gen4/6    | [Link](https://github.com/SummerEmber/ACER-Veriton-D430-Gen4) [Link](https://github.com/SummerEmber/ACER-Veriton-D430-Gen6) |                                                              |                                                  |
@@ -546,6 +542,7 @@ Laptops
 | Precision T1700 | [Link](https://github.com/Lost-Entrepreneur439/precision-t1700-hackintosh) |  | OpenCore | Xeon |
 | Dell Latitude 5320 | [Link](https://github.com/riffallday/Dell-5320-Hackintosh) |  | i5-1135G7 / Iris Xe / macOS Tahoe 26.7.1 / daily-drivable |
 | Dell Vostro 3420 | [Link](https://github.com/yangweijie/Dell-Vostro-3420-Hackintosh) |  | i5-1135G7 / Iris Xe / Tahoe 26.7.2 / internal display + Wi-Fi + BT + sleep |
+| Dell Precision 5520 | [Link](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh) |  | OC 1.0.8 / Win+macOS+Ubuntu triple boot / MacBookPro16,4 |
 
 ### Gigabyte
 
@@ -671,7 +668,7 @@ Laptops
 | HP ProBook 440 G3                               | [Link](https://github.com/code0Artuh/EFI-Probook-440-G3)     |                                                              |                                                              |
 | HP Probook 440 G6                               | [Link](https://github.com/fjh1997/HP_Probook_440_G6_hackintosh) |                                                              |                                                              |
 | HP ProBook 440 G8 | [Link](https://github.com/prantopream420/HP-ProBook-440-G8-Hackintosh-Tahoe) | | i5-1135G7 / Iris Xe / Tahoe 26 / WhateverXe + AMFIAnchor / OC 1.0.9 |
-| HP Probook 450 G5                               | [Link](https://github.com/Flashminat0/hp-probook-450-g5-big-sur-opencore-efi-files) |                                                              |                                                              |
+| HP Probook 450 G5                               | [Link](https://github.com/Flashminat0/hp-probook-450-g5-big-sur-opencore-efi-files) [Link](https://github.com/skippydream/HP-ProBook-450-G5-Kabylake-R) |                                                              |                                                              |
 | HP ProBook 470 G1                               | [Link](https://github.com/mavethee/Hackintosh-OpenCore-HP-ProBook-470-G1) |                                                              |                                                              |
 | HP ProBook 650 G1                               | [Link](https://github.com/Hologos/hackintosh-hp-probook-650-g1) |                                                              |                                                              |
 | HP Elitebook 820 G3                             | [Link](https://github.com/Fenix46/efi_hp_820g3_monterey)     |                                                              |                                                              |
@@ -681,7 +678,7 @@ Laptops
 | HP EliteBook 840 G3                             | [Link](https://github.com/GGorAA/Hackintosh-840) [Link](https://github.com/Innoxious/hackintosh-hp-840-g3-intel-ac8260) |                                                              | Big Sur                                                      |
 | HP EliteBook 840 G4                             | [Link](https://github.com/XXCoreRangerX/Hackintosh-HP-EliteBook-840-G4) |                                                              |                                                              |
 | HP EliteBook 840 G6                             | [Link](https://github.com/mahdose/Hackintosh-HP-EliteBook-840-G6) |                                                              |                                                              |
-| HP EliteBook 840 G7                             | [Link](https://github.com/pdff/Hackintosh-HP-Elitebook840G7) [Link](https://github.com/adrianjagielak/HP-Elitebook-850-G7-Hackintosh) |                                                              |                                                              |
+| HP EliteBook 840 G7                             | [Link](https://github.com/pdff/Hackintosh-HP-Elitebook840G7) [Link](https://github.com/adrianjagielak/HP-Elitebook-850-G7-Hackintosh) [Link](https://github.com/RumiDaNeko/HP-EliteBook-840-G7-Hackintosh-EFI) |                                                              |                                                              |
 | HP EliteBook 850 G5                             | [Link](https://github.com/kinoute/Hack-HP-EliteBook-850-G5)  |                                                              |                                                              |
 | HP EliteBook 850 G4 | [Link](https://github.com/Lost-Entrepreneur439/elitebook-850-g4-hackintosh) | | Ventura / OC |
 | HP Elitebook 850 G7                             | [Link](https://github.com/adrianjagielak/HP-Elitebook-850-G7-Hackintosh) |                                                              |                                                              |
@@ -759,6 +756,7 @@ Laptops
 | HP 14-em0021la | [Link](https://github.com/HarveyYasuo/hp-14-em0021la-sequoia) | | Ryzen 5 7520U (Mendocino) / Radeon 610M / Sequoia 15.8.3 / OC 1.0.8 |
 | HP Pavilion 15-eh3174nw | [Link](https://github.com/csoftware-arigpt/Hackintosh-HP-Pavilion-15-eh-3174nw) | | Ryzen 7 7730U (Barcelo-R) / Vega / Sequoia 15.8.2 |
 | HP EliteBook 630 G9 Japan version | [Link](https://github.com/hchyhchyxh/HP-EliteBook-630-G9-Hackintosh) | | i5-1235U / UHD 4628 / OC 1.0.8 / Tahoe 26.7.3 / MacBookPro16,2 |
+| HP EliteBook x360 1040 G7 | [Link](https://github.com/Starford06/HP-EliteBook-1040-G7-Hackintosh) | | Sonoma 14.8.9 / AX201 / AirDrop+Continuity / OC 1.0.8 |
 
 ### Huawei
 
@@ -811,7 +809,7 @@ Laptops
 | ThinkPad X1 Carbon Gen 9 (2021, 20XWA004CD) | [Link](https://github.com/MaoRM93/ThinkPad-X1Carbon-Gen9-2021-HackintoshEFI) [Link](https://github.com/kreitab2812/ThinkPad-X1-Carbon-Gen9-Hackintosh) | | i7-1165G7 / 4K eDP / AX201 / ForbiddenItlwm AirDrop / Tahoe 26.7.3 |
 | ThinkPad X1 Carbon Gen 11 (Raptor Lake-U) | [Link](https://github.com/dssoftx/Hackintosh-X1Carbon-G11-IrisXe-Tahoe) | | i7-1355U / Iris Xe Metal / Tahoe 26.7.1 |
 | Lenovo Y7000P IRH8 (82YA) | [Link](https://github.com/GoAlvin/Lenovo-Y7000P-IRH8-Tahoe-EFI) | | i7-13700H + RTX 4060 / Metal 4 / Tahoe (experimental) |
-| Lenovo LOQ 15IAX9 (83GS) | [Link](https://github.com/NumanLUAU/LOQ-15IAX9-Hackintosh) | | i5-12450HX + RTX 2050 / Tahoe + Sequoia / OC 1.0.8 |
+| Lenovo LOQ 15IAX9 (83GS) | [Link](https://github.com/NumanLUAU/LOQ-15IAX9-Hackintosh) [Link](https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI) | | i5-12450HX + RTX 2050 / Tahoe + Sequoia / OC 1.0.8 |
 | Lenovo Flex 15                     | [Link](https://github.com/aytic/Lenovo-Flex-15-Hackintosh)   | [Link](https://github.com/aytic/Lenovo-Flex-15-Hackintosh/blob/master/README.md) | Lenovo Flex 15                                               |
 | Lenovo Ideapad S145-15IWL          | [Link](https://github.com/boffik/LenovoS145-15IWL_OpenCore) [Link](https://github.com/Ninjacornix/Lenovo-S145-15IWL-Big-sur-OC-EFI) |                                                              |                                                              |
 | Lenovo Ideapad S540 | [Link](https://github.com/ConradZn/Lenovo-Ideapad-S540-OpenCore-EFI) |  | OpenCore |
@@ -896,7 +894,7 @@ Laptops
 | ThinkPad L430                      | [Link](https://github.com/yaza-putu/lenovo-thinkpad-l430)  [Link](https://github.com/FanFan177/efi-lenovo-l430--monterey)   |                                                              |                                                              |
 | ThinkPad L440                      |                                                              |                                                              |                                                              |
 | ThinkPad L470                      | [Link](https://github.com/SquarePeace/ThinkPadL470-OpenCoreEFI)  | [Link](https://github.com/SquarePeace/ThinkPadL470-OpenCoreEFI/blob/master/README.md) ||
-| ThinkPad L490                      | [Link](https://github.com/twislyn/Hackintosh-ThinkPad-L490)  | [Link](https://github.com/twislyn/Hackintosh-ThinkPad-L490/blob/master/README.md) |                                                              |
+| ThinkPad L490                      | [Link](https://github.com/twislyn/Hackintosh-ThinkPad-L490) [Link](https://github.com/Budhycc/Thinkpad-L490-intel-core-i5-8265u-hackintosh) | [Link](https://github.com/twislyn/Hackintosh-ThinkPad-L490/blob/master/README.md) |                                                              |
 | Lenovo miix 520                    | [Link](https://github.com/acai66/lenovo-miix-520-hackintosh-10.14-CLOVER) |                                                              |                                                              |
 | Lenovo Rescuer R720-15IKBN         | [Link](https://github.com/happylzyy/Hackintosh-Lenovo-R720)  |                                                              |                                                              |
 | Lenovo Thinkpad P1 Gen1 | [Link](https://github.com/p455555555/Thinkpad-P1-EFI) | | |
@@ -937,7 +935,7 @@ Laptops
 | Changwang CW56-58 | [Link](https://github.com/wyfhbb/CW56-58-5825U-Hackintosh) | | Ryzen 7 5825U / RyzenHV / Sequoia |
 | ThinkPad X1 Carbon 6th Gen (OC 1.0.2) | [Link](https://github.com/SanketRohilla/ThinkPad-X1C6-Hackintosh) | | 20KG / post-install kit |
 | Thinkpad T495 | [Link](https://github.com/EraserCN/ThinkPad-T495-Hackintosh) | | |
-| ThinkPad T530                      | [Link](https://github.com/m1qnet/ThinkPad-T530-Hackintosh) [Link](https://github.com/5T33Z0/Lenovo-T530-Hackinosh-OpenCore) [Link](https://github.com/sum1n-human/Lenovo-T530-Hackintosh-EFI) |                                                              | i5-3380M / HD 4000 OCLP root patch / Sequoia 15.8.3 + Tahoe 26.7.3 / OC 1.0.7 |
+| ThinkPad T530                      | [Link](https://github.com/m1qnet/ThinkPad-T530-Hackintosh) [Link](https://github.com/5T33Z0/Lenovo-T530-Hackinosh-OpenCore) [Link](https://github.com/sum1n-human/Lenovo-T530-Hackintosh-EFI) [Link](https://github.com/5T33Z0/Lenovo-T530-Hackintosh-OpenCore) |                                                              | i5-3380M / HD 4000 OCLP root patch / Sequoia 15.8.3 + Tahoe 26.7.3 / OC 1.0.7 |
 | ThinkPad T570                      | [Link](https://github.com/zxr615/ThinkPadT570_EFI)           |                                                              |                                                              |
 | ThinkPad T580                      | [Link](https://github.com/CrazyPegAsus/ThinkPad-T580-Hackintosh) [Link](https://github.com/athlonreg/ThinkPad-T580-i7-8550u) |                                                              | Credits: [CrazyPegasus](https://github.com/CrazyPegasus) / i7-8550U version OC 1.0.8 (target Tahoe 26.7.3 not verified on real hardware) |
 | Lenovo U330/U430/U530 series         | [Link](https://github.com/RehabMan/Lenovo-U430-Touch-DSDT-Patch) | [Link](https://www.tonymacx86.com/threads/guide-lenovo-ideapad-u330-u430-u530-using-clover-uefi.261722/) |                                                              |
@@ -1038,6 +1036,10 @@ Laptops
 | ThinkPad T470s | [Link](https://github.com/Alexljz789/Thinkpad-T470s-Ventura-EFI) | | Ventura / OC / Sunrise Point |
 | Lenovo Legion 5 Pro 2025 | [Link](https://github.com/KSLengYu/Legion5Pro-2025-Hackintosh) |  | Arrow Lake-HX + RTX 5070 + MT7925 / Tahoe 26.7.3 (experimental) |
 | Lenovo Yoga Slim 6 14IRH8 | [Link](https://github.com/palermostest25/lenovo-yoga-slim-6-14irh8-hackintosh) |  | i7-13700H / Iris Xe (WhateverXe) / OLED / Tahoe 26.7.2 |
+| ThinkPad T14s Gen 6 | [Link](https://github.com/jiachao2020/t14s-hackintosh) | | Snapdragon X1E-78-100 / native macOS 27 arm64e adaptation (based on sqlsec/Snapdragon-Hackintosh) |
+| ThinkPad T14 Gen3 | [Link](https://github.com/kiki59665/ThinkPad-T14-Gen3-Hackintosh-EFI) | | i5-1250P / Iris Xe WhateverXe / Tahoe 26.7.3 / OC 1.0.8 / MacBookPro16,2 |
+| Lenovo IdeaPad Slim 5 14AKP10 | [Link](https://github.com/farhnkrnapratma/hackintosh-ideapad-slim5-ryzen-ai) | | Ryzen AI 5 330 (Zen 5) / Tahoe 26 install notes and scripts |
+| Lenovo Legion R9000P 2025 (ADR10) | [Link](https://github.com/keqiangxiao520/Legion-R9000P-ADR10-Tahoe-OC) | | Ryzen 9 8945HX / RTX 5060 / RTL8922AE / Tahoe Wi-Fi fix notes |
 
 ### LG
 
@@ -1081,6 +1083,9 @@ Laptops
 | Mechrevo Code01 Ver 2.0 | [Link](https://github.com/gxvince/Hackintosh-Code01) | | Ryzen 7 6800H / Radeon 680M 120Hz Metal 3 / Tahoe 26.7.2 |
 | Mechrevo Yilong 15 Pro (8845H) | [Link](https://github.com/NekoMirra/phoenix-hackintosh-toolkit) | | Ryzen 7 8845H + RTX 4060 Laptop / 780M no driver (NullMoth handles H.264-HEVC decoding) / MT7922 / Tahoe 26.7.2 |
 | Mechrevo Aurora X16 | [Link](https://github.com/LouisMaoKun/MECHREVO-JiguangX16-Hackintosh) | | i7-12800HX + RTX 4070 (no Metal, UHD 770 unsupported on the HX platform) / Intel Wi-Fi / Sequoia 15 / MacBookPro16,2 |
+| Mechrevo Kuangshi X | [Link](https://github.com/encoXJH/hackintosh-Mechanical-Revolution) | | i7-14650HX / RTX 5060 (requires 1401 driver) / AX201 / Tahoe 26.7.1 |
+| Mechrevo Yaoshi 16Ultra | [Link](https://github.com/hantong1/Mechrevo-255HX-RTX5060-Hackintosh-EFI) | | Core Ultra 7 255HX / RTX 5060 (requires 1401 driver) / Tahoe 26.7.3 / OC 1.0.9 / MacBookPro16,2 |
+| Mechrevo Jiaolong 15 Pro | [Link](https://github.com/QAQxiaoyu14/mechrevo-jiaolong15pro-hackintosh-journey) | | Ryzen 7 7435H / RTX 4060 / MT7922 / Sequoia 15.8.4 real-machine journey notes (boot stability experiments) |
 
 ### MSI
 
@@ -1323,7 +1328,7 @@ Laptops
 | TECNO MEGABOOK K15SDA | [Link](https://github.com/mur44ev/my-awesome-tecno-15sda-amd) | | AMD platform / Windows backlight fix |
 | CELSIUS J5012 | [Link](https://github.com/ljzxzxl/fujitsu-celsius-j5012-efi) |  | OpenCore |
 | H3C MegaBook 14 | [Link](https://github.com/yuanshuai2017/H3C-MegaBook-Hackintosh) | | Core Ultra 5 228V / Arc 130V Metal 3 / 2.8K 120Hz OLED / Tahoe 26.7.3 |
-| Google Pixelbook Go | [Link](https://github.com/FangHaoLin-daxia/PixelbookGo-Hackintosh) | | coreboot / EFI14-26 needs OCLP-Mod for Wi-Fi |
+| Google Pixelbook Go | [Link](https://github.com/FangHaoLin-daxia/PixelbookGo-Hackintosh) [Link](https://github.com/o2606063-cyber/pixelbook-go-macos12-hackintosh) | | coreboot / EFI14-26 needs OCLP-Mod for Wi-Fi |
 | Panasonic Let's Note CF-SV1 | [Link](https://github.com/Audrey-cn/sv1-hackintosh) | | i5-1135G7 / Iris Xe 80EU / WhateverXe / Tahoe 26 |
 | Microsoft Surface Laptop 4 | [Link](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Bootloader built on Windows, Tahoe / S0ix patches |
 | Unowhy Y13 | [Link](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake accel / Mojave |
@@ -1657,6 +1662,7 @@ Laptops
 | Dell OptiPlex 7060 Micro                   | [Link](https://github.com/binwan-dev/Hackintosh-OC-Dell-Optiplex-7060-Micro) |                                                              |                                                              |
 | Dell OptiPlex 7080 MFF                     | [Link](https://github.com/jerryhan77/dell-optiplex-7080mff-opencore) [Link](https://github.com/webleon/Hackintosh-OptiPlex-7080-MT) |                                                              |                                                              |
 | Dell OptiPlex 7080 MT                      | [Link](https://github.com/webleon/Hackintosh-OptiPlex-7080-MT) |                                                              |                                                              |
+| Dell OptiPlex 7090 Micro                   | [Link](https://github.com/hazur84/Hackintosh-Optiplex7090) |                                                              | i3-10305 / UHD 630 / Ventura 13.7.8 / OC 1.0.8 |
 | Dell OptiPlex 9020M                        | [Link](https://github.com/mingcheng/dell-optiplex-9020m-hackintosh) [Link](https://github.com/JimLee1996/Hackintosh_OptiPlex_9020)<br /> [Link](https://github.com/W-MS/OptiPlex-9020-Catalina) [Link](https://github.com/chencaidy/Hackintosh-OC-Optiplex-9020M)<br />[Link](https://github.com/daliansky/Dell-OptiPlex-9020M-Hackintosh) |                                                              | Disable MSR 0xE2 (i.e. cfg lock) `setup_var 0xDA2 0x00`<br /> Increase DVMT to 96M `setup_var 0x263 0x03`<br /> Link 3 supports  Catalina<br />Recommended Wi-Fi card: [BCM94360Z4](https://hackintosher.taobao.com) |
 | Dell PowerEdge T30                         | [Link](https://github.com/cstrouse/Dell-PowerEdge-T30-Hackintosh) |                                                              |                                                              |
 | Dell Precision 3240                        | [Link](https://github.com/billzhong/dell-precision-3240-compact-hackintosh) [Link](https://github.com/billzhong/dell-precision-3240-compact-hackintosh) |                                                              | i5 10500 / 10600                                             |
@@ -2042,6 +2048,7 @@ Laptops
 | JingyueB760i Snow Dream	|[Link](https://github.com/zhongjiachao/JingyueB760i-hackintosh-Opentcore-EFI)	|	|	|
 | i7-9700KF + ASUS B360-G Gaming | [Link](https://github.com/elieserme/hackintosh) | | RX 6600XT / 32GB / OC 1.0.8 / Tahoe 26.7.3 / SMBIOS MacPro7,1 |
 | X99-D3 (Xeon E5-2673 v3 + Radeon Pro VII) | [Link](https://github.com/shilongzhou/X99-D3_EFI) | | Sequoia 15.4.1 / OC REL-108 (RapidEFI setup) / BCM94360 / ALC897 |
+| Gigabyte H81M-S2PV | [Link](https://github.com/blu5krins/hackintosh-tahoe-h81m-s2pv) | | Tahoe 26.3 / OC 1.0.5 / Win10 dual boot / FileVault preboot fix |
 
 ## Hardware compatibility list
 
@@ -2485,6 +2492,13 @@ Reference projects:
 | Macdows-Switcher | [ShirokoTvT](https://github.com/ShirokoTvT/Macdows-Switcher) | Windows tray + macOS menu bar dual-end boot target selector (OpenCore dual-boot) |
 | ForbiddenItlwm-AC8260 | [xSiwy](https://github.com/xSiwy/ForbiddenItlwm-AC8260) | Intel Dual Band Wireless-AC 8260 AWDL bidirectional + Wi-Fi 2.4/5 GHz (hal_iwm) |
 | Z890USB4 | [daliansky](https://github.com/daliansky/ASUS-TUF-GAMING-Z890-PLUS-WIFI-Hackintosh) | Z890 Arrow Lake-S native Thunderbolt 4 / USB4 kext: 40 Gb/s dual-lane, PCIe tunneling, native System Information reporting (SPThunderboltDataType) |
+| OpenUSB4 | [yuanshuai2017](https://github.com/yuanshuai2017/OpenUSB4) | Native Intel iGPU USB4 / TB4 driver (SW CM kext, Tiger Lake – Core Ultra Series 2/3, verified on Lunar Lake Tahoe 26.7.3) |
+| VCPHWUnlock | [GaryOAO](https://github.com/GaryOAO/VCPHWUnlock) | Lilu plugin: unlock local HEVC hardware encoding on T2-less MacPro7,1 / iMacPro1,1 + AMD Navi (Sidecar / AirPlay) |
+| OpenCore_NO_ACPI_Build | [wjz304](https://github.com/wjz304/OpenCore_NO_ACPI_Build) | OpenCore Mod auto build (star 107) |
+| MHelper | [FranciumOS-org](https://github.com/FranciumOS-org/MHelper) | GHelper for macOS: ASUS laptop performance modes / fans / battery charge limit / RGB backlight (menu-bar app, works with AsusSMC) |
+| TheHackintosher | [akom1976](https://github.com/akom1976/TheHackintosher) | Native macOS diagnostics app: Intel/AMD Hackintosh seven-module hardware scan + fix suggestions |
+| oneclickmac | [nathanaellbc](https://github.com/nathanaellbc/oneclickmac) | One-click macOS installer on Windows: hardware check / download system / write OpenCore USB stick |
+| Nullmoth-Liberator-Manual-Install | [Litemint09](https://github.com/Litemint09/Nullmoth-Liberator-Manual-Install) | NullMoth Golden Gate manual install script |
 
 #### Buying advice
 
