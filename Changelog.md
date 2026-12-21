@@ -1,5 +1,66 @@
 ## 更新日志：
 
+- 2026年 12月 21日
+   - 新增机型（笔记本）：
+     - Intel N95（Awjii / Sonoma / OC 1.0.8 / UHD 核显）
+     - 荣耀 MagicBook Pro 14 2026（LeiShens1 / Core Ultra 5 338H / Sequoia 15.8.3）
+     - HP ProBook 440 G11（Zmr27732-png / Core Ultra 5 125H Meteor Lake / Tahoe 26.7.4 / HybridPM / MacBookPro16,2）
+     - HP ZBook 15 G1（houyanwei / i5-4300M / HD 4600 + Quadro K1100M / Sequoia 15.8.4 / BCM94360HMB）
+     - Lenovo Legion 5 Pro 2022（ToadOnbekend / Ryzen 7 6800H / Radeon 680M / Sequoia 15）
+     - Lenovo XiaoXin Pro 16 IAH7 82SK（mjia948-boop / i9-12900H / Iris Xe / WhateverXe 修复补丁 + 调频插件）
+     - Lenovo XiaoXin 16 Pro GT 2025（zzask77 / Core Ultra 5 225H / Tahoe 26.7.4 / CPUFriend）
+     - Lenovo ZHAOYANG E43A（Emilelu / Core 2 Duo T4500 / GT218 / OpenDuet + OC 1.0.8 / Lion–El Capitan 多系统）
+     - ASUS Zenbook UM3402YA（redhevil / Ryzen 7 5825U / Vega 8 / Sequoia / MT7922）
+     - Dell Inspiron 13Z 5323（eun0115 / i3-3217U / Monterey 12 / OC）
+     - Dell Latitude 7400（rodofrias / i7-8665U / UHD 620 / Tahoe / OC 1.0.6）
+     - 华硕无畏 14 骁龙版 X1407QA（FlintyLemming / 骁龙 X / macOS 27.3 UEFI 直接启动）
+     - 骁龙 8 至尊版平板（mccding / 骁龙 8 Elite / macOS 27 原生零转译 Metal）
+     - Clevo i7-14650HX 模具（LL-fan / i7-14650HX / RTX 4070 Laptop / Tahoe 26.7.4 / OC 1.0.8）
+   - 补充链接（笔记本）：
+     - ROG GU603ZM（ARMINCHEN789，追加至原行）
+     - Lenovo V310 15iKB（ShirasuAzusa2233 / 14IKB / Big Sur，追加至原行）
+     - Dell Vostro 3470（X15964623340 / Sequoia 15.8.4，追加至原行）
+     - Dell Latitude 5410（k0d1r / Sequoia，追加至原行）
+     - ThinkPad T480（stefanospin7 / Tahoe 26.7.2，追加至原行）
+     - Surface Pro 6（stefanospin7 / Tahoe 26.7.2，追加至原行）
+     - Huawei MateBook E 2022 DRC-WXX（czx666d，追加至原行）
+     - 拯救者 R720 / Y520（chiasong，追加至原行）
+     - Dell G7 7588（abnerteles / Sequoia→Tahoe，追加至原行）
+     - HUAWEI MateBook D16（0DNANCY / MCLG-XX / Tahoe，追加至原行）
+     - HP Victus 15 fa0xxx（IbadS17 / fa0353tx，追加至原行）
+   - 新增台式机：
+     - MSI MPG Z390 Gaming Plus（skippydream / i7-9700 / RX 580 / Tahoe 26.7.2 / MacPro7,1）
+     - HP Pro c640 Dratini（yangjinhao2024 / i5-10310U / UHD 620 / Sonoma 14.8.3 / Chromebook 改装）
+     - 精粤 B760M GAMING WIFI V1.0（superman2003 / i5-12600KF / RTX 5060 / AX201 / Tahoe 26.7.4）
+   - 补充链接（台式机）：
+     - Dell OptiPlex 9020（Giorgioheinz / Tahoe 26.7.4，追加至原行）
+     - ASUS TUF GAMING B550M-Plus（LuckyDeepSea / 5600X + RX 6800 XT / Tahoe 26.7.3，追加至原行）
+     - 铭瑄 MS-B760ITX（wyfhbb / B760ITX D4 / i5-12490F + RX 5500 XT，追加至原行）
+   - 新增迷你主机：
+     - Panasonic CF-SV1 改小主机（Audrey-cn / i5-1135G7 / Iris Xe 80EU / WhateverXe 0.8.5 / Tahoe 26.7.3）
+   - 新增驱动 & 工具：
+     - STAY-opencore-tool（Everywhere-of-STAy / 基于 OCAuxiliaryTools 重构的 WinUI 3 OpenCore 配置工具）
+     - GarnetRX（InSnh-Gd / AMD RDNA 4 RX 9000 macOS 26 Tahoe 驱动）
+     - VirtualT2-Synaptics-TouchID（RumiDaNeko / Apple T2 逆向与裸机模拟原型）
+     - HPECWake（bangmaple / HP ProBook 4 G1i EC 唤醒 kext）
+     - SMCHPSensors（bangmaple / HP ProBook 4 G1i 传感器 VirtualSMC 插件）
+     - xnu-nvg（TheFormidable / NVIDIA 专有驱动栈直跑 XNU 内核，RTX 5050 Blackwell）
+     - efi-magic-fix（cmalf / 一键修复损坏 EFI 分区）
+     - oc-scanpolicy-generator（cmalf / 生成 OpenCore ScanPolicy 值）
+     - AMDXHCIPreflight（Emilelu / AMD 平台 xHCI 开机卡死 preflight kext）
+     - MX350 macOS Driver（meqinxi-hub / Pascal GP107 实验性核显驱动）
+     - MacButler（yimaochem / 黑苹果白苹果系统管理工具）
+     - PadGlisse（ouali-code / Amazon Basics 触摸板 macOS 驱动）
+     - Mirra（eiyuumiru / iPhone Mirroring 原生伴侣应用）
+     - WCN6855-macOS（tianang051-art / Qualcomm Wi-Fi 6 + 蓝牙 + AirDrop 原生驱动）
+     - RemoteKey（bangmujer / iPhone 变身 Mac 鼠标键盘）
+     - EFI Theme Manager（burakceyy / Linux 下 Clover / OpenCanopy 主题管理）
+     - MacInfo（iTGower / macOS 硬件信息工具）
+     - HardwareHub（Caozl9021 / Clevo 模具温控套件）
+     - Hackintosh EFI Configurator（SingGin116 / 纯 Python EFI 配置 Web 工具）
+     - QBoot（qmjy592 / 轻量级独立引导管理器）
+     - ForbiddenItlwm 补原始仓库链接（retropineaple）
+
 - 2026年 12月 18日
    - 新增机型（笔记本）：
      - Acer Aspire E5-523（Lost-Entrepreneur439 / Ventura 13 / OC / MacBookPro14,1）

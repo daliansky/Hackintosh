@@ -870,3 +870,52 @@ GHelper 的 macOS 版：ASUS 笔记本性能模式 / 风扇 / 电池限充 / RGB
 原生 macOS 诊断 App：Intel/AMD 黑苹果七模块硬件扫描 + 修复建议	Native macOS diagnostics app: Intel/AMD Hackintosh seven-module hardware scan + fix suggestions
 Windows 端一键安装 macOS：检查硬件 / 下载系统 / 写 OpenCore U 盘	One-click macOS installer on Windows: hardware check / download system / write OpenCore USB stick
 NullMoth Golden Gate 手动安装脚本	NullMoth Golden Gate manual install script
+- 新增机型（笔记本）：Intel N95（Sonoma）、荣耀 MagicBook Pro 14 2026（Core Ultra 5 338H / Sequoia 15.8.3）、HP ProBook 440 G11（Core Ultra 5 125H / Tahoe 26.7.4）、HP ZBook 15 G1（Sequoia 15.8.4 / Quadro K1100M）、Lenovo Legion 5 Pro 2022（6800H / Sequoia）、Lenovo XiaoXin Pro 16 IAH7 82SK（WhateverXe 修复）、Lenovo XiaoXin 16 Pro GT 2025（Core Ultra 5 225H）、Lenovo ZHAOYANG E43A（Core 2 Duo / Lion–El Capitan）、ASUS Zenbook UM3402YA（Ryzen 7 5825U）、Dell Inspiron 13Z 5323（Monterey）、Dell Latitude 7400（i7-8665U / Tahoe）、华硕无畏 14 骁龙版 X1407QA（骁龙 X / macOS 27）、骁龙 8 至尊版平板（macOS 27 原生零转译）、Clevo i7-14650HX + RTX 4070（Tahoe 26.7.4）	- New laptop models: Intel N95 (Sonoma), HONOR MagicBook Pro 14 2026 (Core Ultra 5 338H / Sequoia 15.8.3), HP ProBook 440 G11 (Core Ultra 5 125H / Tahoe 26.7.4), HP ZBook 15 G1 (Sequoia 15.8.4 / Quadro K1100M), Lenovo Legion 5 Pro 2022 (6800H / Sequoia), Lenovo XiaoXin Pro 16 IAH7 82SK (WhateverXe fixes), Lenovo XiaoXin 16 Pro GT 2025 (Core Ultra 5 225H), Lenovo ZHAOYANG E43A (Core 2 Duo / Lion-El Capitan), ASUS Zenbook UM3402YA (Ryzen 7 5825U), Dell Inspiron 13Z 5323 (Monterey), Dell Latitude 7400 (i7-8665U / Tahoe), ASUS Vivobook 14 Snapdragon X1407QA (Snapdragon X / macOS 27), Snapdragon 8 Elite tablet (macOS 27 native zero-translation Metal), Clevo i7-14650HX + RTX 4070 (Tahoe 26.7.4)
+- 补充链接（笔记本）：ROG GU603ZM（ARMINCHEN789）、Lenovo V310 15iKB（ShirasuAzusa2233 / 14IKB）、Dell Vostro 3470（X15964623340 / Sequoia 15.8.4）、Dell Latitude 5410（k0d1r / Sequoia）、ThinkPad T480（stefanospin7 / Tahoe 26.7.2）、Surface Pro 6（stefanospin7 / Tahoe）、Huawei MateBook E 2022（czx666d）、拯救者 R720 / Y520（chiasong）、Dell G7 7588（abnerteles / Sequoia→Tahoe）、HUAWEI MateBook D16（0DNANCY / MCLG-XX Tahoe）、HP Victus 15 fa0xxx（IbadS17 / fa0353tx）	- Added links (laptops): ROG GU603ZM (ARMINCHEN789), Lenovo V310 15iKB (ShirasuAzusa2233 / 14IKB), Dell Vostro 3470 (X15964623340 / Sequoia 15.8.4), Dell Latitude 5410 (k0d1r / Sequoia), ThinkPad T480 (stefanospin7 / Tahoe 26.7.2), Surface Pro 6 (stefanospin7 / Tahoe), Huawei MateBook E 2022 (czx666d), Legion R720 / Y520 (chiasong), Dell G7 7588 (abnerteles / Sequoia-Tahoe), HUAWEI MateBook D16 (0DNANCY / MCLG-XX Tahoe), HP Victus 15 fa0xxx (IbadS17 / fa0353tx)
+- 新增台式机：MSI MPG Z390 Gaming Plus（i7-9700 / RX 580 / Tahoe 26.7.2）、HP Pro c640 Dratini（i5-10310U / Sonoma 14.8.3）、精粤 B760M GAMING WIFI V1.0（i5-12600KF / RTX 5060 / Tahoe 26.7.4）	- New desktops: MSI MPG Z390 Gaming Plus (i7-9700 / RX 580 / Tahoe 26.7.2), HP Pro c640 Dratini (i5-10310U / Sonoma 14.8.3), JYUE B760M GAMING WIFI V1.0 (i5-12600KF / RTX 5060 / Tahoe 26.7.4)
+- 补充链接（台式机）：Dell OptiPlex 9020（Giorgioheinz / Tahoe）、ASUS TUF GAMING B550M-Plus（LuckyDeepSea / 5600X + RX 6800 XT）、铭瑄 MS-B760ITX（wyfhbb / B760ITX D4）	- Added links (desktops): Dell OptiPlex 9020 (Giorgioheinz / Tahoe), ASUS TUF GAMING B550M-Plus (LuckyDeepSea / 5600X + RX 6800 XT), MAXSUN MS-B760ITX (wyfhbb / B760ITX D4)
+- 新增迷你主机：Panasonic CF-SV1 改小主机（i5-1135G7 / Iris Xe / WhateverXe 0.8.5 / Tahoe 26.7.3）	- New mini PCs: Panasonic CF-SV1 converted mini (i5-1135G7 / Iris Xe / WhateverXe 0.8.5 / Tahoe 26.7.3)
+- 新增驱动 & 工具：STAY-opencore-tool（WinUI 3 OC 配置工具）、GarnetRX（RDNA 4 / RX 9000 Tahoe 驱动）、VirtualT2-Synaptics-TouchID（T2 模拟原型）、HPECWake + SMCHPSensors（HP ProBook 4 G1i）、xnu-nvg（NVIDIA 专有栈直跑 XNU / RTX 5050）、efi-magic-fix + oc-scanpolicy-generator（EFI 修复与 ScanPolicy 脚本）、AMDXHCIPreflight（AMD xHCI 卡死修复）、MX350 macOS Driver、MacButler（系统管理工具）、PadGlisse（触摸板驱动）、Mirra（iPhone Mirroring 伴侣）、WCN6855-macOS（Wi-Fi 6 原生驱动）、RemoteKey（iPhone 鼠标键盘）、EFI Theme Manager、MacInfo、HardwareHub（Clevo 温控）、Hackintosh EFI Configurator（Web 配置工具）、QBoot（独立引导管理器）；ForbiddenItlwm 补原始仓库链接	- New drivers & tools: STAY-opencore-tool (WinUI 3 OC config tool), GarnetRX (RDNA 4 / RX 9000 Tahoe driver), VirtualT2-Synaptics-TouchID (T2 emulation prototype), HPECWake + SMCHPSensors (HP ProBook 4 G1i), xnu-nvg (NVIDIA proprietary stack on XNU / RTX 5050), efi-magic-fix + oc-scanpolicy-generator (EFI repair & ScanPolicy scripts), AMDXHCIPreflight (AMD xHCI boot freeze fix), MX350 macOS Driver, MacButler (system manager), PadGlisse (touchpad driver), Mirra (iPhone Mirroring companion), WCN6855-macOS (Wi-Fi 6 native driver), RemoteKey (iPhone as mouse/keyboard), EFI Theme Manager, MacInfo, HardwareHub (Clevo thermal), Hackintosh EFI Configurator (web config tool), QBoot (standalone boot manager); ForbiddenItlwm original repo link added
+Sonoma / OC 1.0.8 / UHD 核显	Sonoma / OC 1.0.8 / UHD iGPU
+Core Ultra 5 338H / Sequoia 15.8.3	Core Ultra 5 338H / Sequoia 15.8.3
+Core Ultra 5 125H / Meteor Lake / Tahoe 26.7.4 / HybridPM	Core Ultra 5 125H / Meteor Lake / Tahoe 26.7.4 / HybridPM
+i5-4300M / HD 4600 + Quadro K1100M / Sequoia 15.8.4 / BCM94360HMB	i5-4300M / HD 4600 + Quadro K1100M / Sequoia 15.8.4 / BCM94360HMB
+Ryzen 7 6800H / Radeon 680M / Sequoia 15	Ryzen 7 6800H / Radeon 680M / Sequoia 15
+i9-12900H / Iris Xe / WhateverXe 修复补丁 + 调频插件	i9-12900H / Iris Xe / WhateverXe fix patches + CPU frequency plugin
+Core Ultra 5 225H / Tahoe 26.7.4 / CPUFriend	Core Ultra 5 225H / Tahoe 26.7.4 / CPUFriend
+Core 2 Duo T4500 / GT218 / OpenDuet + OC 1.0.8 / Lion–El Capitan 多系统	Core 2 Duo T4500 / GT218 / OpenDuet + OC 1.0.8 / Lion-El Capitan multi-boot
+Ryzen 7 5825U / Vega 8 / Sequoia / MT7922	Ryzen 7 5825U / Vega 8 / Sequoia / MT7922
+i3-3217U / Monterey 12 / OC	i3-3217U / Monterey 12 / OC
+i7-8665U / UHD 620 / Tahoe / OC 1.0.6	i7-8665U / UHD 620 / Tahoe / OC 1.0.6
+骁龙 X (Adreno X1-85 同源) / macOS 27.3 UEFI 直接启动	Snapdragon X (Adreno X1-85 lineage) / macOS 27.3 direct UEFI boot
+骁龙 8 Elite 平板 / macOS 27 原生零转译 Metal	Snapdragon 8 Elite tablet / macOS 27 native zero-translation Metal
+i7-14650HX / RTX 4070 Laptop / Tahoe 26.7.4 / OC 1.0.8	i7-14650HX / RTX 4070 Laptop / Tahoe 26.7.4 / OC 1.0.8
+i7-9700 / RX 580 / Tahoe 26.7.2 / MacPro7,1	i7-9700 / RX 580 / Tahoe 26.7.2 / MacPro7,1
+i5-10310U / UHD 620 / Sonoma 14.8.3 / Chromebook 改装	i5-10310U / UHD 620 / Sonoma 14.8.3 / Chromebook conversion
+i5-12600KF / RTX 5060 / AX201 / Tahoe 26.7.4	i5-12600KF / RTX 5060 / AX201 / Tahoe 26.7.4
+i5-1135G7 / Iris Xe 80EU / WhateverXe 0.8.5 / Tahoe 26.7.3	i5-1135G7 / Iris Xe 80EU / WhateverXe 0.8.5 / Tahoe 26.7.3
+华硕无畏 14 骁龙版 X1407QA	ASUS Vivobook 14 Snapdragon X1407QA
+骁龙 8 至尊版平板	Snapdragon 8 Elite tablet
+Clevo（i7-14650HX 模具）	Clevo (i7-14650HX chassis)
+{0} {1} {2} 或 {3}	{0} {1} {2} or {3}
+Panasonic CF-SV1（改小主机）	Panasonic CF-SV1 (converted mini PC)
+基于 OCAuxiliaryTools 重构的 WinUI 3 OpenCore 配置工具（STAY 黑苹果工具系列）	WinUI 3 OpenCore configuration tool rebuilt from OCAuxiliaryTools (STAY Hackintosh tool series)
+AMD RDNA 4 (RX 9000) macOS 26 Tahoe 驱动	AMD RDNA 4 (RX 9000) driver for macOS 26 Tahoe
+Apple T2 逆向与裸机模拟原型（Synaptics TouchID 指纹）	Apple T2 reverse engineering and bare-metal emulation prototype (Synaptics TouchID fingerprint)
+HP ProBook 4 G1i EC 唤醒 / 电源键 / AC 重放 kext	HP ProBook 4 G1i EC wake / power button / AC replay kext
+HP ProBook 4 G1i 传感器 VirtualSMC 插件	HP ProBook 4 G1i sensors VirtualSMC plugin
+NVIDIA 专有驱动栈直跑 XNU 内核（RTX 5050 Blackwell，免改驱动）	NVIDIA proprietary driver stack running directly on the XNU kernel (RTX 5050 Blackwell, no driver patching)
+一键修复损坏 / 占满的 EFI 分区（仅用 macOS 自带工具）	One-click repair of a broken / full EFI partition (macOS built-in tools only)
+生成 OpenCore ScanPolicy 值的 shell 脚本	Shell script that generates OpenCore ScanPolicy values
+AMD 平台 xHCI 开机卡死 preflight kext	AMD platform xHCI boot-freeze preflight kext
+MX350 (Pascal GP107) 实验性核显驱动工作区	MX350 (Pascal GP107) experimental iGPU driver workspace
+黑苹果 / 白苹果 macOS 系统管理与硬件控制工具	macOS system management and hardware control tool for Hackintosh / Mac
+Amazon Basics USB-C 有线触摸板 macOS 驱动	Amazon Basics USB-C wired touchpad macOS driver
+iPhone Mirroring 原生 macOS 伴侣应用	Native macOS companion app for iPhone Mirroring
+Qualcomm WCN6855 Wi-Fi 6 + 蓝牙 + AirDrop 原生驱动（Tahoe，无需 OCLP）	Qualcomm WCN6855 Wi-Fi 6 + Bluetooth + AirDrop native driver (Tahoe, no OCLP)
+iPhone 变身为 Mac 鼠标键盘	Turns an iPhone into a Mac mouse and keyboard
+Linux 下管理 Clover / OpenCanopy 主题	Manage Clover / OpenCanopy themes from Linux
+macOS 硬件信息查看工具（arm64 / x86_64）	macOS hardware info viewer (arm64 / x86_64)
+Clevo 模具硬件监控与风扇温控套件（ClevoFanProbe.kext + hardwarehubd）	Clevo chassis hardware monitoring and fan thermal kit (ClevoFanProbe.kext + hardwarehubd)
+纯 Python 标准库 EFI 配置 Web 工具（零第三方依赖）	Pure-stdlib Python EFI configuration web tool (zero third-party dependencies)
+轻量级独立引导管理器（Intel Mac / x86 兼容机）	Lightweight standalone boot manager (Intel Mac / x86 compatible)
