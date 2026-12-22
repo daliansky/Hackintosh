@@ -1,5 +1,44 @@
 ## 更新日志：
 
+- 2026年 12月 22日
+   - 新增机型（笔记本）：
+     - MSI GF63 Thin 9SCXR（rahulhingve / i7-9750H / UHD 630 伪装 0x3E92 + GTX 1650 Max-Q / NullMoth 3.4.1 Metal 4 / SimpleHDA 1.0.3 / PanelLight / Tahoe 26.7.4 / MacBookPro16,1）
+     - HP 战 66 Pro 14 G4（lf-deng / i5-1135G7 / Iris Xe 8086:9A49 / MX450 屏蔽 / WhateverXe 0.9.0 + WhateverXe Graphics 0.4.6 + eDP 补丁 / Tahoe 26.7.4 / MacBookPro16,2，主板 87E2）
+     - HP Pavilion x360 14-dh1xxx（dulithdivisekara / i5-10210U / Ventura 13.7.8 / OC 1.0.8 / Ubuntu 双系统）
+     - HP Pavilion dv5-1170el（matti157 / BIOS F.21 / Snow Leopard 10.6.8 / Intel 5100 Wi-Fi / JMicron SD / Clover 传统引导 / 睡眠不可用）
+     - Dell Latitude E6400（ionbarbun-debug / Clover 传统引导 / 2GB 限 Snow Leopard–Lion，4GB + Quadro NVS 160M 可 High Sierra）
+   - 补充链接（笔记本）：
+     - Asus VivoBook A412F（Galaxon2710 / A412FA / Sonoma，追加至原行）
+     - Lenovo IdeaPad Flex 5 14ITL05（nerdjb / opencore-flex5-14itl05 + lenovo-flex5-hackintosh，追加至原行）
+     - ThinkPad T14 Gen 1（Baio1977 / Lenovo-Thinkpad-T14，追加至原行）
+     - Lenovo XiaoXin Pro 13 2019/2020（guoymai / Tahoe，追加至原行）
+     - Dynabook X40-J（IMTEKMO / Dynabook-X40-J-Hackintosh-EFI，追加至原行）
+     - RedmiBook Pro 15S 2021 (XMA2007-BJ)（akwangl，追加至原行）
+     - CHUWI Minibook（maxexcloo / minibook-x-n150 / N150，追加至原行）
+     - Google Pixelbook Go（o2606063-cyber / pixelbook-go-macos26，追加至原行）
+   - 新增台式机：
+     - ASRock Z690 PG Riptide（YBronst / i7-12700KF / RX 5700 XT 需 ATI,Adder framebuffer / BCM94360 / OC + Clover / Tahoe 26.7.4 + Ventura 13.7.8）
+     - HP Z2 G5 SFF（zjpyb / QTB3 ES 10C/20T / UHD 630 无输出 0300C89B / Radeon Pro WX 4100 / ALC222 alcid=12 / BCM94360Z4 / Sonoma 14.8.9 / OC 1.0.8 / iMac20,2 / 128GB ECC）
+   - 补充链接（台式机）：
+     - Asus TUF Z490 Plus（Pureas7ar / ASUS-TUF-GAMING-Z490-PLUS-Hackintosh-EFI，追加至原行）
+     - minisforum U820（quietseek / Minisforum-U820-Hackintosh-EFI，追加至原行）
+     - MSI MPG Z390 Gaming Plus（anonymous-writer / MSI-MPG-Z390-GAMING-PLUS-OC，追加至原行）
+   - 新增迷你主机：
+     - CWWK P6（wl-danshari / Intel N150 Twin Lake / WhateverXe / Tahoe / 含待机功耗实测 0.34W 亮屏、0.19W 熄屏）
+   - 新增驱动 & 工具：
+     - AirportMarvell（Xiufeng-dev / Marvell AVASTAR 88W8897 11ab:2b38 原生 Wi-Fi 驱动，Surface Pro 4 实测，macOS 12–26 分版构建）
+     - Hackintosh Windows Hello 支持（SukrutMannari / Glance V2 + IR 传感器检测，macOS 15+ 用户态 IR 人脸解锁）
+     - SmoothBacklight（alessandroamodei90-code / Lilu 插件：背光亮度渐变，仅 Tahoe 25G429 内核）
+     - GXFP5130-macOS（alessandroamodei90-code / 华为 MateBook D16 2024 电源键 Goodix GXFP5130 指纹，EC mailbox kext + SSDT + PAM）
+     - penbridge（nerdjb / Wacom 056A:5215 I2C 压感 / 倾斜修复，VoodooI2C 2.9.1）
+     - BlueToolFixupAPFSVerifyFixup（zjr-attention / 修正 BlueToolFixup 内存补丁导致的代码签名 / APFS 校验失败，Sonoma–Tahoe x86_64）
+     - WakeKeyPressFix（brkbrlz16 / 修复 DarkWake 卡住，唤醒后自动点亮屏幕，Tahoe 26.7.1）
+     - X1EControlBar（iicto / Yoga Slim 7x X1E-78-100 菜单栏控制中心，macOS 15/26/27）
+     - X1EAudio-MicNS（iicto / Yoga Slim 7x 四扬声器 DSP + RNNoise AI 降噪麦 HAL 驱动）
+     - HP-Monitor（bangmaple / HP ProBook 4 G1i 菜单栏监控 + HP 5MP HD 虚拟摄像头）
+     - Isengard LCD（IgorBressan / SuperFrame Isengard Magic 水冷 2.1 英寸圆屏控制）
+     - RX 7700 XT 驱动（sahilvekariya27-arch / Hackintosh7700XT-Public / Navi 32 / Vermilion fork / Mesa RADV + Metal 3 / Tahoe 26.7.3）
+
 - 2026年 12月 21日
    - 新增机型（笔记本）：
      - Intel N95（Awjii / Sonoma / OC 1.0.8 / UHD 核显）
