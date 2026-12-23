@@ -1,5 +1,30 @@
 ## 更新日志：
 
+- 2026年 12月 23日
+   - 新增机型（笔记本）：
+     - Acer Nitro 5 AN515-57（doctor0403 / i7-11800H Tiger Lake-H45 / UHD 0x9A60 走 WhateverXe 0.8.7，boot-args `-wegnoegpu -wex-skip-gputicks -wex-tgl-edp-keep` / RTX 3050 Ti 10DE:25A0 屏蔽 / Killer AX1650i 走 ForbiddenItlwm / ALC295 layout 13 / Killer E2600 走 RealtekRTL8111 / USBToolBox UTBMap / OC / Tahoe 26（25G429）/ MacBookPro16,2）
+     - Dell i5-1240P (Iris Xe)（axiao11aa / i5-1240P Alder Lake-P / Iris Xe 8086:46A6 1536MB 动态显存 Metal 2 / 16GB / 2560×1600 eDP / WhateverXe 0.8.0 + WhateverXe Graphics 0.4.1（AppleIntelTGLCompat）/ AirportItlwm 2.4.0 + IntelBluetoothFirmware 2.5.4 + BlueToolFixup 2.7.3 / SimpleHDA 1.0.3 / Tahoe 26.7.4（25G429）/ MacBookPro16,2，日常体感偏卡）
+     - Compaq Presario CQ42-160TU（bruhmeme1234 / i7 M 620 Arrandale / Iron Lake 无 Metal 且 VGA·HDMI 外接不可用 / 4+4GB DDR3 1066 / Atheros AR5B95 / ALC270 alcid=3 / RTL8103E / BCM92070MD 蓝牙）
+     - Huawei MateBook E 2023 (DRR-WXX)（yuanshuai2017 / i7-1260U 2P+8E / Iris Xe 8086:46AA 96EU / 16GB 5200MHz / 12.6" 2560×1600 MIPI DSI OLED 12-bit DCS + VESA DSC / WhateverXe 0.8.7 + AMFIAnchor 0.1.2 + MateBookE2023Fix 1.8.6 + MbeSmcSensors 0.2.2 + MbeHotkeys 0.3.1 + MbeIshSensor 0.2.2 / ForbiddenItlwm + BTLEAdvFixup + IntelBluetoothFirmware / OpenUSB4 0.8.0 双口 40Gbps / S0ixStandby 0.10.14 / AppleALC alcid=23 + SimpleHDA / OC 1.0.8 / Tahoe 26.7.1（25G241）/ MacBookPro16,2）
+     - Lenovo ThinkBook 16 G8 IRL (21SH)（ayushshukla8920 / Core 5 210H Raptor Lake-H 4P+4E / Xe A7AB / Intel CNVi 8086:51F1 / ALC257 layout 11 / WhateverXe + WhateverXe Graphics / AirportItlwm 2.4.0-alpha（laobamac/itlwm，限 Darwin 24.2.0–24.99.99）/ CPUFriend HWP 修复 / Sequoia 15.8.4 / MacBookPro16,2）
+     - Lenovo ThinkBook 14 G6 IRL (21KG)（yeyoudev / i5-13500H 4P+8E / Iris Xe 8086:A7A0 1536MB Metal 2 / Realtek RTL8852BE 10EC:B852 走 AirPort_RTW89 0.8.0 + AMFIPass 1.4.1 / ALC257 SimpleHDA 1.0.3（shdaid=101）/ WhateverXe 0.9.0 + AMFIAnchor 0.1.2 + WhateverXe-Graphics 0.4.6 / OC 1.0.8 / Tahoe 26.7.4（25G429）/ MacBookPro16,2，锁屏偶有竖向绿条）
+     - Lenovo ThinkBook 16p Gen 6 ADR (21U1)（Haakka / Ryzen 9 9955HX 16C32T Zen 5 + RTX 5060 10DE:2D59 走 NullMoth Metal 3 / MT7925 走 WTLWireless 0.15.5 + WTLWirelessNativeSequoia + WTLWirelessBt / ALC287 layout 18 + SimpleHDA / ThinkBookFan.kext 2.0.0 + ThinkBookControl / Sequoia 15.8.3（24H241）/ MacPro7,1）
+     - 三星 Samsung Galaxy Book Flex 930QCG / NP930QCG（soul-cat/InterBlackMac / i5-1035G4 / Iris Plus / Intel CNVi Wi-Fi + Intel 蓝牙走 ForbiddenItlwm + BTLEAdvFixup + IntelBluetoothFirmware / VoodooI2C + VoodooPS2 / Tahoe / MacBookPro16,2）
+     - Eve V 2017（widmonstertony / Core m3-7Y30 / HD 615 / 8GB / 128GB SSD / 2880×1920 内屏，逻辑 1440×960 60Hz / Metal 3 / SecureBootModel=Disabled / OC 1.0.8 / Tahoe 26.7.4（25G429）/ MacBookPro16,2）
+   - 补充链接（笔记本）：
+     - HUAWEI MateBook D16 2024 (MCLF-XX)（追加 Miemdert/hackintosh-Huawei-MateBook-D16-2024、alessandroamodei90-code/PercentualeReale、alessandroamodei90-code/SogliaBatteria 至原行）
+     - Huawei MateBook 14 2024 (FLMH-XX)（blackrion/matebook-hackintosh，追加至原行）
+     - ThinkPad X1 Carbon 6th Gen（Jarvisnguyen99/hackintosh-thinkpad-x1-carbon-gen-6，追加至原行）
+     - Acer Nitro V15 (RTX 4050)（sasiskax41/nitro-v15-rtx4050-hackintosh / RTX 4050 10de:28a1 + Radeon 660M 1002:1681 / Tahoe 26.6.2 / NullMoth 2.8.1 + PrimeBridge 0.7.1，追加至原行）
+   - 新增台式机：
+     - MSI B760 / i5-12400F + RX 6600 XT（soul-cat/InterBlackMac / i5-12400F / MSI B760 DDR4 / RX 6600 XT 8GB / RTL8125 / Broadcom Wi-Fi / ALC897 / SimpleBCM + SimpleHDA / Sequoia 15 + Tahoe 26 双 EFI / MacPro7,1）
+   - 补充链接（台式机 & 其它）：
+     - HP EliteDesk 800 G4 DM（lizanyang3/hp-800-g4-dm-opencore，追加至原行）
+     - 联想 Yoga Slim 7x（Snapdragon X Elite）（Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix，追加至原行）
+   - 新增驱动 & 工具：
+     - 本批无新增驱动仓库；soul-cat/InterBlackMac 为双机型 EFI 合集（930QCG 笔记本 + MSI B760 台式机）
+   - 未收录：3 个 iZotope 音频软件空壳仓库（ahmedmorozov/izotope-rx-11-advanced、oksanaworks23/izotope-rx-11-standard、reporockgrey/izotope-rx-11-elements）、TahsinFaiyaz30/CSRUSBFixup、3129025464/REDRIX-macOS-Audio 与 REDRIX-macOS-Fingerprint、sasiskax27/nitro-v15-rtx4050-hackintosh（空仓库，已并入 sasiskax41 链接）
+
 - 2026年 12月 22日
    - 新增机型（笔记本）：
      - MSI GF63 Thin 9SCXR（rahulhingve / i7-9750H / UHD 630 伪装 0x3E92 + GTX 1650 Max-Q / NullMoth 3.4.1 Metal 4 / SimpleHDA 1.0.3 / PanelLight / Tahoe 26.7.4 / MacBookPro16,1）
