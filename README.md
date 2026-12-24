@@ -61,8 +61,8 @@
   - [Other 其它](#other-其它)
     - [NVIDIA 机型（笔记本）](#nvidia-机型笔记本)
   - [笔记本更多的机型](#笔记本更多的机型)
-  - [ARM / Android 平板](#arm-android-平板)
   - [笔记本相关资源](#笔记本相关资源)
+- [ARM / Android 平板](#arm--android-平板)
 - [台式机](#台式机)
 - [AMD Ryzen](#amd-ryzen)
 - [INTEL CPU 系列](#intel-cpu-系列)
@@ -1431,7 +1431,7 @@
 | **更多机型** | [链接](https://github.com/sqlsec/clover) |          | 引用自：国光之前维护的仓库                                            |
 |              | [链接](https://zhih.me/hackintosh/#/)    |          | 底噪出品：**[one-key-hidpi](https://github.com/xzhih/one-key-hidpi)** |
 
-### ARM / Android 平板
+## ARM / Android 平板
 
 | 机型名称 | 发布地址 | 教程地址 | 备注 |
 | --- | --- | --- | --- |
@@ -1465,22 +1465,6 @@
 | 联想拯救者 Y700 二代（TB320FC） | [链接](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | 联想小新 Pad Pro GT（TB710FU）双启 | [链接](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 双启 |
 
-### 笔记本相关资源
-
-| **笔记本相关资源**   |                                                |                                                              |                                                              |
-| -------------------- | ---------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                      | **hotpatch**                                   |                                                              |                                                              |
-| P-little             | [链接](https://github.com/daliansky/P-little)  | `Clover` 部件热修复(hotpatch)                                | 宪武做的一套 ThinkPad 补丁，刚开始上传，请期待               |
-| OC-little            | [链接](https://github.com/daliansky/OC-little) | `OpenCore` 部件热修复(hotpatch)                              | 感谢：@宪武                                                  |
-|                      | **触摸板**                                     |                                                              |                                                              |
-| VoodooI2C-PreRelease |                                                | 触摸设备 DSDT 修补补充                                       | [Bat.bat](https://github.com/williambj1)搞的                 |
-| GenI2C               | [链接](https://github.com/williambj1/GenI2C)   | 生成 SSDT 触摸板的热修复补丁(hotpatch)，以便支持`VoodooI2C`  |                                                              |
-|                      | **无线网卡**                                   |                                                              |                                                              |
-| 推荐无线网卡         | **MiniPCIe** 接口(推荐 BCM4352HMB、DW1510)     | **博通**：BCM94322HM8L、Asus BCM94352、AzureWave AW-CE123H、AzureWave AW-NB290H、DW1510、DW1520、DW1550、 | **高通**：DW1515、DW1705、AR5BHB92、AR5BHB112 AR9285 芯片在 10.14 将不再被支持 |
-|                      | **PCIe** 接口                                  | **博通**：BCM94331CD、BCM94322MC、[BCM94360CD](https://hackintosher.taobao.com) | **高通**：AR5BXB72、AR5BXB92、AR5BXB112                      |
-|                      | **M.2** 接口                                   | **博通**：BCM94352Z(AE)、DW1560，DW1830<br />BCM94350Z(AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
-|                      | **USB** 无线网卡                               | **RealTek 系列**                                                 | [链接](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [链接](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [链接](https://github.com/ozzylac/RTL8852AU-macOS) |
-
 ### ARM / Android 平板相关资源
 
 | 机型名称 | 发布地址 | 教程地址 | 备注 |
@@ -1504,6 +1488,22 @@
 | ArmCpu | [链接](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
 | GopFramebuffer | [链接](https://github.com/UniXNU/GopFramebuffer) | | GOP 帧缓冲 |
 | ArmVirtPlatform | [链接](https://github.com/UniXNU/ArmVirtPlatform) | | ARM 虚拟平台 |
+
+### 笔记本相关资源
+
+| **笔记本相关资源**   |                                                |                                                              |                                                              |
+| -------------------- | ---------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|                      | **hotpatch**                                   |                                                              |                                                              |
+| P-little             | [链接](https://github.com/daliansky/P-little)  | `Clover` 部件热修复(hotpatch)                                | 宪武做的一套 ThinkPad 补丁，刚开始上传，请期待               |
+| OC-little            | [链接](https://github.com/daliansky/OC-little) | `OpenCore` 部件热修复(hotpatch)                              | 感谢：@宪武                                                  |
+|                      | **触摸板**                                     |                                                              |                                                              |
+| VoodooI2C-PreRelease |                                                | 触摸设备 DSDT 修补补充                                       | [Bat.bat](https://github.com/williambj1)搞的                 |
+| GenI2C               | [链接](https://github.com/williambj1/GenI2C)   | 生成 SSDT 触摸板的热修复补丁(hotpatch)，以便支持`VoodooI2C`  |                                                              |
+|                      | **无线网卡**                                   |                                                              |                                                              |
+| 推荐无线网卡         | **MiniPCIe** 接口(推荐 BCM4352HMB、DW1510)     | **博通**：BCM94322HM8L、Asus BCM94352、AzureWave AW-CE123H、AzureWave AW-NB290H、DW1510、DW1520、DW1550、 | **高通**：DW1515、DW1705、AR5BHB92、AR5BHB112 AR9285 芯片在 10.14 将不再被支持 |
+|                      | **PCIe** 接口                                  | **博通**：BCM94331CD、BCM94322MC、[BCM94360CD](https://hackintosher.taobao.com) | **高通**：AR5BXB72、AR5BXB92、AR5BXB112                      |
+|                      | **M.2** 接口                                   | **博通**：BCM94352Z(AE)、DW1560，DW1830<br />BCM94350Z(AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
+|                      | **USB** 无线网卡                               | **RealTek 系列**                                                 | [链接](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [链接](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [链接](https://github.com/ozzylac/RTL8852AU-macOS) |
 
 ## 台式机
 

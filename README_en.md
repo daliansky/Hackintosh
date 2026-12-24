@@ -61,8 +61,8 @@ Laptops
   - [Other](#other)
     - [NVIDIA models (laptops)](#nvidia-models-laptops)
   - [More laptop models](#more-laptop-models)
-  - [ARM / Android Tablet](#arm-android-tablet)
   - [Laptop resources](#laptop-resources)
+- [ARM / Android Tablet](#arm--android-tablet)
 - [Desktops](#desktops)
 - [AMD Ryzen](#amd-ryzen)
 - [Intel CPU series](#intel-cpu-series)
@@ -79,13 +79,13 @@ Laptops
   - [NVIDIA models (desktops)](#nvidia-models-desktops)
   - [Other desktops](#other-desktops)
 - [Hardware compatibility list](#hardware-compatibility-list)
-  - [Intel 11th-14th gen iGPU \& AMD Radeon driver support](#intel-11th-14th-gen-igpu-amd-radeon-driver-support)
+  - [Intel 11th-14th gen iGPU \& AMD Radeon driver support](#intel-11th-14th-gen-igpu--amd-radeon-driver-support)
     - [Intel Iris Xe / UHD 770 (11th-14th Gen)](#intel-iris-xe--uhd-77011th-14th-gen)
-    - [Intel Core Ultra iGPU (Meteor Lake / Arrow Lake)](#intel-core-ultra-igpu-meteor-lake-arrow-lake)
-    - [Intel Arc discrete GPUs (Xe2 / Battlemage)](#intel-arc-discrete-gpus-xe2-battlemage)
+    - [Intel Core Ultra iGPU (Meteor Lake / Arrow Lake)](#intel-core-ultra-igpu-meteor-lake--arrow-lake)
+    - [Intel Arc discrete GPUs (Xe2 / Battlemage)](#intel-arc-discrete-gpus-xe2--battlemage)
     - [AMD Radeon (all supported)](#amd-radeon-all-supported)
   - [NVIDIA (NullMoth driver)](#nvidia-nullmoth-driver)
-    - [NVIDIA drivers \& tools](#nvidia-drivers-tools)
+    - [NVIDIA drivers \& tools](#nvidia-drivers--tools)
   - [Wi-Fi card support list](#wi-fi-card-support-list)
     - [Broadcom](#broadcom)
     - [Intel](#intel)
@@ -1431,7 +1431,7 @@ Laptops
 | **More models** | [Link](https://github.com/sqlsec/clover) |          | Quoted from a repository previously maintained by guangguang                                            |
 |              | [Link](https://zhih.me/hackintosh/#/)    |          | By DiZao: **[one-key-hidpi](https://github.com/xzhih/one-key-hidpi)** |
 
-### ARM / Android Tablet
+## ARM / Android Tablet
 
 | Model | Repository | Guide | Notes |
 | --- | --- | --- | --- |
@@ -1465,22 +1465,6 @@ Laptops
 | Lenovo Legion Y700 Gen 2 (TB320FC) | [Link](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | Lenovo Xiaoxin Pad Pro GT (TB710FU) dual boot | [Link](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 dual boot |
 
-### Laptop resources
-
-| **Laptop resources**   |                                                |                                                              |                                                              |
-| -------------------- | ---------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-|                      | **hotpatch**                                   |                                                              |                                                              |
-| P-little             | [Link](https://github.com/daliansky/P-little)  | `Clover` device hotpatch                                | A ThinkPad patch set by Xianwu, just starting to upload, stay tuned               |
-| OC-little            | [Link](https://github.com/daliansky/OC-little) | `OpenCore` device hotpatch                              | Thanks: @Xianwu                                                  |
-|                      | **Trackpad**                                     |                                                              |                                                              |
-| VoodooI2C-PreRelease |                                                | Touch device DSDT patch addendum                                       | Made by [Bat.bat](https://github.com/williambj1)                 |
-| GenI2C               | [Link](https://github.com/williambj1/GenI2C)   | Generates an SSDT trackpad hotpatch so `VoodooI2C` works  |                                                              |
-|                      | **Wi-Fi cards**                                   |                                                              |                                                              |
-| Recommended Wi-Fi cards         | **MiniPCIe** slot (recommended: BCM4352HMB, DW1510)     | **Broadcom**: BCM94322HM8L, Asus BCM94352, AzureWave AW-CE123H, AzureWave AW-NB290H, DW1510, DW1520, DW1550, | **Qualcomm**: DW1515, DW1705, AR5BHB92, AR5BHB112; the AR9285 chip is no longer supported in 10.14 |
-|                      | **PCIe** slot                                  | **Broadcom**: BCM94331CD, BCM94322MC, [BCM94360CD](https://hackintosher.taobao.com) | **Qualcomm**: AR5BXB72, AR5BXB92, AR5BXB112                      |
-|                      | **M.2** slot                                   | **Broadcom**: BCM94352Z (AE), DW1560, DW1830<br />BCM94350Z (AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
-|                      | **USB** Wi-Fi card                               | **Realtek series**                                                 | [Link](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [Link](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [Link](https://github.com/ozzylac/RTL8852AU-macOS) |
-
 ### ARM / Android Tablet Related Resources
 
 | Model | Repository | Guide | Notes |
@@ -1504,6 +1488,22 @@ Laptops
 | ArmCpu | [Link](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
 | GopFramebuffer | [Link](https://github.com/UniXNU/GopFramebuffer) | | GOP framebuffer |
 | ArmVirtPlatform | [Link](https://github.com/UniXNU/ArmVirtPlatform) | | ARM virtual platform |
+
+### Laptop resources
+
+| **Laptop resources**   |                                                |                                                              |                                                              |
+| -------------------- | ---------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+|                      | **hotpatch**                                   |                                                              |                                                              |
+| P-little             | [Link](https://github.com/daliansky/P-little)  | `Clover` device hotpatch                                | A ThinkPad patch set by Xianwu, just starting to upload, stay tuned               |
+| OC-little            | [Link](https://github.com/daliansky/OC-little) | `OpenCore` device hotpatch                              | Thanks: @Xianwu                                                  |
+|                      | **Trackpad**                                     |                                                              |                                                              |
+| VoodooI2C-PreRelease |                                                | Touch device DSDT patch addendum                                       | Made by [Bat.bat](https://github.com/williambj1)                 |
+| GenI2C               | [Link](https://github.com/williambj1/GenI2C)   | Generates an SSDT trackpad hotpatch so `VoodooI2C` works  |                                                              |
+|                      | **Wi-Fi cards**                                   |                                                              |                                                              |
+| Recommended Wi-Fi cards         | **MiniPCIe** slot (recommended: BCM4352HMB, DW1510)     | **Broadcom**: BCM94322HM8L, Asus BCM94352, AzureWave AW-CE123H, AzureWave AW-NB290H, DW1510, DW1520, DW1550, | **Qualcomm**: DW1515, DW1705, AR5BHB92, AR5BHB112; the AR9285 chip is no longer supported in 10.14 |
+|                      | **PCIe** slot                                  | **Broadcom**: BCM94331CD, BCM94322MC, [BCM94360CD](https://hackintosher.taobao.com) | **Qualcomm**: AR5BXB72, AR5BXB92, AR5BXB112                      |
+|                      | **M.2** slot                                   | **Broadcom**: BCM94352Z (AE), DW1560, DW1830<br />BCM94350Z (AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
+|                      | **USB** Wi-Fi card                               | **Realtek series**                                                 | [Link](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [Link](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [Link](https://github.com/ozzylac/RTL8852AU-macOS) |
 
 ## Desktops
 

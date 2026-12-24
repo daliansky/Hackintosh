@@ -115,7 +115,8 @@ def slug(title: str) -> str:
     s = re.sub(r"[`*\\]", "", s)
     s = re.sub(r"[^\w\u4e00-\u9fff \-]", "", s)
     s = s.replace(" ", "-")
-    return re.sub(r"-{2,}", "-", s)
+    # GitHub 锚点保留连续连字符（"A / B" -> "a--b"），不要折叠
+    return s
 
 
 def convert_table_row(line: str, missing: list) -> str:
