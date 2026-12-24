@@ -818,6 +818,7 @@
 
 | 机型名称                           | 发布地址                                                     | 教程地址                                                     | 备注                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Lenovo Xiaoxin 16Pro2021| [链接](https://github.com/iUrsa/OC-EFI-for-XiaoXin-Pro-16IHU-2021) |  | OC EFI for Lenovo XiaoXin Pro 16IHU 2021 (model 82L9，intel i5-11300H) |
 | I2000 | [链接](https://github.com/runofftheearth/lenovo-xiaoxinI2000-hackintosh-Catalina) |  | i7-5500U |
 | i510210u | [链接](https://github.com/unknxwnwxrld/Thinkpad-e15-i510210u-hackintosh) |  | i510210u |
 | Lenovo B50-80 80EW | [链接](https://github.com/moneaalhad/LenovoB50.80_Hackintosh) |  |  |
