@@ -12,7 +12,7 @@
 
 更新日期：2026年12月24日
 
-- 新增机型（笔记本）：ASUS Vivobook 14 X1404ZA（i5-1235U / Iris Xe / WhateverXe 0.7.0 / MT7902）、ASUS ExpertBook B1 B1403CVA（Core 5 120U / Iris Xe / WhateverXe 0.9.0 / Tahoe 26.7.5）、ASUS Vivobook 15 OLED K3502ZA（NootedGreen v32 / Tahoe 26.7.1）、Dell Inspiron 15 5510（i7-11390H / Iris Xe + MX450 / Tahoe 26.7.3）、Dell Precision 3551（i5-10400H / UHD 630 / Sequoia 15.8.3）、Lenovo G50-70（i3-4030U / HD 4400 / Monterey 12.7.6）、小米 Book Pro 14 2022 TM2117（i5-1240P / Iris Xe / Tahoe 26）
+- 新增机型（笔记本）：ASUS Vivobook 14 X1404ZA（i5-1235U / Iris Xe / WhateverXe 0.7.0 / MT7902）、ASUS ExpertBook B1 B1403CVA（Core 5 120U / Iris Xe / WhateverXe 0.9.0 / Tahoe 26.7.5）、ASUS Vivobook 15 OLED K3502ZA（NootedGreen v32 / Tahoe 26.7.1）、Dell Inspiron 15 5510（i7-11390H / Iris Xe + MX450 / Tahoe 26.7.3）、Dell Precision 3551（i5-10400H / UHD 630 / Sequoia 15.8.3）、Lenovo G50-70（i3-4030U / HD 4400 / Monterey 12.7.6）、小米 Book Pro 14 2022 TM2117（i5-1240P / Iris Xe / Tahoe 26）、Lenovo 小新 Pro 16 IHU 2021 (82L9)
 - 补充链接（笔记本）：Dell Inspiron 7590（vcvvvc / OpenCore）、MSI GF63 Thin 9SCXR（rahulhingve / Sonoma & macOS 15）、RedmiBook Pro 15S 2021（wahaha1024 / R5-5600H / Sequoia 15.8.3）
 - 新增台式机：无（本批以笔记本 EFI 为主，未新增台式机与迷你主机条目）
 - 新增驱动 & 工具：无（本批无新增驱动或工具，仅记录 WTLWireless 更名等说明）
@@ -818,7 +818,7 @@
 
 | 机型名称                           | 发布地址                                                     | 教程地址                                                     | 备注                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| Lenovo Xiaoxin 16Pro2021| [链接](https://github.com/iUrsa/OC-EFI-for-XiaoXin-Pro-16IHU-2021) |  | OC EFI for Lenovo XiaoXin Pro 16IHU 2021 (model 82L9，intel i5-11300H) |
+| Lenovo XiaoXin Pro 16 IHU 2021 (82L9) | [链接](https://github.com/iUrsa/OC-EFI-for-XiaoXin-Pro-16IHU-2021) | | i5-11300H / Iris Xe 9A49 / WhateverXe 0.8.6 / ALC257 / AX201 / OC 1.0.8 / MacBookPro16,2 |
 | I2000 | [链接](https://github.com/runofftheearth/lenovo-xiaoxinI2000-hackintosh-Catalina) |  | i7-5500U |
 | i510210u | [链接](https://github.com/unknxwnwxrld/Thinkpad-e15-i510210u-hackintosh) |  | i510210u |
 | Lenovo B50-80 80EW | [链接](https://github.com/moneaalhad/LenovoB50.80_Hackintosh) |  |  |

@@ -9,6 +9,7 @@
      - Dell Precision 3551（becoolio/Precision-3551-Hackintosh / i5-10400H Comet Lake-H / UHD 630 fb `0x3EA50009` Metal 3 / 32GB DDR4-2933 / ALC236 layout 11（`alcid=11 -igfxblr`）/ I219-LM + CNVi / PrecisionHID I2C 触控板 / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1）
      - Lenovo G50-70 (type 20351)（artsbyankit/g50-70-monterey-hackintosh / i3-4030U Haswell / HD 4400 / 12GB DDR3 / CX20751/2 alcid=3 / RTL8723BE（无 Wi-Fi）/ Monterey 12.7.6 / OC 1.0.8 / MacBookPro11,4 / 电池失效、睡眠未测）
      - 小米 Book Pro 14 2022 TM2117（duzizoulai/TM2117-Hackintosh / i5-1240P / 16GB / 三星 2880×1800 OLED SDC416A 90Hz（GXT7863 触控板）/ Iris Xe 8086:46A6 Metal 2 / WhateverXe 0.9.0-s0ix + Graphics 0.4.6 + AMFIAnchor 0.1.2 / AX211 走 ForbiddenItlwm 0.8.0（无 6GHz）/ TGLDmic 0.6.0 / OC 1.0.8 / Tahoe 26 / MacBookPro16,1 / S0ix 睡眠）
+     - Lenovo 小新 Pro 16 IHU 2021 (82L9)（iUrsa / OC-EFI-for-XiaoXin-Pro-16IHU-2021 / i5-11300H Tiger Lake-H / Iris Xe 8086:9A49 走 WhateverXe 0.8.6 + AMFIAnchor 0.1.2 / ALC257 alcid=18 / TGLDmic 0.5.0 PDM 麦克风 / Synaptics 06CB:CD3E VoodooI2C 轮询 / Intel AX201 / SK hynix PC711 NVMe 用 PC711Probe / OC 1.0.8 / MacBookPro16,2）
    - 补充链接（笔记本）：
      - Dell Inspiron 7590（vcvvvc/Dell-Inspiron-7590-OpenCore，仓库描述 "Dell-Inspiron-7590, Support GTX 1650" / Ventura 13.4 / OC 0.9.1，追加至原行）
      - MSI GF63 Thin 9SCXR（rahulhingve/Hackintosh-Msi-GF63-Thin-9SCXR-Sonoma / i7-9750H，Sonoma 与 macOS 15，追加至原行）

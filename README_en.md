@@ -12,7 +12,7 @@
 
 Last updated: December 24, 2026
 
-- New laptop models: ASUS Vivobook 14 X1404ZA (i5-1235U / Iris Xe / WhateverXe 0.7.0 / MT7902), ASUS ExpertBook B1 B1403CVA (Core 5 120U / Iris Xe / WhateverXe 0.9.0 / Tahoe 26.7.5), ASUS Vivobook 15 OLED K3502ZA (NootedGreen v32 / Tahoe 26.7.1), Dell Inspiron 15 5510 (i7-11390H / Iris Xe + MX450 / Tahoe 26.7.3), Dell Precision 3551 (i5-10400H / UHD 630 / Sequoia 15.8.3), Lenovo G50-70 (i3-4030U / HD 4400 / Monterey 12.7.6), Xiaomi Book Pro 14 2022 TM2117 (i5-1240P / Iris Xe / Tahoe 26)
+- New laptop models: ASUS Vivobook 14 X1404ZA (i5-1235U / Iris Xe / WhateverXe 0.7.0 / MT7902), ASUS ExpertBook B1 B1403CVA (Core 5 120U / Iris Xe / WhateverXe 0.9.0 / Tahoe 26.7.5), ASUS Vivobook 15 OLED K3502ZA (NootedGreen v32 / Tahoe 26.7.1), Dell Inspiron 15 5510 (i7-11390H / Iris Xe + MX450 / Tahoe 26.7.3), Dell Precision 3551 (i5-10400H / UHD 630 / Sequoia 15.8.3), Lenovo G50-70 (i3-4030U / HD 4400 / Monterey 12.7.6), Xiaomi Book Pro 14 2022 TM2117 (i5-1240P / Iris Xe / Tahoe 26), Lenovo Xiaoxin Pro 16 IHU 2021 (82L9)
 - More links (laptops): Dell Inspiron 7590 (vcvvvc / OpenCore), MSI GF63 Thin 9SCXR (rahulhingve / Sonoma & macOS 15), RedmiBook Pro 15S 2021 (wahaha1024 / R5-5600H / Sequoia 15.8.3)
 - New desktops: none (this batch is mostly laptop EFIs; no new desktops or mini PCs added)
 - New drivers & tools: none (no new drivers or tools in this batch; only notes such as the WTLWireless rename)
@@ -818,6 +818,7 @@ Laptops
 
 | Model                           | Repository                                                     | Guide                                                     | Notes                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Lenovo XiaoXin Pro 16 IHU 2021 (82L9) | [Link](https://github.com/iUrsa/OC-EFI-for-XiaoXin-Pro-16IHU-2021) | | i5-11300H / Iris Xe 9A49 / WhateverXe 0.8.6 / ALC257 / AX201 / OC 1.0.8 / MacBookPro16,2 |
 | I2000 | [Link](https://github.com/runofftheearth/lenovo-xiaoxinI2000-hackintosh-Catalina) |  | i7-5500U |
 | i510210u | [Link](https://github.com/unknxwnwxrld/Thinkpad-e15-i510210u-hackintosh) |  | i510210u |
 | Lenovo B50-80 80EW | [Link](https://github.com/moneaalhad/LenovoB50.80_Hackintosh) |  |  |
