@@ -20,6 +20,7 @@ MAP_FILE = Path(__file__).resolve().parent / "readme_en_map.tsv"
 RULES = [
     (r"^- 新增机型（笔记本，第二批）：", "- New laptop models (second batch): "),
     (r"^- 新增机型（笔记本）：", "- New laptop models: "),
+    (r"^- 新增分类（ARM / Android 平板）：", "- New category (ARM / Android Tablet): "),
     (r"^- 新增机型（第二批）：", "- New models (second batch): "),
     (r"^- 新增机型：", "- New models: "),
     (r"^- 新增台式机（第二批）：", "- New desktops (second batch): "),

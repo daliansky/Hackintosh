@@ -18,6 +18,45 @@
      - 本批无新增台式机或迷你主机（本批以笔记本 EFI 为主）
    - 新增驱动 & 工具：
      - 本批无新增驱动或工具
+   - 新增分类（ARM / Android 平板）：
+     - OPPO Pad Mini（OPD2515，GuangYiDing/OPPO-Pad-Mini-macOS-Release / SM8845P / Adreno 825 / 8.8" 2.5K 144Hz OLED / macOS 27.3 原生，含启动镜像与双启指南）
+     - 一加平板 2 Pro（OPD2413，yzddmr6/onepluspad-2pro-macos / 骁龙 8 至尊版 SM8750 / Adreno 830 / macOS 27.3 26C62 / TurnipMetal）
+     - 小米平板 8 Pro（piano，lenzhang/UniXNU-xiaomipad8pro / SM8750 / Adreno 830 / macOS 27.3 k27 EL1 Gunyah）
+     - 小米平板 6S Pro（sheng，UniXNU/UniXNU-sheng / SM8550 / Adreno 740 / macOS 27，进行中）
+     - 联想小新 Pad Pro GT（TB710FU，limingerf/UniXNU-tb710fu / SM8650Q-AB / macOS 27 干净 bring-up）
+     - 一加平板 3 Pro（iceland / OPD2513，zhangxucheng018/UniXNU-iceland / SM8850P / macOS 27 arm64e）
+     - 小米平板 6S Pro（sheng）三系统冷启（mccding/UniXNU-xiaomipad6spro / SM8550 / macOS 27.3 + Debian + HyperOS 冷启）
+     - 一加平板 Pro（caihong / OPD2404，breezeczz/UniXNU-caihong / SM8650 / Adreno 750 NativeMetal 16 KiB）
+     - 三星 Galaxy Tab S8（SM-X700，Jakjjeong/UniXNU-gts8wifi / 骁龙 8 Gen 2 / macOS 27.3 实验性）
+     - 小米平板 5（nabu，Lux12138/unixnu-nabu / SM8250-AC / Adreno 660 / GitHub Actions 构建 XNU）
+     - OPPO Pad Mini（OPD2515）iPadOS arm64e（nansi00/UniXNU-opd2515 / SM8845P / iPadOS 27 arm64e UniXNU Format-2）
+     - 联想拯救者 Y700 四代（TB322FU，miaoyu114514-coder/Y700-macOS / SM8750P / 触控·双 USB-C·音频·背光）
+     - 小米平板 7 / POCO Pad X1（uke，TongHuaQWQ/macOS-ForUke / SM7675 / Adreno 732 / 16K macOS 27.3）
+     - 小米平板 7S Pro（violin / XRING O1，liang1228/UniXNU-violin / XRING O1 / UniXNU 移植）
+     - 小米平板 6 Max 14（pad6max / yudi，a414339491-source/xiaomi-pad6max-macos / SM8475 / Adreno 730 / 120Hz / macOS 27.3）
+     - 一加平板 4（iceland / SM8850，mzakamin-hub/UniXNU-iceland / SM8850 / macOS 27.3）
+     - 小米平板 6 Pro（liuqin，verssionhack/UniXNU-liuqin / SM8475 / macOS 27.3）
+     - 小米平板 5 Pro Wi-Fi（elish，hpadmx/UniXNU-elish / SM8250-AC / iPadOS bring-up）
+     - OPPO Pad Mini（OPD2515）Alor（Axiang-dev/UniXNU-opd2515 / SM8845P / UniXNU 板级移植）
+     - 小米平板 6 Pro（liuqin）iPadOS（document97/UniXNU-liuqin / SM8475 / iPadOS 移植）
+     - 小米平板 5 Pro Wi-Fi（elish）XNU（elish-XNU/UniXNU-elish / SM8250-AC / XNU·iPadOS 17）
+     - 联想小新 Pad Pro 12.7 2025（TB375FC，liimagination/UniXNU-tb375fc / MT6897 / macOS 27.3 Desktop）
+     - 联想拯救者 Y700 三代（TB321FU，Nothing1024/y700-gen3-macos / SM8650P / macOS 27.3 arm64e）
+     - 联想拯救者 Y700 五代（TB323FU，juniorWee/y700-gen5-macos / SM8850P / 165Hz / macOS 27.3）
+     - 联想拯救者 Y700 四代（TB322FC，chenyuhao0628/legion-y700-gen4-macos / SM8750P / macOS 27.3 裸机 bring-up）
+     - 联想拯救者 Y700 四代（TB322FC）26C5035r（5aaee9/tb322fc-unixnu-macos / SM8750P / macOS 27.3 26C5035r）
+     - 小米平板 6 Max 14（yudi）UniXNU（Jones119/UniXNU-yudi / SM8475 / Adreno 730）
+     - 联想拯救者 Y700 二代（TB320FC，epiloguess/UniXNU-asphalt / SM8475 / macOS 27.3）
+     - 联想小新 Pad Pro GT（TB710FU）双启（ZHUYAOXI/tb710fu-dualboot / SM8650Q-AB / Android 16 + macOS 27.3 双启）
+   - ARM / Android 平板相关资源：
+     - CrossDarwin/macOS-ForSheng（小米平板 6S Pro sheng macOS 26.5 实测）
+     - zus12873/unixnu-huanmeng（sheng macOS 27.3 bring-up 工作区·文档·脚本·多仓同步）
+     - InYvn/mipad-dp-touch（小米焦点触控笔 Pro DP-in 触控适配）
+     - L245T/mipad2mac（小米平板 9 Pro Max DP-in 笔 HID 适配）
+     - witheredAd/UniKeys（UniXNU iPadOS 风格多点触控屏上键盘）
+     - JreeyPang/jreey-xiaomipad8pro-macos27-3（小米平板 8 Pro WSL2 构建原生 macOS 27.3 指南）
+     - YF-97/sheng-macos-cn306-guide（小米平板 6S Pro 国行 12GB macOS 27.3 实测指南）
+     - UniXNU 组织主仓库与 NativeMetal / AdrenoMetal / Adreno740 / uefi-sheng / Ath12kWifi / QcomBaseband / UniXNU-fuxi / DarwinBoot / ArmCpu / GopFramebuffer / ArmVirtPlatform 等 ARM 设备支持框架与驱动
    - 未收录：iZotope 3 个音频软件仓库（ahmedmorozov/izotope-rx-11-advanced、oksanaworks23/izotope-rx-11-standard、reporockgrey/izotope-rx-11-elements）、madesukradi00/AdvanWorkplus-Hackintosh（EFI 为加密 .7z 需密码，锁 Tahoe 25G229）、zeroproj/GeminiLake-Hackintosh（998B 实验项目）、rjnetwork212/RJ_Hackintosh（空壳模板）、ammarsi274/WiFi-Mode-Switcher（仅切换 itlwm/ForbiddenItlwm，README 标 Warning: experimental）、Jay-Jayismyname1/Hackintosh-MSI-GF63-11SC（1392B 个人 checklist）、zimboU73/cs8409mac、zimboU73/qca9377mac（下载失败）、quickemu-project/quickemu、skai0o0/agents-hackintosh、la6su/hackintosh-cuda-vram、qmjy1/QBoot-Hackintosh、doleanhh/AlcorSDCardReader、gitcomit8/hackintosh-efi（空仓库）、aalmamunsikder/hackbook（Windows/Linux 端 OC EFI 生成器）；Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020 旧链接 301 重定向至更名后仓库（主分支为 GTX 1650 dGPU-only，OC 1.0.9 dev，macOS 15/26，legacy-igpu 已归档，驱动 Emilelu/nvidia-macos-driver + nvrmfb_vramsysmem=6），README 第 847 行保留旧链接；watchthelight-labs/WTLWireless 于 2026-11-10 由 WTLMtkWireless 更名（0.14.0 起 WTLWireless.kext + WTLWirelessNative + WTLWirelessBt；MT7927/RZ738 从 0.15.0 起需 mtk7927=1，尚未实机验证，README 所列 MT7921/7922/7920/7902 不支持），对应链接已在 README 第 2403 行
 
 - 2026年 12月 23日

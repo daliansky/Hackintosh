@@ -962,3 +962,64 @@ i7-11390H Tiger Lake-H35 / Iris Xe 8086:9A49 + MX450 10DE:1F97 / 32GB / ALC236 l
 i5-10400H Comet Lake-H / UHD 630 fb 0x3EA50009（Metal 3）/ 32GB DDR4-2933 / ALC236 layout 11（alcid=11 -igfxblr）/ I219-LM + CNVi / PrecisionHID I2C 触控板 / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1	i5-10400H Comet Lake-H / UHD 630 fb 0x3EA50009 (Metal 3) / 32GB DDR4-2933 / ALC236 layout 11 (alcid=11 -igfxblr) / I219-LM + CNVi / PrecisionHID I2C touchpad / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1
 i3-4030U Haswell / HD 4400 / 12GB DDR3 / CX20751/2 alcid=3 / RTL8723BE（无 Wi-Fi）/ 电池失效、睡眠未测 / OC 1.0.8 / Monterey 12.7.6 / MacBookPro11,4	i3-4030U Haswell / HD 4400 / 12GB DDR3 / CX20751/2 alcid=3 / RTL8723BE (no Wi-Fi) / battery dead, sleep untested / OC 1.0.8 / Monterey 12.7.6 / MacBookPro11,4
 i5-1240P / 16GB / 三星 2880×1800 OLED SDC416A 90Hz（GXT7863 触控板）/ Iris Xe 8086:46A6（WhateverXe 0.9.0-s0ix + Graphics 0.4.6 + AMFIAnchor 0.1.2 / Metal 2）/ AX211 ForbiddenItlwm 0.8.0（无 6GHz）/ TGLDmic 0.6.0 / S0ix 睡眠 / OC 1.0.8 / Tahoe 26 / MacBookPro16,1	i5-1240P / 16GB / Samsung 2880×1800 OLED SDC416A 90Hz (GXT7863 touchpad) / Iris Xe 8086:46A6 (WhateverXe 0.9.0-s0ix + Graphics 0.4.6 + AMFIAnchor 0.1.2 / Metal 2) / AX211 ForbiddenItlwm 0.8.0 (no 6GHz) / TGLDmic 0.6.0 / S0ix sleep / OC 1.0.8 / Tahoe 26 / MacBookPro16,1
+- 新增分类（ARM / Android 平板）：OPPO Pad Mini（OPD2515）、一加平板 2 Pro（OPD2413）、小米平板 8 Pro（piano）、小米平板 6S Pro（sheng）等 29 款 ARM / Android 平板 EFI 与 UniXNU 移植；另补 CrossDarwin/macOS-ForSheng、unixnu-huanmeng、mipad-dp-touch 等资源	- New category (ARM / Android Tablet): OPPO Pad Mini (OPD2515), OnePlus Pad 2 Pro (OPD2413), Xiaomi Pad 8 Pro (piano), Xiaomi Pad 6S Pro (sheng) and 29 more ARM / Android tablet EFIs and UniXNU ports; also added resources such as CrossDarwin/macOS-ForSheng, unixnu-huanmeng, mipad-dp-touch
+ARM / Android 平板	ARM / Android Tablet
+ARM / Android 平板相关资源	ARM / Android Tablet Related Resources
+SM8845P / Adreno 825 / 8.8" 2.5K 144Hz OLED / macOS 27.3 原生	SM8845P / Adreno 825 / 8.8" 2.5K 144Hz OLED / native macOS 27.3
+一加平板 2 Pro（OPD2413）	OnePlus Pad 2 Pro (OPD2413)
+骁龙 8 至尊版 / Adreno 830 / macOS 27.3（26C62）/ TurnipMetal	Snapdragon 8 Elite / Adreno 830 / macOS 27.3 (26C62) / TurnipMetal
+小米平板 8 Pro（piano）	Xiaomi Pad 8 Pro (piano)
+小米平板 6S Pro（sheng）	Xiaomi Pad 6S Pro (sheng)
+SM8550 / Adreno 740 / macOS 27（进行中）	SM8550 / Adreno 740 / macOS 27 (in progress)
+SM8650Q-AB / macOS 27 干净 bring-up	SM8650Q-AB / clean macOS 27 bring-up
+一加平板 3 Pro（iceland / OPD2513）	OnePlus Pad 3 Pro (iceland / OPD2513)
+小米平板 6S Pro（sheng）三系统冷启	Xiaomi Pad 6S Pro (sheng) 3-OS cold boot
+SM8550 / macOS 27.3 + Debian + HyperOS 冷启	SM8550 / macOS 27.3 + Debian + HyperOS cold boot
+一加平板 Pro（caihong / OPD2404）	OnePlus Pad Pro (caihong / OPD2404)
+骁龙 8 Gen 2 / macOS 27.3 实验性	Snapdragon 8 Gen 2 / macOS 27.3 (experimental)
+小米平板 5（nabu）	Xiaomi Pad 5 (nabu)
+SM8250-AC / Adreno 660 / GitHub Actions 构建 XNU	SM8250-AC / Adreno 660 / XNU built via GitHub Actions
+联想拯救者 Y700 四代（TB322FU）	Lenovo Legion Y700 Gen 4 (TB322FU)
+SM8750P / 触控·双 USB-C·音频·背光	SM8750P / touch · dual USB-C · audio · backlight
+小米平板 7 / POCO Pad X1（uke）	Xiaomi Pad 7 / POCO Pad X1 (uke)
+小米平板 7S Pro（violin / XRING O1）	Xiaomi Pad 7S Pro (violin / XRING O1)
+XRING O1 / UniXNU 移植	XRING O1 / UniXNU port
+小米平板 6 Max 14（pad6max / yudi）	Xiaomi Pad 6 Max 14 (pad6max / yudi)
+一加平板 4（iceland / SM8850）	OnePlus Pad 4 (iceland / SM8850)
+小米平板 6 Pro（liuqin）	Xiaomi Pad 6 Pro (liuqin)
+小米平板 5 Pro Wi-Fi（elish）	Xiaomi Pad 5 Pro Wi-Fi (elish)
+SM8845P / UniXNU 板级移植	SM8845P / UniXNU board port
+小米平板 6 Pro（liuqin）iPadOS	Xiaomi Pad 6 Pro (liuqin) iPadOS
+SM8475 / iPadOS 移植	SM8475 / iPadOS port
+小米平板 5 Pro Wi-Fi（elish）XNU	Xiaomi Pad 5 Pro Wi-Fi (elish) XNU
+联想拯救者 Y700 三代（TB321FU）	Lenovo Legion Y700 Gen 3 (TB321FU)
+联想拯救者 Y700 五代（TB323FU）	Lenovo Legion Y700 Gen 5 (TB323FU)
+联想拯救者 Y700 四代（TB322FC）	Lenovo Legion Y700 Gen 4 (TB322FC)
+SM8750P / macOS 27.3 裸机 bring-up	SM8750P / bare-metal macOS 27.3 bring-up
+联想拯救者 Y700 四代（TB322FC）26C5035r	Lenovo Legion Y700 Gen 4 (TB322FC) 26C5035r
+小米平板 6 Max 14（yudi）UniXNU	Xiaomi Pad 6 Max 14 (yudi) UniXNU
+联想拯救者 Y700 二代（TB320FC）	Lenovo Legion Y700 Gen 2 (TB320FC)
+联想小新 Pad Pro GT（TB710FU）双启	Lenovo Xiaoxin Pad Pro GT (TB710FU) dual boot
+SM8650Q-AB / Android 16 + macOS 27.3 双启	SM8650Q-AB / Android 16 + macOS 27.3 dual boot
+小米平板 6S Pro（sheng）macOS 26.5 实测	Xiaomi Pad 6S Pro (sheng) macOS 26.5 tested
+unixnu-huanmeng（sheng 工作区）	unixnu-huanmeng (sheng workspace)
+sheng macOS 27.3 bring-up 文档·脚本·多仓同步	sheng macOS 27.3 bring-up docs · scripts · multi-repo sync
+mipad-dp-touch（焦点触控笔）	mipad-dp-touch (Mi Focus stylus)
+小米焦点触控笔 Pro DP-in 触控适配	Mi Focus Stylus Pro DP-in touch adapter
+mipad2mac（笔输入）	mipad2mac (stylus input)
+小米平板 9 Pro Max DP-in 笔 HID 适配	Xiaomi Pad 9 Pro Max DP-in stylus HID adapter
+UniKeys（屏上键盘）	UniKeys (on-screen keyboard)
+UniXNU iPadOS 风格多点触控屏上键盘	UniXNU iPadOS-style multi-touch on-screen keyboard
+jreey-xiaomipad8pro 构建指南	jreey-xiaomipad8pro build guide
+小米平板 8 Pro WSL2 构建原生 macOS 27.3 指南	Xiaomi Pad 8 Pro WSL2 native macOS 27.3 build guide
+sheng-macos-cn306-guide（6S Pro 实测）	sheng-macos-cn306-guide (6S Pro tested)
+小米平板 6S Pro 国行 12GB macOS 27.3 实测指南	Xiaomi Pad 6S Pro CN 12GB macOS 27.3 tested guide
+UniXNU（组织主仓库）	UniXNU (org main repo)
+ARM 设备 macOS 支持框架	ARM device macOS support framework
+Adreno Metal 驱动	Adreno Metal driver
+高通 Wi-Fi	Qualcomm Wi-Fi
+高通基带	Qualcomm baseband
+fuxi 设备	fuxi device
+启动	boot
+GOP 帧缓冲	GOP framebuffer
+ARM 虚拟平台	ARM virtual platform

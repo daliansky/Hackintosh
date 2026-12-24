@@ -16,6 +16,7 @@
 - 补充链接（笔记本）：Dell Inspiron 7590（vcvvvc / OpenCore）、MSI GF63 Thin 9SCXR（rahulhingve / Sonoma & macOS 15）、RedmiBook Pro 15S 2021（wahaha1024 / R5-5600H / Sequoia 15.8.3）
 - 新增台式机：无（本批以笔记本 EFI 为主，未新增台式机与迷你主机条目）
 - 新增驱动 & 工具：无（本批无新增驱动或工具，仅记录 WTLWireless 更名等说明）
+- 新增分类（ARM / Android 平板）：OPPO Pad Mini（OPD2515）、一加平板 2 Pro（OPD2413）、小米平板 8 Pro（piano）、小米平板 6S Pro（sheng）等 29 款 ARM / Android 平板 EFI 与 UniXNU 移植；另补 CrossDarwin/macOS-ForSheng、unixnu-huanmeng、mipad-dp-touch 等资源
 - 以下为 12月23日 更新
 - 新增机型（笔记本）：Acer Nitro 5 AN515-57（i7-11800H / UHD 0x9A60 / WhateverXe 0.8.7 / Tahoe 26）、Dell i5-1240P（Iris Xe / WhateverXe 0.8.0 / Tahoe 26.7.4）、Compaq Presario CQ42-160TU（i7 M 620 / Iron Lake）、Huawei MateBook E 2023（i7-1260U / Iris Xe / Tahoe 26.7.1）、Lenovo ThinkBook 16 G8 IRL（Core 5 210H / Sequoia 15.8.4）、ThinkBook 14 G6 IRL（i5-13500H / WhateverXe 0.9.0 / Tahoe 26.7.4）、ThinkBook 16p Gen 6 ADR（Ryzen 9 9955HX + RTX 5060 / Sequoia 15.8.3）、三星 Galaxy Book Flex 930QCG（i5-1035G4 / Tahoe）、Eve V 2017（Core m3-7Y30 / HD 615 / Tahoe 26.7.4）
 - 补充链接（笔记本）：HUAWEI MateBook D16 2024（Miemdert / PercentualeReale / SogliaBatteria）、Huawei MateBook 14 2024（blackrion / matebook-hackintosh）、ThinkPad X1 Carbon 6th Gen（Jarvisnguyen99）、Acer Nitro V15 RTX 4050（sasiskax41）
@@ -60,6 +61,7 @@
   - [Other 其它](#other-其它)
     - [NVIDIA 机型（笔记本）](#nvidia-机型笔记本)
   - [笔记本更多的机型](#笔记本更多的机型)
+  - [ARM / Android 平板](#arm-android-平板)
   - [笔记本相关资源](#笔记本相关资源)
 - [台式机](#台式机)
 - [AMD Ryzen](#amd-ryzen)
@@ -1429,6 +1431,40 @@
 | **更多机型** | [链接](https://github.com/sqlsec/clover) |          | 引用自：国光之前维护的仓库                                            |
 |              | [链接](https://zhih.me/hackintosh/#/)    |          | 底噪出品：**[one-key-hidpi](https://github.com/xzhih/one-key-hidpi)** |
 
+### ARM / Android 平板
+
+| 机型名称 | 发布地址 | 教程地址 | 备注 |
+| --- | --- | --- | --- |
+| OPPO Pad Mini（OPD2515） | [链接](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | | SM8845P / Adreno 825 / 8.8" 2.5K 144Hz OLED / macOS 27.3 原生 |
+| 一加平板 2 Pro（OPD2413） | [链接](https://github.com/yzddmr6/onepluspad-2pro-macos) | | 骁龙 8 至尊版 / Adreno 830 / macOS 27.3（26C62）/ TurnipMetal |
+| 小米平板 8 Pro（piano） | [链接](https://github.com/lenzhang/UniXNU-xiaomipad8pro) | | SM8750 / Adreno 830 / macOS 27.3 k27 EL1 Gunyah |
+| 小米平板 6S Pro（sheng） | [链接](https://github.com/UniXNU/UniXNU-sheng) | | SM8550 / Adreno 740 / macOS 27（进行中） |
+| 联想小新 Pad Pro GT（TB710FU） | [链接](https://github.com/limingerf/UniXNU-tb710fu) | | SM8650Q-AB / macOS 27 干净 bring-up |
+| 一加平板 3 Pro（iceland / OPD2513） | [链接](https://github.com/zhangxucheng018/UniXNU-iceland) | | SM8850P / macOS 27（arm64e） |
+| 小米平板 6S Pro（sheng）三系统冷启 | [链接](https://github.com/mccding/UniXNU-xiaomipad6spro) | | SM8550 / macOS 27.3 + Debian + HyperOS 冷启 |
+| 一加平板 Pro（caihong / OPD2404） | [链接](https://github.com/breezeczz/UniXNU-caihong) | | SM8650 / Adreno 750 NativeMetal 16 KiB |
+| 三星 Galaxy Tab S8（SM-X700） | [链接](https://github.com/Jakjjeong/UniXNU-gts8wifi) | | 骁龙 8 Gen 2 / macOS 27.3 实验性 |
+| 小米平板 5（nabu） | [链接](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / GitHub Actions 构建 XNU |
+| OPPO Pad Mini（OPD2515）iPadOS arm64e | [链接](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e（UniXNU Format-2） |
+| 联想拯救者 Y700 四代（TB322FU） | [链接](https://github.com/miaoyu114514-coder/Y700-macOS) | | SM8750P / 触控·双 USB-C·音频·背光 |
+| 小米平板 7 / POCO Pad X1（uke） | [链接](https://github.com/TongHuaQWQ/macOS-ForUke) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
+| 小米平板 7S Pro（violin / XRING O1） | [链接](https://github.com/liang1228/UniXNU-violin) | | XRING O1 / UniXNU 移植 |
+| 小米平板 6 Max 14（pad6max / yudi） | [链接](https://github.com/a414339491-source/xiaomi-pad6max-macos) | | SM8475 / Adreno 730 / 120Hz / macOS 27.3 |
+| 一加平板 4（iceland / SM8850） | [链接](https://github.com/mzakamin-hub/UniXNU-iceland) | | SM8850 / macOS 27.3 |
+| 小米平板 6 Pro（liuqin） | [链接](https://github.com/verssionhack/UniXNU-liuqin) | | SM8475 / macOS 27.3 |
+| 小米平板 5 Pro Wi-Fi（elish） | [链接](https://github.com/hpadmx/UniXNU-elish) | | SM8250-AC / iPadOS bring-up |
+| OPPO Pad Mini（OPD2515）Alor | [链接](https://github.com/Axiang-dev/UniXNU-opd2515) | | SM8845P / UniXNU 板级移植 |
+| 小米平板 6 Pro（liuqin）iPadOS | [链接](https://github.com/document97/UniXNU-liuqin) | | SM8475 / iPadOS 移植 |
+| 小米平板 5 Pro Wi-Fi（elish）XNU | [链接](https://github.com/elish-XNU/UniXNU-elish) | | SM8250-AC / XNU·iPadOS 17 |
+| 联想小新 Pad Pro 12.7 2025（TB375FC） | [链接](https://github.com/liimagination/UniXNU-tb375fc) | | MT6897 / macOS 27.3 Desktop |
+| 联想拯救者 Y700 三代（TB321FU） | [链接](https://github.com/Nothing1024/y700-gen3-macos) | | SM8650P / macOS 27.3 arm64e |
+| 联想拯救者 Y700 五代（TB323FU） | [链接](https://github.com/juniorWee/y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
+| 联想拯救者 Y700 四代（TB322FC） | [链接](https://github.com/chenyuhao0628/legion-y700-gen4-macos) | | SM8750P / macOS 27.3 裸机 bring-up |
+| 联想拯救者 Y700 四代（TB322FC）26C5035r | [链接](https://github.com/5aaee9/tb322fc-unixnu-macos) | | SM8750P / macOS 27.3（26C5035r） |
+| 小米平板 6 Max 14（yudi）UniXNU | [链接](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
+| 联想拯救者 Y700 二代（TB320FC） | [链接](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
+| 联想小新 Pad Pro GT（TB710FU）双启 | [链接](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 双启 |
+
 ### 笔记本相关资源
 
 | **笔记本相关资源**   |                                                |                                                              |                                                              |
@@ -1444,6 +1480,30 @@
 |                      | **PCIe** 接口                                  | **博通**：BCM94331CD、BCM94322MC、[BCM94360CD](https://hackintosher.taobao.com) | **高通**：AR5BXB72、AR5BXB92、AR5BXB112                      |
 |                      | **M.2** 接口                                   | **博通**：BCM94352Z(AE)、DW1560，DW1830<br />BCM94350Z(AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
 |                      | **USB** 无线网卡                               | **RealTek 系列**                                                 | [链接](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [链接](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [链接](https://github.com/ozzylac/RTL8852AU-macOS) |
+
+### ARM / Android 平板相关资源
+
+| 机型名称 | 发布地址 | 教程地址 | 备注 |
+| --- | --- | --- | --- |
+| CrossDarwin / macOS-ForSheng | [链接](https://github.com/CrossDarwin/macOS-ForSheng) | | 小米平板 6S Pro（sheng）macOS 26.5 实测 |
+| unixnu-huanmeng（sheng 工作区） | [链接](https://github.com/zus12873/unixnu-huanmeng) | | sheng macOS 27.3 bring-up 文档·脚本·多仓同步 |
+| mipad-dp-touch（焦点触控笔） | [链接](https://github.com/InYvn/mipad-dp-touch) | | 小米焦点触控笔 Pro DP-in 触控适配 |
+| mipad2mac（笔输入） | [链接](https://github.com/L245T/mipad2mac) | | 小米平板 9 Pro Max DP-in 笔 HID 适配 |
+| UniKeys（屏上键盘） | [链接](https://github.com/witheredAd/UniKeys) | | UniXNU iPadOS 风格多点触控屏上键盘 |
+| jreey-xiaomipad8pro 构建指南 | [链接](https://github.com/JreeyPang/jreey-xiaomipad8pro-macos27-3) | | 小米平板 8 Pro WSL2 构建原生 macOS 27.3 指南 |
+| sheng-macos-cn306-guide（6S Pro 实测） | [链接](https://github.com/YF-97/sheng-macos-cn306-guide) | | 小米平板 6S Pro 国行 12GB macOS 27.3 实测指南 |
+| UniXNU（组织主仓库） | [链接](https://github.com/UniXNU/UniXNU) | | ARM 设备 macOS 支持框架 |
+| NativeMetal | [链接](https://github.com/UniXNU/NativeMetal) | | Adreno Metal 驱动 |
+| AdrenoMetal | [链接](https://github.com/UniXNU/AdrenoMetal) | | Adreno Metal |
+| Adreno740 | [链接](https://github.com/UniXNU/Adreno740) | | Adreno 740 |
+| uefi-sheng | [链接](https://github.com/UniXNU/uefi-sheng) | | sheng UEFI |
+| Ath12kWifi | [链接](https://github.com/UniXNU/Ath12kWifi) | | 高通 Wi-Fi |
+| QcomBaseband | [链接](https://github.com/UniXNU/QcomBaseband) | | 高通基带 |
+| UniXNU-fuxi | [链接](https://github.com/UniXNU/UniXNU-fuxi) | | fuxi 设备 |
+| DarwinBoot | [链接](https://github.com/UniXNU/DarwinBoot) | | 启动 |
+| ArmCpu | [链接](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
+| GopFramebuffer | [链接](https://github.com/UniXNU/GopFramebuffer) | | GOP 帧缓冲 |
+| ArmVirtPlatform | [链接](https://github.com/UniXNU/ArmVirtPlatform) | | ARM 虚拟平台 |
 
 ## 台式机
 

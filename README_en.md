@@ -16,6 +16,7 @@ Last updated: December 24, 2026
 - More links (laptops): Dell Inspiron 7590 (vcvvvc / OpenCore), MSI GF63 Thin 9SCXR (rahulhingve / Sonoma & macOS 15), RedmiBook Pro 15S 2021 (wahaha1024 / R5-5600H / Sequoia 15.8.3)
 - New desktops: none (this batch is mostly laptop EFIs; no new desktops or mini PCs added)
 - New drivers & tools: none (no new drivers or tools in this batch; only notes such as the WTLWireless rename)
+- New category (ARM / Android Tablet): OPPO Pad Mini (OPD2515), OnePlus Pad 2 Pro (OPD2413), Xiaomi Pad 8 Pro (piano), Xiaomi Pad 6S Pro (sheng) and 29 more ARM / Android tablet EFIs and UniXNU ports; also added resources such as CrossDarwin/macOS-ForSheng, unixnu-huanmeng, mipad-dp-touch
 - December 23 update
 - New laptop models: Acer Nitro 5 AN515-57 (i7-11800H / UHD 0x9A60 / WhateverXe 0.8.7 / Tahoe 26), Dell i5-1240P (Iris Xe / WhateverXe 0.8.0 / Tahoe 26.7.4), Compaq Presario CQ42-160TU (i7 M 620 / Iron Lake), Huawei MateBook E 2023 (i7-1260U / Iris Xe / Tahoe 26.7.1), Lenovo ThinkBook 16 G8 IRL (Core 5 210H / Sequoia 15.8.4), ThinkBook 14 G6 IRL (i5-13500H / WhateverXe 0.9.0 / Tahoe 26.7.4), ThinkBook 16p Gen 6 ADR (Ryzen 9 9955HX + RTX 5060 / Sequoia 15.8.3), Samsung Galaxy Book Flex 930QCG (i5-1035G4 / Tahoe), Eve V 2017 (Core m3-7Y30 / HD 615 / Tahoe 26.7.4)
 - More links (laptops): HUAWEI MateBook D16 2024 (Miemdert / PercentualeReale / SogliaBatteria), Huawei MateBook 14 2024 (blackrion / matebook-hackintosh), ThinkPad X1 Carbon 6th Gen (Jarvisnguyen99), Acer Nitro V15 RTX 4050 (sasiskax41)
@@ -60,6 +61,7 @@ Laptops
   - [Other](#other)
     - [NVIDIA models (laptops)](#nvidia-models-laptops)
   - [More laptop models](#more-laptop-models)
+  - [ARM / Android Tablet](#arm-android-tablet)
   - [Laptop resources](#laptop-resources)
 - [Desktops](#desktops)
 - [AMD Ryzen](#amd-ryzen)
@@ -1429,6 +1431,40 @@ Laptops
 | **More models** | [Link](https://github.com/sqlsec/clover) |          | Quoted from a repository previously maintained by guangguang                                            |
 |              | [Link](https://zhih.me/hackintosh/#/)    |          | By DiZao: **[one-key-hidpi](https://github.com/xzhih/one-key-hidpi)** |
 
+### ARM / Android Tablet
+
+| Model | Repository | Guide | Notes |
+| --- | --- | --- | --- |
+| OPPO Pad Mini (OPD2515) | [Link](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | | SM8845P / Adreno 825 / 8.8" 2.5K 144Hz OLED / native macOS 27.3 |
+| OnePlus Pad 2 Pro (OPD2413) | [Link](https://github.com/yzddmr6/onepluspad-2pro-macos) | | Snapdragon 8 Elite / Adreno 830 / macOS 27.3 (26C62) / TurnipMetal |
+| Xiaomi Pad 8 Pro (piano) | [Link](https://github.com/lenzhang/UniXNU-xiaomipad8pro) | | SM8750 / Adreno 830 / macOS 27.3 k27 EL1 Gunyah |
+| Xiaomi Pad 6S Pro (sheng) | [Link](https://github.com/UniXNU/UniXNU-sheng) | | SM8550 / Adreno 740 / macOS 27 (in progress) |
+| LenovoXiaoxin Pad Pro GT (TB710FU) | [Link](https://github.com/limingerf/UniXNU-tb710fu) | | SM8650Q-AB / clean macOS 27 bring-up |
+| OnePlus Pad 3 Pro (iceland / OPD2513) | [Link](https://github.com/zhangxucheng018/UniXNU-iceland) | | SM8850P / macOS 27 (arm64e) |
+| Xiaomi Pad 6S Pro (sheng) 3-OS cold boot | [Link](https://github.com/mccding/UniXNU-xiaomipad6spro) | | SM8550 / macOS 27.3 + Debian + HyperOS cold boot |
+| OnePlus Pad Pro (caihong / OPD2404) | [Link](https://github.com/breezeczz/UniXNU-caihong) | | SM8650 / Adreno 750 NativeMetal 16 KiB |
+| Samsung Galaxy Tab S8 (SM-X700) | [Link](https://github.com/Jakjjeong/UniXNU-gts8wifi) | | Snapdragon 8 Gen 2 / macOS 27.3 (experimental) |
+| Xiaomi Pad 5 (nabu) | [Link](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / XNU built via GitHub Actions |
+| OPPO Pad Mini (OPD2515)iPadOS arm64e | [Link](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e (UniXNU Format-2) |
+| Lenovo Legion Y700 Gen 4 (TB322FU) | [Link](https://github.com/miaoyu114514-coder/Y700-macOS) | | SM8750P / touch · dual USB-C · audio · backlight |
+| Xiaomi Pad 7 / POCO Pad X1 (uke) | [Link](https://github.com/TongHuaQWQ/macOS-ForUke) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
+| Xiaomi Pad 7S Pro (violin / XRING O1) | [Link](https://github.com/liang1228/UniXNU-violin) | | XRING O1 / UniXNU port |
+| Xiaomi Pad 6 Max 14 (pad6max / yudi) | [Link](https://github.com/a414339491-source/xiaomi-pad6max-macos) | | SM8475 / Adreno 730 / 120Hz / macOS 27.3 |
+| OnePlus Pad 4 (iceland / SM8850) | [Link](https://github.com/mzakamin-hub/UniXNU-iceland) | | SM8850 / macOS 27.3 |
+| Xiaomi Pad 6 Pro (liuqin) | [Link](https://github.com/verssionhack/UniXNU-liuqin) | | SM8475 / macOS 27.3 |
+| Xiaomi Pad 5 Pro Wi-Fi (elish) | [Link](https://github.com/hpadmx/UniXNU-elish) | | SM8250-AC / iPadOS bring-up |
+| OPPO Pad Mini (OPD2515)Alor | [Link](https://github.com/Axiang-dev/UniXNU-opd2515) | | SM8845P / UniXNU board port |
+| Xiaomi Pad 6 Pro (liuqin) iPadOS | [Link](https://github.com/document97/UniXNU-liuqin) | | SM8475 / iPadOS port |
+| Xiaomi Pad 5 Pro Wi-Fi (elish) XNU | [Link](https://github.com/elish-XNU/UniXNU-elish) | | SM8250-AC / XNU·iPadOS 17 |
+| LenovoXiaoxin Pad Pro 12.7 2025 (TB375FC) | [Link](https://github.com/liimagination/UniXNU-tb375fc) | | MT6897 / macOS 27.3 Desktop |
+| Lenovo Legion Y700 Gen 3 (TB321FU) | [Link](https://github.com/Nothing1024/y700-gen3-macos) | | SM8650P / macOS 27.3 arm64e |
+| Lenovo Legion Y700 Gen 5 (TB323FU) | [Link](https://github.com/juniorWee/y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
+| Lenovo Legion Y700 Gen 4 (TB322FC) | [Link](https://github.com/chenyuhao0628/legion-y700-gen4-macos) | | SM8750P / bare-metal macOS 27.3 bring-up |
+| Lenovo Legion Y700 Gen 4 (TB322FC) 26C5035r | [Link](https://github.com/5aaee9/tb322fc-unixnu-macos) | | SM8750P / macOS 27.3 (26C5035r) |
+| Xiaomi Pad 6 Max 14 (yudi) UniXNU | [Link](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
+| Lenovo Legion Y700 Gen 2 (TB320FC) | [Link](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
+| Lenovo Xiaoxin Pad Pro GT (TB710FU) dual boot | [Link](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 dual boot |
+
 ### Laptop resources
 
 | **Laptop resources**   |                                                |                                                              |                                                              |
@@ -1444,6 +1480,30 @@ Laptops
 |                      | **PCIe** slot                                  | **Broadcom**: BCM94331CD, BCM94322MC, [BCM94360CD](https://hackintosher.taobao.com) | **Qualcomm**: AR5BXB72, AR5BXB92, AR5BXB112                      |
 |                      | **M.2** slot                                   | **Broadcom**: BCM94352Z (AE), DW1560, DW1830<br />BCM94350Z (AE)/[DW1820A](https://hackintosher.taobao.com)<br />BCM94360Z3 / [BCM94360Z4](https://hackintosher.taobao.com) |                                                              |
 |                      | **USB** Wi-Fi card                               | **Realtek series**                                                 | [Link](https://github.com/chris1111/Wireless-USB-Adapter-Clover) [Link](https://github.com/chris1111/Wireless-USB-OC-Big-Sur-Adapter) [Link](https://github.com/ozzylac/RTL8852AU-macOS) |
+
+### ARM / Android Tablet Related Resources
+
+| Model | Repository | Guide | Notes |
+| --- | --- | --- | --- |
+| CrossDarwin / macOS-ForSheng | [Link](https://github.com/CrossDarwin/macOS-ForSheng) | | Xiaomi Pad 6S Pro (sheng) macOS 26.5 tested |
+| unixnu-huanmeng (sheng workspace) | [Link](https://github.com/zus12873/unixnu-huanmeng) | | sheng macOS 27.3 bring-up docs · scripts · multi-repo sync |
+| mipad-dp-touch (Mi Focus stylus) | [Link](https://github.com/InYvn/mipad-dp-touch) | | Mi Focus Stylus Pro DP-in touch adapter |
+| mipad2mac (stylus input) | [Link](https://github.com/L245T/mipad2mac) | | Xiaomi Pad 9 Pro Max DP-in stylus HID adapter |
+| UniKeys (on-screen keyboard) | [Link](https://github.com/witheredAd/UniKeys) | | UniXNU iPadOS-style multi-touch on-screen keyboard |
+| jreey-xiaomipad8pro build guide | [Link](https://github.com/JreeyPang/jreey-xiaomipad8pro-macos27-3) | | Xiaomi Pad 8 Pro WSL2 native macOS 27.3 build guide |
+| sheng-macos-cn306-guide (6S Pro tested) | [Link](https://github.com/YF-97/sheng-macos-cn306-guide) | | Xiaomi Pad 6S Pro CN 12GB macOS 27.3 tested guide |
+| UniXNU (org main repo) | [Link](https://github.com/UniXNU/UniXNU) | | ARM device macOS support framework |
+| NativeMetal | [Link](https://github.com/UniXNU/NativeMetal) | | Adreno Metal driver |
+| AdrenoMetal | [Link](https://github.com/UniXNU/AdrenoMetal) | | Adreno Metal |
+| Adreno740 | [Link](https://github.com/UniXNU/Adreno740) | | Adreno 740 |
+| uefi-sheng | [Link](https://github.com/UniXNU/uefi-sheng) | | sheng UEFI |
+| Ath12kWifi | [Link](https://github.com/UniXNU/Ath12kWifi) | | Qualcomm Wi-Fi |
+| QcomBaseband | [Link](https://github.com/UniXNU/QcomBaseband) | | Qualcomm baseband |
+| UniXNU-fuxi | [Link](https://github.com/UniXNU/UniXNU-fuxi) | | fuxi device |
+| DarwinBoot | [Link](https://github.com/UniXNU/DarwinBoot) | | boot |
+| ArmCpu | [Link](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
+| GopFramebuffer | [Link](https://github.com/UniXNU/GopFramebuffer) | | GOP framebuffer |
+| ArmVirtPlatform | [Link](https://github.com/UniXNU/ArmVirtPlatform) | | ARM virtual platform |
 
 ## Desktops
 
