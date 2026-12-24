@@ -10,8 +10,13 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 23, 2026
+Last updated: December 24, 2026
 
+- New laptop models: ASUS Vivobook 14 X1404ZA (i5-1235U / Iris Xe / WhateverXe 0.7.0 / MT7902), ASUS ExpertBook B1 B1403CVA (Core 5 120U / Iris Xe / WhateverXe 0.9.0 / Tahoe 26.7.5), ASUS Vivobook 15 OLED K3502ZA (NootedGreen v32 / Tahoe 26.7.1), Dell Inspiron 15 5510 (i7-11390H / Iris Xe + MX450 / Tahoe 26.7.3), Dell Precision 3551 (i5-10400H / UHD 630 / Sequoia 15.8.3), Lenovo G50-70 (i3-4030U / HD 4400 / Monterey 12.7.6), Xiaomi Book Pro 14 2022 TM2117 (i5-1240P / Iris Xe / Tahoe 26)
+- More links (laptops): Dell Inspiron 7590 (vcvvvc / OpenCore), MSI GF63 Thin 9SCXR (rahulhingve / Sonoma & macOS 15), RedmiBook Pro 15S 2021 (wahaha1024 / R5-5600H / Sequoia 15.8.3)
+- New desktops: none (this batch is mostly laptop EFIs; no new desktops or mini PCs added)
+- New drivers & tools: none (no new drivers or tools in this batch; only notes such as the WTLWireless rename)
+- December 23 update
 - New laptop models: Acer Nitro 5 AN515-57 (i7-11800H / UHD 0x9A60 / WhateverXe 0.8.7 / Tahoe 26), Dell i5-1240P (Iris Xe / WhateverXe 0.8.0 / Tahoe 26.7.4), Compaq Presario CQ42-160TU (i7 M 620 / Iron Lake), Huawei MateBook E 2023 (i7-1260U / Iris Xe / Tahoe 26.7.1), Lenovo ThinkBook 16 G8 IRL (Core 5 210H / Sequoia 15.8.4), ThinkBook 14 G6 IRL (i5-13500H / WhateverXe 0.9.0 / Tahoe 26.7.4), ThinkBook 16p Gen 6 ADR (Ryzen 9 9955HX + RTX 5060 / Sequoia 15.8.3), Samsung Galaxy Book Flex 930QCG (i5-1035G4 / Tahoe), Eve V 2017 (Core m3-7Y30 / HD 615 / Tahoe 26.7.4)
 - More links (laptops): HUAWEI MateBook D16 2024 (Miemdert / PercentualeReale / SogliaBatteria), Huawei MateBook 14 2024 (blackrion / matebook-hackintosh), ThinkPad X1 Carbon 6th Gen (Jarvisnguyen99), Acer Nitro V15 RTX 4050 (sasiskax41)
 - New desktops: MSI B760 / i5-12400F + RX 6600 XT (Sequoia 15 + Tahoe 26 dual EFI / MacPro7,1); more links: HP EliteDesk 800 G4 DM (lizanyang3), Lenovo Yoga Slim 7x (Humboldt-Zh / iCloud Fix)
@@ -21,13 +26,6 @@ Last updated: December 23, 2026
 - Added links (laptops): Asus VivoBook A412F (Galaxon2710), Lenovo IdeaPad Flex 5 14ITL05 (nerdjb x2), ThinkPad T14 Gen 1 (Baio1977), Lenovo XiaoXin Pro 13 2019/2020 (guoymai), Dynabook X40-J (IMTEKMO), RedmiBook Pro 15S 2021 (akwangl), CHUWI Minibook (maxexcloo), Google Pixelbook Go (o2606063-cyber)
 - New desktops & mini PCs: ASRock Z690 PG Riptide (i7-12700KF / RX 5700 XT), HP Z2 G5 SFF (QTB3 ES / WX 4100 / Sonoma 14.8.9), CWWK P6 N150 (WhateverXe / Tahoe); added links: Asus TUF Z490 Plus, minisforum U820, MSI MPG Z390 Gaming Plus
 - New drivers & tools: AirportMarvell (Marvell 88W8897 Wi-Fi driver), GXFP5130-macOS (Huawei power-button fingerprint), Windows Hello support (IR face unlock), SmoothBacklight (backlight fade), penbridge (Wacom pressure), BlueToolFixupAPFSVerifyFixup, WakeKeyPressFix, X1EControlBar / X1EAudio-MicNS (Yoga Slim 7x), HP-Monitor, Isengard LCD, RX 7700 XT driver
-- December 21 update
-- New laptop models: Intel N95 (Sonoma), HONOR MagicBook Pro 14 2026 (Core Ultra 5 338H / Sequoia 15.8.3), HP ProBook 440 G11 (Core Ultra 5 125H / Tahoe 26.7.4), HP ZBook 15 G1 (Sequoia 15.8.4 / Quadro K1100M), Lenovo Legion 5 Pro 2022 (6800H / Sequoia), Lenovo XiaoXin Pro 16 IAH7 82SK (WhateverXe fixes), Lenovo XiaoXin 16 Pro GT 2025 (Core Ultra 5 225H), Lenovo ZHAOYANG E43A (Core 2 Duo / Lion-El Capitan), ASUS Zenbook UM3402YA (Ryzen 7 5825U), Dell Inspiron 13Z 5323 (Monterey), Dell Latitude 7400 (i7-8665U / Tahoe), ASUS Vivobook 14 Snapdragon X1407QA (Snapdragon X / macOS 27), Snapdragon 8 Elite tablet (macOS 27 native zero-translation Metal), Clevo i7-14650HX + RTX 4070 (Tahoe 26.7.4)
-- Added links (laptops): ROG GU603ZM (ARMINCHEN789), Lenovo V310 15iKB (ShirasuAzusa2233 / 14IKB), Dell Vostro 3470 (X15964623340 / Sequoia 15.8.4), Dell Latitude 5410 (k0d1r / Sequoia), ThinkPad T480 (stefanospin7 / Tahoe 26.7.2), Surface Pro 6 (stefanospin7 / Tahoe), Huawei MateBook E 2022 (czx666d), Legion R720 / Y520 (chiasong), Dell G7 7588 (abnerteles / Sequoia-Tahoe), HUAWEI MateBook D16 (0DNANCY / MCLG-XX Tahoe), HP Victus 15 fa0xxx (IbadS17 / fa0353tx)
-- New desktops: MSI MPG Z390 Gaming Plus (i7-9700 / RX 580 / Tahoe 26.7.2), HP Pro c640 Dratini (i5-10310U / Sonoma 14.8.3), JYUE B760M GAMING WIFI V1.0 (i5-12600KF / RTX 5060 / Tahoe 26.7.4)
-- Added links (desktops): Dell OptiPlex 9020 (Giorgioheinz / Tahoe), ASUS TUF GAMING B550M-Plus (LuckyDeepSea / 5600X + RX 6800 XT), MAXSUN MS-B760ITX (wyfhbb / B760ITX D4)
-- New mini PCs: Panasonic CF-SV1 converted mini (i5-1135G7 / Iris Xe / WhateverXe 0.8.5 / Tahoe 26.7.3)
-- New drivers & tools: STAY-opencore-tool (WinUI 3 OC config tool), GarnetRX (RDNA 4 / RX 9000 Tahoe driver), VirtualT2-Synaptics-TouchID (T2 emulation prototype), HPECWake + SMCHPSensors (HP ProBook 4 G1i), xnu-nvg (NVIDIA proprietary stack on XNU / RTX 5050), efi-magic-fix + oc-scanpolicy-generator (EFI repair & ScanPolicy scripts), AMDXHCIPreflight (AMD xHCI boot freeze fix), MX350 macOS Driver, MacButler (system manager), PadGlisse (touchpad driver), Mirra (iPhone Mirroring companion), WCN6855-macOS (Wi-Fi 6 native driver), RemoteKey (iPhone as mouse/keyboard), EFI Theme Manager, MacInfo, HardwareHub (Clevo thermal), Hackintosh EFI Configurator (web config tool), QBoot (standalone boot manager); ForbiddenItlwm original repo link added
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
 
@@ -357,6 +355,9 @@ Laptops
 | Asus Vivobook X1605VA | [Link](https://github.com/samuelnotfound/Asus-X1605VA-Hackintosh-Tahoe) | | i5-13500H and i9-13900H versions / Iris Xe (WhateverXe Graphics 0.4.6 + WhateverXe.kext 0.8.7) / MT7902 unstable / Sequoia & Tahoe / ASUS Control panel (BIOS 305) + Projects/ASUS touchpad UEFI driver / fingerprint unsupported |
 | ASUS ExpertBook B1402CBA | [Link](https://github.com/kohakutiger/ASUS-B1402CBA-AlderLake-Hackintosh) | | i5-1235U / UHD 4628 Metal 2 / S0i3 deep sleep / native HDMI / ALC256 / Intel Wi-Fi AirDrop / Tahoe 26.7.3 |
 | Asus Tianxuan A15 FA507UV | [Link](https://github.com/shir0ki/FA507UV-Hackintosh) | | Ryzen 7 8845H + RTX 4060 / AX210 / ALC256 internal audio unavailable / NullMoth 3.3 / Tahoe 26.7.3 / MacBookPro16,2 |
+| ASUS Vivobook 14 X1404ZA | [Link](https://github.com/380holic/x1404za-efi-hackintosh) | | i5-1235U Alder Lake / Iris Xe 1536MB (WhateverXe 0.7.0 patched + Graphics 0.4.0 / Metal 2) / AppleALC layout 41 / MT7902 WTLWireless + SimpleMtkBtFw/Patcher + BlueToolFixup / macOS version not stated in README / MacBookPro16,2 |
+| ASUS ExpertBook B1 B1403CVA | [Link](https://github.com/qtungnui07/core-5-120u-hackintosh) | | Core 5 120U (2P+8E)/ Iris Xe 1536MB (WhateverXe 0.9.0 patched + Graphics 0.4.6 + XeVP9 / Metal 2)/ CpuTopologyRebuild + ctrsmt=full + CPUFriend 1.3.0 / ALC256 layout 48 (SimpleHDA 1.0.3)/ AX211 itlwm 2.3.0 + HeliPort / PixArt ASUP1200 I2C / Sequoia 15.8.5 & Tahoe 26.7.5 / MacBookPro16,2 |
+| ASUS Vivobook 15 OLED K3502ZA | [Link](https://github.com/rongchuan17/ASUS-K3502ZA-Hackintosh) | | NootedGreen v32 baseline ASUS-K3502ZA-20261223-v32 / ForbiddenItlwm / Tahoe 26.7.1 (25G241) / MacBookPro16,2 (CPU/GPU not stated in README) |
 
 ### DELL
 
@@ -436,7 +437,7 @@ Laptops
 | Dell Inspiron 15 7580 (i5-8265U) | [Link](https://github.com/appstor678/Dell-Inspiron-15-7580-Hackintosh) | | i5-8265U / MX150 disabled / Sonoma stable, Sequoia experimental / OC 1.0.6 |
 | Dell Inspiron 13Z 5323 | [Link](https://github.com/eun0115/Inspiron-13Z-5323-Hackintosh) | | i3-3217U / Monterey 12 / OC |
 | Dell Inspiron 7586 | [Link](https://github.com/hacker1024/Dell-Inspiron-7586-Hackintosh) | | |
-| Dell Inspiron 7590                         | [Link](https://github.com/lcyf9102s/dell-inspiron7590-i5-1050-hackintosh-cloverEFI) [Link](https://github.com/Pinming/Dell-Inspiron-7590-Hackintosh-Opencore)  <br /> [Link](https://github.com/vcvvvc/Dell-Inspiron-7590-Ventura) [Link](https://github.com/vcvvvc/Dell-Inspiron-7590-Monterey) |                                                              | Link 2 supports `Big Sur` Link 3 supports `Ventura` Link 4 supports `Monterey`                                        |
+| Dell Inspiron 7590                         | [Link](https://github.com/lcyf9102s/dell-inspiron7590-i5-1050-hackintosh-cloverEFI) [Link](https://github.com/Pinming/Dell-Inspiron-7590-Hackintosh-Opencore)  <br /> [Link](https://github.com/vcvvvc/Dell-Inspiron-7590-Ventura) [Link](https://github.com/vcvvvc/Dell-Inspiron-7590-Monterey) [Link](https://github.com/vcvvvc/Dell-Inspiron-7590-OpenCore) |                                                              | Link 2 supports `Big Sur` Link 3 supports `Ventura` Link 4 supports `Monterey`                                        |
 | Dell Inspiron 7591                         | [Link](https://github.com/tctien342/Dell-Inspiron-7591-Hackintosh) [Link](https://github.com/Skimige/Inspiron-759x-Hackintosh) [Link](https://github.com/Pinming/Dell-Inspiron-7590-Hackintosh-Opencore) |                                                              | Link 3 supports `Big Sur`                                         |
 | Dell Latitude 3400 | [Link](https://github.com/davidfreitas-dev/EFI-Dell-Latitude-3400) | | Recommended Wi-Fi card: [BCM94360Z4](https://hackintosher.taobao.com) |
 | Dell Latitude 3410 | [Link](https://github.com/WHCMrShi/Dell-Latitude-3410_Hackintosh) | |  |
@@ -556,6 +557,8 @@ Laptops
 | Dell Vostro 3420 | [Link](https://github.com/yangweijie/Dell-Vostro-3420-Hackintosh) |  | i5-1135G7 / Iris Xe / Tahoe 26.7.2 / internal display + Wi-Fi + BT + sleep |
 | Dell i5-1240P (Iris Xe) | [Link](https://github.com/axiao11aa/Hackintosh-i5-1240P-IrisXe-EFI) | | i5-1240P / Iris Xe 8086:46A6 1536MB (Metal 2) / 16GB / 2560×1600 eDP / WhateverXe 0.8.0 + WhateverXe Graphics 0.4.1 (AppleIntelTGLCompat) / AirportItlwm + Intel Bluetooth / SimpleHDA 1.0.3 / Tahoe 26.7.4 / MacBookPro16,2 (sluggish in daily use) |
 | Dell Precision 5520 | [Link](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh) |  | OC 1.0.8 / Win+macOS+Ubuntu triple boot / MacBookPro16,4 |
+| Dell Inspiron 15 5510 | [Link](https://github.com/ClaudevanAndrade/Dell-Inspiron-5510-Hackintosh) | | i7-11390H Tiger Lake-H35 / Iris Xe 8086:9A49 + MX450 10DE:1F97 / 32GB / ALC236 layout 69 (AppleALC + SimpleHDA) / WhateverXe 0.9.0 Custom Dell V5.4 + Graphics 0.4.6 + NullMoth/NVOffload / Goodix 1.0.0 fingerprint (not Touch ID) / CNVi 8086:A0F0 / OC 1.0.8 / Tahoe 26.7.3 (25G342) / MacBookPro16,2 (docs and patches only, no EFI included) |
+| Dell Precision 3551 | [Link](https://github.com/becoolio/Precision-3551-Hackintosh) | | i5-10400H Comet Lake-H / UHD 630 fb 0x3EA50009 (Metal 3) / 32GB DDR4-2933 / ALC236 layout 11 (alcid=11 -igfxblr) / I219-LM + CNVi / PrecisionHID I2C touchpad / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1 |
 
 ### Gigabyte
 
@@ -1068,6 +1071,7 @@ Laptops
 | ThinkPad T14 Gen3 | [Link](https://github.com/kiki59665/ThinkPad-T14-Gen3-Hackintosh-EFI) | | i5-1250P / Iris Xe WhateverXe / Tahoe 26.7.3 / OC 1.0.8 / MacBookPro16,2 |
 | Lenovo IdeaPad Slim 5 14AKP10 | [Link](https://github.com/farhnkrnapratma/hackintosh-ideapad-slim5-ryzen-ai) | | Ryzen AI 5 330 (Zen 5) / Tahoe 26 install notes and scripts |
 | Lenovo Legion R9000P 2025 (ADR10) | [Link](https://github.com/keqiangxiao520/Legion-R9000P-ADR10-Tahoe-OC) | | Ryzen 9 8945HX / RTX 5060 / RTL8922AE / Tahoe Wi-Fi fix notes |
+| Lenovo G50-70 (type 20351) | [Link](https://github.com/artsbyankit/g50-70-monterey-hackintosh) | | i3-4030U Haswell / HD 4400 / 12GB DDR3 / CX20751/2 alcid=3 / RTL8723BE (no Wi-Fi) / battery dead, sleep untested / OC 1.0.8 / Monterey 12.7.6 / MacBookPro11,4 |
 
 ### LG
 
@@ -1133,7 +1137,7 @@ Laptops
 | MSI GF63-10               | [Link](https://github.com/rohanbojja/MSI-GF-63-10)                                                                                                                                                        |                                                                                      |                 |
 | MSI GF63 thin 9sc         | [Link](https://github.com/LongBody/EFi-Hackintosh-MSi-GF63-thin-9sc)                                                                                                                                      |                                                                                      |                 |
 | MSI GF63 Thin 9RCX        | [Link](https://github.com/Tetovsk1/MSI-GF63-9RCX-Tahoe-EFI) | | i5-1035G7 / UHD 630 / Wi-Fi / BT / AirDrop / Handoff / macOS Tahoe 26.7.3 / OC 1.0.8 |
-| MSI GF63 Thin 9SCXR | [Link](https://github.com/rahulhingve/Hackintosh-MSI-GF63-Thin-9SCXR-Tahoe-NullMoth) | | i7-9750H / UHD 630 + GTX 1650 Max-Q (NullMoth 3.4.1 / Metal 4)/ SimpleHDA 1.0.3 / Tahoe 26.7.4 / MacBookPro16,1 |
+| MSI GF63 Thin 9SCXR | [Link](https://github.com/rahulhingve/Hackintosh-MSI-GF63-Thin-9SCXR-Tahoe-NullMoth) [Link](https://github.com/rahulhingve/Hackintosh-Msi-GF63-Thin-9SCXR-Sonoma) | | i7-9750H / UHD 630 + GTX 1650 Max-Q (NullMoth 3.4.1 / Metal 4)/ SimpleHDA 1.0.3 / Tahoe 26.7.4 / MacBookPro16,1 |
 | MSI GF75                  | [Link](https://github.com/PeenkLion/Laptop-Hackintosh-EFI)                                                                                                                                            |                                                                                                                                            |                 |
 | MSI GL62M 7RD             | [Link](https://github.com/0ranko0P/GL62M-7RD-Hackintosh)                                                                                                                                                  |                                                                                      |                 |
 | MSI GL62M 7RDX            | [Link](https://github.com/ForceGT/Hackintosh--MSIGL62M-7RDX) [Link](https://github.com/zqwad/MSI-GL62M-7RDX-OpenCore-EFI)                                                                                                                                              |                                                                                      | i5-7300HQ / HD 630 / Ventura |
@@ -1273,11 +1277,12 @@ Laptops
 | Xiaomi RedmiBook 16 2024 (TM2305) | [Link](https://github.com/Mou7s/RedmiBook-16-2024-Hackintosh-EFI) | | i5-13500H / Iris Xe Metal 2 / OpenCore 1.0.8 |
 | Redmi G 2020 | [Link](https://github.com/HarmonyHI/RedmiG2020-Hackintosh) | | i5-10200H + GTX 1650 / UHD 630 / Sequoia 15.8.3 + Windows dual boot |
 | Redmi G 2022 | [Link](https://github.com/qukial/RedmiG2022-Hackintosh-EFI) | | i5-12450H + RTX 3050 / OpenCore EFI (repo contains EFI only) |
-| RedmiBook Pro 15S 2021 (XMA2007-BJ) | [Link](https://github.com/cssn12333/RedmiBook-Pro-15S-2021-Hackintosh) [Link](https://github.com/akwangl/RedmiBook-Pro-15S-hackintosh) | | Ryzen 5 5600H / RTL8852AE / NootedRed 1.2.4 / Sequoia 15.7.5 |
+| RedmiBook Pro 15S 2021 (XMA2007-BJ) | [Link](https://github.com/cssn12333/RedmiBook-Pro-15S-2021-Hackintosh) [Link](https://github.com/akwangl/RedmiBook-Pro-15S-hackintosh) [Link](https://github.com/wahaha1024/redmibook-pro15s-hackintosh) | | Ryzen 5 5600H / RTL8852AE / NootedRed 1.2.4 / Sequoia 15.7.5 |
 | RedmiBook Pro 14 2022 Ryzen (6800H) | [Link](https://github.com/wzh4869/RedmiBook-Pro14-2022-Ryzen-Hackintosh) [Link](https://github.com/copws/RedmiBookPro2022-Ryzen-Hackintosh-EFI) | | 680M Metal / 120Hz internal display / Tahoe 26.7.2<br />copws 6600H build: Radeon 660M patched iGPU kext / Tahoe 26.7 (25G229) |
 | RedmiBook Pro 14 2021 Ryzen Edition (5500U) | [Link](https://github.com/740941097zcy-bot/redmibook-pro-14-5500u-hackintosh) | | Ryzen 5 5500U / Vega 7 / NootedRed / Tahoe 26.7.3 |
 | RedmiBook Pro 15 2022 (i5-12450H) | [Link](https://github.com/XingKong746/RedmiBook15Pro22_I5-12450H_Hackintosh) | | i5-12450H / UHD GT1 48EU / RTX 2050 / Sequoia & Tahoe |
 | Redmi Book Pro 15 2023 | [Link](https://github.com/Yiozolm/EFI) | | nullarc native mode |
+| Xiaomi Book Pro 14 2022 TM2117 | [Link](https://github.com/duzizoulai/TM2117-Hackintosh) | | i5-1240P / 16GB / Samsung 2880×1800 OLED SDC416A 90Hz (GXT7863 touchpad) / Iris Xe 8086:46A6 (WhateverXe 0.9.0-s0ix + Graphics 0.4.6 + AMFIAnchor 0.1.2 / Metal 2) / AX211 ForbiddenItlwm 0.8.0 (no 6GHz) / TGLDmic 0.6.0 / S0ix sleep / OC 1.0.8 / Tahoe 26 / MacBookPro16,1 |
 
 ### Intel
 

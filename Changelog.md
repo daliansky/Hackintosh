@@ -1,5 +1,24 @@
 ## 更新日志：
 
+- 2026年 12月 24日
+   - 新增机型（笔记本）：
+     - ASUS Vivobook 14 X1404ZA（380holic/x1404za-efi-hackintosh / i5-1235U Alder Lake / Iris Xe 1536MB Metal 2 / WhateverXe 0.7.0 patched + WhateverXe-Graphics 0.4.0 pkg + Restore_1536MB_Acceleration.command，boot-args `ipc_control_port_options=0 -allow3d -disablegfxfirmware -igfxdvmt ctrsmt=off -amfipassbeta gfxrst=1 mtk7902=1 mtkfe=native mtknativeif=1 -btlfxboardid -btlfxallowanyaddr` / AppleALC layout 41 / MediaTek MT7902 走 WTLWireless + SimpleMtkBtFw/Patcher + BlueToolFixup / macOS 版本 README 未注明 / MacBookPro16,2）
+     - ASUS ExpertBook B1 B1403CVA（qtungnui07/core-5-120u-hackintosh / Core 5 120U Raptor Lake-U Refresh 2P+8E / Iris Xe 8086:A7AC 1536MB Metal 2 / CpuTopologyRebuild + ctrsmt=full + CPUFriend 1.3.0 / WhateverXe 0.9.0 patched + Graphics 0.4.6 + XeVP9 / ALC256 layout 48（SimpleHDA 1.0.3 / Tahoe）/ AX211 8086:51F1 走 itlwm 2.3.0 + HeliPort，蓝牙 8087:0033 / PixArt ASUP1200（093A:200A）I2C / Sequoia 15.8.5（24H350）& Tahoe 26.7.5 / MacBookPro16,2）
+     - ASUS Vivobook 15 OLED K3502ZA（rongchuan17/ASUS-K3502ZA-Hackintosh / NootedGreen v32 基线 `ASUS-K3502ZA-20261223-v32` / ForbiddenItlwm / Tahoe 26.7.1（25G241）/ MacBookPro16,2；CPU/GPU README 未注明）
+     - Dell Inspiron 15 5510（ClaudevanAndrade/Dell-Inspiron-5510-Hackintosh / i7-11390H Tiger Lake-H35 / Iris Xe 8086:9A49 + MX450 10DE:1F97 / 32GB / CNVi 8086:A0F0 / ALC236 layout 69（AppleALC + SimpleHDA）/ WhateverXe 0.9.0 Custom Dell V5.4 + Graphics 0.4.6 + NullMoth/NVOffload / Goodix 1.0.0 指纹（非 Touch ID）/ OC 1.0.8 / Tahoe 26.7.3（25G342）/ MacBookPro16,2；仅文档与补丁，不含 EFI）
+     - Dell Precision 3551（becoolio/Precision-3551-Hackintosh / i5-10400H Comet Lake-H / UHD 630 fb `0x3EA50009` Metal 3 / 32GB DDR4-2933 / ALC236 layout 11（`alcid=11 -igfxblr`）/ I219-LM + CNVi / PrecisionHID I2C 触控板 / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1）
+     - Lenovo G50-70 (type 20351)（artsbyankit/g50-70-monterey-hackintosh / i3-4030U Haswell / HD 4400 / 12GB DDR3 / CX20751/2 alcid=3 / RTL8723BE（无 Wi-Fi）/ Monterey 12.7.6 / OC 1.0.8 / MacBookPro11,4 / 电池失效、睡眠未测）
+     - 小米 Book Pro 14 2022 TM2117（duzizoulai/TM2117-Hackintosh / i5-1240P / 16GB / 三星 2880×1800 OLED SDC416A 90Hz（GXT7863 触控板）/ Iris Xe 8086:46A6 Metal 2 / WhateverXe 0.9.0-s0ix + Graphics 0.4.6 + AMFIAnchor 0.1.2 / AX211 走 ForbiddenItlwm 0.8.0（无 6GHz）/ TGLDmic 0.6.0 / OC 1.0.8 / Tahoe 26 / MacBookPro16,1 / S0ix 睡眠）
+   - 补充链接（笔记本）：
+     - Dell Inspiron 7590（vcvvvc/Dell-Inspiron-7590-OpenCore，仓库描述 "Dell-Inspiron-7590, Support GTX 1650" / Ventura 13.4 / OC 0.9.1，追加至原行）
+     - MSI GF63 Thin 9SCXR（rahulhingve/Hackintosh-Msi-GF63-Thin-9SCXR-Sonoma / i7-9750H，Sonoma 与 macOS 15，追加至原行）
+     - RedmiBook Pro 15S 2021 (XMA2007-BJ)（wahaha1024/redmibook-pro15s-hackintosh / R5-5600H 实测，附 R7-5800H 适配包 / Sequoia 15.8.3 / NootedRed 1.2.4，追加至原行）
+   - 新增台式机：
+     - 本批无新增台式机或迷你主机（本批以笔记本 EFI 为主）
+   - 新增驱动 & 工具：
+     - 本批无新增驱动或工具
+   - 未收录：iZotope 3 个音频软件仓库（ahmedmorozov/izotope-rx-11-advanced、oksanaworks23/izotope-rx-11-standard、reporockgrey/izotope-rx-11-elements）、madesukradi00/AdvanWorkplus-Hackintosh（EFI 为加密 .7z 需密码，锁 Tahoe 25G229）、zeroproj/GeminiLake-Hackintosh（998B 实验项目）、rjnetwork212/RJ_Hackintosh（空壳模板）、ammarsi274/WiFi-Mode-Switcher（仅切换 itlwm/ForbiddenItlwm，README 标 Warning: experimental）、Jay-Jayismyname1/Hackintosh-MSI-GF63-11SC（1392B 个人 checklist）、zimboU73/cs8409mac、zimboU73/qca9377mac（下载失败）、quickemu-project/quickemu、skai0o0/agents-hackintosh、la6su/hackintosh-cuda-vram、qmjy1/QBoot-Hackintosh、doleanhh/AlcorSDCardReader、gitcomit8/hackintosh-efi（空仓库）、aalmamunsikder/hackbook（Windows/Linux 端 OC EFI 生成器）；Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020 旧链接 301 重定向至更名后仓库（主分支为 GTX 1650 dGPU-only，OC 1.0.9 dev，macOS 15/26，legacy-igpu 已归档，驱动 Emilelu/nvidia-macos-driver + nvrmfb_vramsysmem=6），README 第 847 行保留旧链接；watchthelight-labs/WTLWireless 于 2026-11-10 由 WTLMtkWireless 更名（0.14.0 起 WTLWireless.kext + WTLWirelessNative + WTLWirelessBt；MT7927/RZ738 从 0.15.0 起需 mtk7927=1，尚未实机验证，README 所列 MT7921/7922/7920/7902 不支持），对应链接已在 README 第 2403 行
+
 - 2026年 12月 23日
    - 新增机型（笔记本）：
      - Acer Nitro 5 AN515-57（doctor0403 / i7-11800H Tiger Lake-H45 / UHD 0x9A60 走 WhateverXe 0.8.7，boot-args `-wegnoegpu -wex-skip-gputicks -wex-tgl-edp-keep` / RTX 3050 Ti 10DE:25A0 屏蔽 / Killer AX1650i 走 ForbiddenItlwm / ALC295 layout 13 / Killer E2600 走 RealtekRTL8111 / USBToolBox UTBMap / OC / Tahoe 26（25G429）/ MacBookPro16,2）
