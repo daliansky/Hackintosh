@@ -1,4 +1,35 @@
-## 更新日志：
+- 2026年 12月 25日
+  - 新增机型（笔记本）：
+    - Samsung Galaxy Book NT750XDA-KF59U（lshbluesky / i5-1135G7 Tiger Lake / Iris Xe G7 / ALC256 / AX201 / Samsung I2C 触控板 / Catalina 10.15.7 – Sonoma 14 / OC 1.0.8）
+    - Razer Blade 15 Advanced 2021 RTX 3070（kaminzhi / i7-11800H / UHD 8086:9A60 + RTX 3070 10DE:249D / Sequoia 15.8.5 24H350 / OC 1.0.9 DEBUG / MacBookPro16,2 / EFI/OC-iGPU 核显模式 + EFI/OC 独显模式 / grub 自动切换 / 仅限该型号）
+    - ThinkPad T14p Gen 1 2023 21J70009CD（marshaltang / i5-13500H / Iris Xe 0xA7A0 2240×1400 2.2K / WhateverXe 0.9.0 + Graphics 0.4.6 / AX211 ForbiddenItlwm 0.7.0 + itlwm 2.4.1_forbidden / Conexant SN6140 layout-id=15 / 32GB LPDDR5 / Samsung MZVL21T0HDLU 1TB / OC 1.0.8 / Tahoe 26.7.1 25G241 / 三屏输出正常）
+    - Lenovo 启天 A7400 AIO（fushuqian / 主板 15133-1 H110 BIOS M18KT19A / i3-6100 / HD 530 8086:1912 / ALC235 / BCM4360 / 10GB / 256GB NVMe / Monterey 12.7.6 / iMac17,1 / OC 1.0.8 + Lilu 1.7.2 + WEG 1.7.1 + AppleALC 1.9.8 + VirtualSMC 1.3.8 + NVMeFix 1.1.3 + RTL8111 3.0.0）
+    - ThinkBook 16 G5+ APO 21J2（asdf12303116 / R7 7840H / 780M 1002:15BF 本阶段不加载 nullarc / Tahoe 26.6.2 25G83 Recovery / OC 1.0.8 / MacBookPro16,1 / 仅 RTL8168 有线，MT7921 不支持 / PS/2 + I2C 触控板 / 未启用声卡、Wi-Fi/蓝牙、电池、睡眠、780M 加速）
+    - 小新 Pro 14 2021 Intel 82GH（fujione / i5-1135G7 / Iris Xe 8086:9A49 / AX201 / SK Hynix BC711 512GB / 16GB / MacBookPro16,2 / Tahoe 26.7.4 25G429 / OC 1.0.8 / 必须替换 SMBIOS）
+    - Inspiron 3505（zimboU73 / R5 3450U / Vega 8 2GB / 8GB DDR4 / macOS 12 Monterey / MacBookPro16,2 / Experimental only）
+    - 神舟 战神 Z8-CT7NA（z744dx79jq-ux / i7-9750H / UHD 630 + RTX 2060 NullMoth 1401 / MacBookPro16,1 / macOS 15.8.3 + Windows 11 / BIOS 1.07.12 勿刷 1.07.13 / config 已脱敏 / ACPI 11 SSDT、4 drivers、Lilu/WEG/ALC/VirtualSMC/VoodooI2C/itlwm）
+  - 补充链接（笔记本）：
+    - ThinkPad E480（Simplyph0 / 脚本生成 EFI / Sequoia 15.8.5 / i5-8250U / UHD 620 / CX20753/4 / RTL8111 / RTL8822BE / O2 Micro SD / OC 1.0.8）
+    - Lenovo 小新 Pro 13 2019/2020（daliansky / ★892 / 追加至原行）
+    - Lenovo LOQ 15IAX9 83GS（hpahm / i5-12450HX / RTX 2050 10DE:25ED / UHD 8086:468B 已关 / RTL8852BE / Sequoia 15.8.3 / NullMoth 3.4.1 1401 / SMBIOS 已脱敏；qivarnq3g / i5-12450HX / UHD + RTX 3050 6GB GA107 / 12GB / Tahoe 26.7.5 25G450 / OC 1.0.8 / 源码态）
+    - MSI MAG B460M（leggod / ★139 / B460M MORTAR EFI / macOS 26 / 追加至原行）
+    - ASUS ROG Strix B460-I（roederja / ★73 / 根目录有 config.plist/Kexts/SSDTS / 追加至原行）
+    - Intel NUC8i5BEK（Radahn93 / Tahoe 26.7.5 / OC 1.0.8 / experimental / 无 OCLP 与原版卷 / 无线网卡已改装 / 需补 3 个未分发文件并填 SMBIOS / 追加至原行）
+  - 新增台式机 & 迷你主机：
+    - NUC8i7HVK Hades Canyon（Baio1977 / ★38 / i7-8809G / HD 630 空 framebuffer + RX Vega M GH 4GB / Intel 8265 / ALC700 / 2×Thunderbolt / Tahoe 与 Sequoia 均支持，Tahoe 需 MyKextInstaller 恢复音频）
+    - Intel NUC11PAHi7（XM-LEES / i7-1165G7 / Iris Xe 96EU / WhateverXe HW decode / Tahoe 26.7.1 / OC 1.0.9）
+    - Gigabyte GA-B250M-DS3H（lshbluesky / ★46 / OC 1.0.8 / macOS 15.8.5 Sequoia）
+    - ASUS EX-B250M-V3（kanhuiji100 / i7-7700 / HD 630 DVI-D / ALC887 / RTL8111 / Sequoia 15.8.5 / OC 1.0.8）
+    - Gigabyte Z87P-D3 + Xeon E3-1231 v3 + RX580（orion-a13 / MacPro7,1 / Sonoma 14 稳定运行 → macOS 26 Tahoe 升级要点 / OC 1.0.8）
+    - GEEKOM A8（nxocin / R7 8745HS / 780M / 16GB DDR5 / MT7922 / RTL8125BG / HDMI 1080p 75Hz / Tahoe 26.7.5 / nullarc + AuBox alpha / AMFI boot-args 放宽 / Experimental）
+    - Nucintosh（zearp / ★829 / Intel NUC 通用 EFI 合集 / OC 1.0.8）
+  - 新增驱动 & 工具：
+    - D-LinkUtility-Package（chris1111 / ★92 / MediaTek/Ralink USB 无线网卡驱动包，MT7601/MT7610/RT5370/RT2870 等，macOS Catalina 10.15 – Tahoe 26，含 Wifi-Utility 管理工具）
+    - WirelessAdapterCloverBigSur（chris1111 / ★60 / Realtek 802.11n/ac USB 无线网卡驱动包，macOS Big Sur 11 – Tahoe 26，含管理工具）
+    - WiFi-Mode-Switcher（ammarsi274 / Intel Wi-Fi itlwm / ForbiddenItlwm 一键切换工具，脚本 + 双击 app）
+    - Mechrevo Toolbox Baichun-Song（Baichun-Song / 机械革命原生 macOS 硬件控制中心，键盘/风扇/性能模式/电池养护/水冷，MechrevoEC.kext 零依赖，macOS 13–26）
+    - hackbook（aalmamunsikder / ★29 / GUI 工具：检测硬件、生成 OpenCore 文件、制作 macOS 安装 U 盘，支持 macOS 10.13–26，Linux/Windows/macOS，早期实验性）
+    - s0ix-sleep-macos（Game-5040 / 无 S3 的 AMD Fire Range + NVIDIA Blackwell S0ix/Deep Idle 睡眠方案，SleepHalt.kext v2.7.1 + SSDT-LPS0 + s0ix-agent，实测 HP OMEN 16-ap1xxx 8F06 / R9 9955HX + RTX 5070 / Tahoe 26.7.3 / OC 1.0.8，副作用风险较高）
 
 - 2026年 12月 24日
    - 新增机型（笔记本）：
