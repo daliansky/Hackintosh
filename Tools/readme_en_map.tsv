@@ -1049,3 +1049,8 @@ i5-1235U Alder Lake / Iris Xe / WhateverXe + AppleALC + SimpleHDA / MT7921 Airpo
 Ryzen 7 5800H / Vega 8（NootedRed）+ RTX 3060 断电 / AX200 / ALC256 layout 11 / OC 1.0.8	Ryzen 7 5800H / Vega 8 (NootedRed) + RTX 3060 power-off / AX200 / ALC256 layout 11 / OC 1.0.8
 i5-3337U / HD 4000 + GT 735M 屏蔽 / BCM43142（Wi-Fi 不可用）/ Catalina 10.15	i5-3337U / HD 4000 + GT 735M disabled / BCM43142 (Wi-Fi not working) / Catalina 10.15
 Cirrus Logic 智能功放（Smart Amp）kext，macOS 14+	Cirrus Logic Smart Amp kext, macOS 14+
+- 新增 ARM 单板机：Raspberry Pi 5（ProjectMalum / macOS 27.2.1 原生 Metal）、Raspberry Pi 4（xnu-bcm2711 / XNU 移植）	- New ARM single-board machines: Raspberry Pi 5 (ProjectMalum / native Metal macOS 27.2.1), Raspberry Pi 4 (xnu-bcm2711 / XNU port)
+ARM 单板机	ARM Single-Board Machines
+树莓派等 ARM 单板机上的 macOS 项目（非虚拟机，原生运行）：	macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, native):
+macOS 27.2.1 原生 · VideoCore VII Metal 加速 · Xcode + iPhone 模拟器实测 · ★976	macOS 27.2.1 native · VideoCore VII Metal acceleration · Xcode + iPhone Simulator tested · ★976
+XNU (xnu-8796) 移植 · fork 自 xnu-bcm2837	XNU (xnu-8796) port · forked from xnu-bcm2837

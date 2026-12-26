@@ -15,6 +15,7 @@
 - 新增机型（笔记本）：Lenovo ThinkBook 14 G4 +IAP（i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0）、Sony VAIO Fit 15（i5-3337U / HD 4000 + GT 735M 屏蔽 / Catalina）、TIMI A7S TM2037（Ryzen 7 5800H / Vega 8 + RTX 3060 断电 / AX200）
 - 新增台式机：GALAX B550M（R5 5600G + RX 6700 XT / Sequoia）
 - 新增驱动 & 工具：CirrusAudioFixup（Cirrus Logic 智能功放 kext，macOS 14+）
+- 新增 ARM 单板机：Raspberry Pi 5（ProjectMalum / macOS 27.2.1 原生 Metal）、Raspberry Pi 4（xnu-bcm2711 / XNU 移植）
 - 以下为 12月25日 更新
 - 新增机型（笔记本）：Samsung Galaxy Book NT750XDA-KF59U（i5-1135G7 / Iris Xe G7 / ALC256 / AX201）、Razer Blade 15 Advanced 2021（i7-11800H / RTX 3070 / Sequoia 15.8.5）、ThinkPad T14p Gen 1 2023（i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1）、Lenovo 启天 A7400 AIO（i3-6100 / HD 530 / ALC235 / Monterey 12.7.6）、ThinkBook 16 G5+ APO（R7 7840H / 780M / Tahoe 26.6.2）、小新 Pro 14 2021 Intel（i5-1135G7 / Iris Xe / Tahoe 26.7.4）、Inspiron 3505（R5 3450U / Vega 8 / macOS 12）、神舟 Z8-CT7NA（i7-9750H / RTX 2060 / macOS 15.8.3）
 - 补充链接（笔记本）：ThinkPad E480（Simplyph0 脚本生成 EFI / Sequoia 15.8.5）、小新 Pro 13（daliansky ★892）、LOQ 15IAX9（hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5）、MSI MAG B460M（leggod ★139 / macOS 26）
@@ -62,6 +63,7 @@
   - [笔记本更多的机型](#笔记本更多的机型)
   - [笔记本相关资源](#笔记本相关资源)
 - [ARM / Android 平板](#arm--android-平板)
+- [ARM 单板机](#arm-单板机)
 - [台式机](#台式机)
 - [AMD Ryzen](#amd-ryzen)
 - [INTEL CPU 系列](#intel-cpu-系列)
@@ -1498,6 +1500,15 @@
 | ArmCpu | [链接](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
 | GopFramebuffer | [链接](https://github.com/UniXNU/GopFramebuffer) | | GOP 帧缓冲 |
 | ArmVirtPlatform | [链接](https://github.com/UniXNU/ArmVirtPlatform) | | ARM 虚拟平台 |
+
+### ARM 单板机
+
+树莓派等 ARM 单板机上的 macOS 项目（非虚拟机，原生运行）：
+
+| 机型名称 | 发布地址 | 教程地址 | 备注 |
+| --- | --- | --- | --- |
+| Raspberry Pi 5 | [链接](https://github.com/Cam396/ProjectMalum) | | macOS 27.2.1 原生 · VideoCore VII Metal 加速 · Xcode + iPhone 模拟器实测 · ★976 |
+| Raspberry Pi 4 | [链接](https://github.com/Inokinoki/xnu-bcm2711-hackintosh) | | XNU (xnu-8796) 移植 · fork 自 xnu-bcm2837 |
 
 ### 笔记本相关资源
 

@@ -15,6 +15,7 @@ Last updated: December 26, 2026
 - New laptops: Lenovo ThinkBook 14 G4 +IAP (i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0), Sony VAIO Fit 15 (i5-3337U / HD 4000 + GT 735M disabled / Catalina), TIMI A7S TM2037 (Ryzen 7 5800H / Vega 8 + RTX 3060 power-off / AX200)
 - New desktops: GALAX B550M (R5 5600G + RX 6700 XT / Sequoia)
 - New drivers & tools: CirrusAudioFixup (Cirrus Logic Smart Amp kext, macOS 14+)
+- New ARM single-board machines: Raspberry Pi 5 (ProjectMalum / native Metal macOS 27.2.1), Raspberry Pi 4 (xnu-bcm2711 / XNU port)
 - December 25 update
 - New laptop models: Samsung Galaxy Book NT750XDA-KF59U (i5-1135G7 / Iris Xe G7 / ALC256 / AX201), Razer Blade 15 Advanced 2021 (i7-11800H / RTX 3070 / Sequoia 15.8.5), ThinkPad T14p Gen 1 2023 (i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1), Lenovo Qitian A7400 AIO (i3-6100 / HD 530 / ALC235 / Monterey 12.7.6), ThinkBook 16 G5+ APO (R7 7840H / 780M / Tahoe 26.6.2), Xiaoxin Pro 14 2021 Intel (i5-1135G7 / Iris Xe / Tahoe 26.7.4), Inspiron 3505 (R5 3450U / Vega 8 / macOS 12), Hasee Z8-CT7NA (i7-9750H / RTX 2060 / macOS 15.8.3)
 - Supplementary links (laptops): ThinkPad E480 (Simplyph0 script-generated EFI / Sequoia 15.8.5), XiaoXin Pro 13 (daliansky ★892), LOQ 15IAX9 (hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5), MSI MAG B460M (leggod ★139 / macOS 26)
@@ -62,6 +63,7 @@ Laptops
   - [More laptop models](#more-laptop-models)
   - [Laptop resources](#laptop-resources)
 - [ARM / Android Tablet](#arm--android-tablet)
+- [ARM Single-Board Machines](#arm-single-board-machines)
 - [Desktops](#desktops)
 - [AMD Ryzen](#amd-ryzen)
 - [Intel CPU series](#intel-cpu-series)
@@ -1498,6 +1500,15 @@ Laptops
 | ArmCpu | [Link](https://github.com/UniXNU/ArmCpu) | | ARM CPU |
 | GopFramebuffer | [Link](https://github.com/UniXNU/GopFramebuffer) | | GOP framebuffer |
 | ArmVirtPlatform | [Link](https://github.com/UniXNU/ArmVirtPlatform) | | ARM virtual platform |
+
+### ARM Single-Board Machines
+
+macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, native):
+
+| Model | Repository | Guide | Notes |
+| --- | --- | --- | --- |
+| Raspberry Pi 5 | [Link](https://github.com/Cam396/ProjectMalum) | | macOS 27.2.1 native · VideoCore VII Metal acceleration · Xcode + iPhone Simulator tested · ★976 |
+| Raspberry Pi 4 | [Link](https://github.com/Inokinoki/xnu-bcm2711-hackintosh) | | XNU (xnu-8796) port · forked from xnu-bcm2837 |
 
 ### Laptop resources
 

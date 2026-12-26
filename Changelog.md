@@ -7,6 +7,9 @@
     - GALAX B550M（Budhycc / R5 5600G APU + RX 6700 XT / Sequoia / OpenCore）
   - 新增驱动 & 工具：
     - CirrusAudioFixup（hoaug-tran / ★17 / Cirrus Logic 智能功放（Smart Amp）kext，macOS 14+）
+  - 新增 ARM 单板机：
+    - Raspberry Pi 5（Cam396 / ProjectMalum / ★976 / macOS 27.2.1 26B131 原生运行 / VideoCore VII Metal 加速（malum-metal + malum-air2v3d 经 Mesa V3D）/ Xcode + iOS 27.3 模拟器 / Minecraft Java / Rosetta 2 / 千兆以太网 + WPA2 Wi-Fi / 免虚拟机，需 Apple silicon Mac 制盘 + 8GB Pi 5 + 32GB SD）
+    - Raspberry Pi 4（Inokinoki / xnu-bcm2711-hackintosh / XNU xnu-8796 移植，fork 自 xnu-bcm2837）
   - 新增机型（笔记本）：
     - Samsung Galaxy Book NT750XDA-KF59U（lshbluesky / i5-1135G7 Tiger Lake / Iris Xe G7 / ALC256 / AX201 / Samsung I2C 触控板 / Catalina 10.15.7 – Sonoma 14 / OC 1.0.8）
     - Razer Blade 15 Advanced 2021 RTX 3070（kaminzhi / i7-11800H / UHD 8086:9A60 + RTX 3070 10DE:249D / Sequoia 15.8.5 24H350 / OC 1.0.9 DEBUG / MacBookPro16,2 / EFI/OC-iGPU 核显模式 + EFI/OC 独显模式 / grub 自动切换 / 仅限该型号）
