@@ -10,8 +10,12 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月25日
+更新日期：2026年12月26日
 
+- 新增机型（笔记本）：Lenovo ThinkBook 14 G4 +IAP（i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0）、Sony VAIO Fit 15（i5-3337U / HD 4000 + GT 735M 屏蔽 / Catalina）、TIMI A7S TM2037（Ryzen 7 5800H / Vega 8 + RTX 3060 断电 / AX200）
+- 新增台式机：GALAX B550M（R5 5600G + RX 6700 XT / Sequoia）
+- 新增驱动 & 工具：CirrusAudioFixup（Cirrus Logic 智能功放 kext，macOS 14+）
+- 以下为 12月25日 更新
 - 新增机型（笔记本）：Samsung Galaxy Book NT750XDA-KF59U（i5-1135G7 / Iris Xe G7 / ALC256 / AX201）、Razer Blade 15 Advanced 2021（i7-11800H / RTX 3070 / Sequoia 15.8.5）、ThinkPad T14p Gen 1 2023（i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1）、Lenovo 启天 A7400 AIO（i3-6100 / HD 530 / ALC235 / Monterey 12.7.6）、ThinkBook 16 G5+ APO（R7 7840H / 780M / Tahoe 26.6.2）、小新 Pro 14 2021 Intel（i5-1135G7 / Iris Xe / Tahoe 26.7.4）、Inspiron 3505（R5 3450U / Vega 8 / macOS 12）、神舟 Z8-CT7NA（i7-9750H / RTX 2060 / macOS 15.8.3）
 - 补充链接（笔记本）：ThinkPad E480（Simplyph0 脚本生成 EFI / Sequoia 15.8.5）、小新 Pro 13（daliansky ★892）、LOQ 15IAX9（hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5）、MSI MAG B460M（leggod ★139 / macOS 26）
 - 新增台式机 & 迷你主机：NUC8i7HVK（Hades Canyon / Tahoe & Sequoia）、NUC11PAHi7（Iris Xe / Tahoe 26.7.1）、GA-B250M-DS3H（Sequoia 15.8.5）、ASUS EX-B250M-V3（i7-7700 / Sequoia 15.8.5）、Z87P-D3 + RX580（Sonoma → Tahoe）、GEEKOM A8（R7 8745HS / 780M / Tahoe 26.7.5）、Nucintosh（NUC 通用 EFI）
@@ -21,14 +25,9 @@
 - 补充链接（笔记本）：Dell Inspiron 7590（vcvvvc / OpenCore）、MSI GF63 Thin 9SCXR（rahulhingve / Sonoma & macOS 15）、RedmiBook Pro 15S 2021（wahaha1024 / R5-5600H / Sequoia 15.8.3）
 - 新增台式机：无（本批以笔记本 EFI 为主，未新增台式机与迷你主机条目）
 - 新增驱动 & 工具：无（本批无新增驱动或工具，仅记录 WTLWireless 更名等说明）
-- 新增分类（ARM / Android 平板）：OPPO Pad Mini（OPD2515）、一加平板 2 Pro（OPD2413）、小米平板 8 Pro（piano）、小米平板 6S Pro（sheng）等 29 款 ARM / Android 平板 EFI 与 UniXNU 移植；另补 CrossDarwin/macOS-ForSheng、unixnu-huanmeng、mipad-dp-touch 等资源
-- 以下为 12月23日 更新
-- 新增机型（笔记本）：Acer Nitro 5 AN515-57（i7-11800H / UHD 0x9A60 / WhateverXe 0.8.7 / Tahoe 26）、Dell i5-1240P（Iris Xe / WhateverXe 0.8.0 / Tahoe 26.7.4）、Compaq Presario CQ42-160TU（i7 M 620 / Iron Lake）、Huawei MateBook E 2023（i7-1260U / Iris Xe / Tahoe 26.7.1）、Lenovo ThinkBook 16 G8 IRL（Core 5 210H / Sequoia 15.8.4）、ThinkBook 14 G6 IRL（i5-13500H / WhateverXe 0.9.0 / Tahoe 26.7.4）、ThinkBook 16p Gen 6 ADR（Ryzen 9 9955HX + RTX 5060 / Sequoia 15.8.3）、三星 Galaxy Book Flex 930QCG（i5-1035G4 / Tahoe）、Eve V 2017（Core m3-7Y30 / HD 615 / Tahoe 26.7.4）
-- 补充链接（笔记本）：HUAWEI MateBook D16 2024（Miemdert / PercentualeReale / SogliaBatteria）、Huawei MateBook 14 2024（blackrion / matebook-hackintosh）、ThinkPad X1 Carbon 6th Gen（Jarvisnguyen99）、Acer Nitro V15 RTX 4050（sasiskax41）
-- 新增台式机：MSI B760 / i5-12400F + RX 6600 XT（Sequoia 15 + Tahoe 26 双 EFI / MacPro7,1）；补充链接：HP EliteDesk 800 G4 DM（lizanyang3）、联想 Yoga Slim 7x（Humboldt-Zh / iCloud Fix）
-- 新增驱动 & 工具：无（本批以机型 EFI 为主；soul-cat/InterBlackMac 含 930QCG 与 MSI B760 两套 EFI）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
+<!-- 以下为 12月24日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -837,6 +836,7 @@
 | Lenovo ThinkBook 14 G7+ IAH (21TK) | [链接](https://github.com/Fromnowon/ThinkBook-14-G7-IAH-Hackintosh) | | Ultra 9 285H / Arc 140T / 3072×1920 120Hz / Tahoe（源码栈，无预编译 EFI） |
 | Lenovo ThinkBook 14 G7+ IAH (Core Ultra 5 225H) | [链接](https://github.com/SorasakiHinaHusband/ThinkBook-14-G7-IAH-225H-Hackintosh) | | Core Ultra 5 225H / Arc 130T / 3K 120Hz / Tahoe 26.0 / OC 1.0.8（WTLIntelGfx XeGfx+XeMTLDriver，SMBIOS 已脱敏） |
 | Lenovo ThinkBook 16 G8 IRL (21SH) | [链接](https://github.com/ayushshukla8920/ThinkBook-16-G8-IRL-Hackintosh) | | Core 5 210H / Xe A7AB / Intel CNVi 51F1 / ALC257 layout 11 / WhateverXe + WhateverXe Graphics / AirportItlwm 2.4.0-alpha / Sequoia 15.8.4 / MacBookPro16,2 |
+| Lenovo ThinkBook 14 G4 +IAP (21A0) | [链接](https://github.com/Orange-11126/ThinkBook-14-G4-IAP-Hackintosh-EFI) | | i5-1235U Alder Lake / Iris Xe / WhateverXe + AppleALC + SimpleHDA / MT7921 AirportMtkWlan / OC / MacBookPro16,2（三码已清空，USB 表与 SSDT 机型定制） |
 | Lenovo ThinkBook 14 G6 IRL (21KG) | [链接](https://github.com/yeyoudev/ThinkBook14-G6-IRL-Hackintosh-Tahoe) | | i5-13500H / Iris Xe A7A0 1536MB（Metal 2） / RTL8852BE（AirPort_RTW89 0.8.0） / ALC257 SimpleHDA shdaid=101 / WhateverXe 0.9.0 + AMFIAnchor 0.1.2 / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
 | Lenovo ThinkBook 16p Gen 6 ADR (21U1) | [链接](https://github.com/Haakka/ThinkBook-16p-Gen6-Hackintosh-EFI) | | Ryzen 9 9955HX + RTX 5060（NullMoth Metal 3） / MT7925 WTLWireless 0.15.5 / ALC287 layout 18 / ThinkBookFan.kext + ThinkBookControl / Sequoia 15.8.3 / MacPro7,1 |
 | Lenovo IdeaPad L340-15API | [链接](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI) | | Ryzen 7 3700U / Vega 10 (NootedRed) / Sonoma |
@@ -1352,8 +1352,10 @@
 | GPD P2 MAX                   | [链接](https://github.com/Azkali/GPD-P2-MAX-Hackintosh)                             |                                                                              |                                                                                                             |
 | 微星准系统 ProBox23          | [链接](https://github.com/Twilightlee/MSI_ProBox23_hackintosh)                      |                                                                              |                                                                                                             |
 | MaiBenBen_Damai5             | [链接](https://github.com/jasminebd/MaiBenBen-Damai5)                               |                                                                              | 麦本本-大麦 5                                                                                               |
+| TIMI A7S (TM2037)           | [链接](https://github.com/WillisVine/TIMI-A7S-Hackintosh-OpenCore) | | Ryzen 7 5800H / Vega 8（NootedRed）+ RTX 3060 断电 / AX200 / ALC256 layout 11 / OC 1.0.8 |
 | Sony VAIO pro13              | [链接](https://github.com/raydoom/hackintosh-sony-vaio-pro13)                       |                                                                              |                                                                                                             |
 | Sony VAIO SVS1512X9E/SVS1512X9EB | [链接](https://github.com/huhugh221/Efi-Hackintosh-SVS1512X9E-B-VAIO) | | |
+| Sony VAIO Fit 15 (SVE1711) | [链接](https://github.com/Lost-Entrepreneur439/vaio-fit-15-hackintosh) | | i5-3337U / HD 4000 + GT 735M 屏蔽 / BCM43142（Wi-Fi 不可用）/ Catalina 10.15 |
 | Terrans Force/Devil Rays DR7 | [链接](https://github.com/Jie2GG/Hackintosh-Devil-Rays-DR7)                         |                                                                              | 未来人类                                                                                                    |
 | MONSTER Tulpar T7 V20.1      | [链接](https://github.com/sutsurup/MONSTER-Hackintosh)                              | [链接](https://github.com/sutsurup/MONSTER-Hackintosh/blob/master/README.md) |                                                                                                             |
 | 壹号本 OneMix3 Pro           | [链接](https://github.com/lulujyc/OneMix3Pro-OpenCore)                              |                                                                              |                                                                                                             |
@@ -1548,6 +1550,7 @@
 | Asus ROG Strix B550-F Gaming       | [链接](https://github.com/FloridaMan7588/MacOS-efi)          |                                                              |                                                              |
 | Asus Rog Strix B550i               | [链接](https://github.com/huukhai/hackintosh-rog-b550i) [链接](https://github.com/tahmid-H/Asus-ROG-B550I-EFI) |                                                              |                                                              |
 | Asus TUF Gaming B550M-Plus         | [链接](https://github.com/ahmetdereli/Hackintosh-Opencore-Asus-TUF-Gaming-B550M-Plus-WI-FI-RX570) [链接](https://github.com/LuckyDeepSea/Hackintosh-ASUS-TUF-GAMING-B550M-PLUS-WIFI-II-5600X-RX6800XT-OpenCore-EFI) [链接](https://github.com/Purple-CSGO/Hackintosh-OpenCore-B550M-TUF-PLUS-WIFI-MacOS-EFI) 或 [R5-5600-550M-RX6600-6750GRE](https://github.com/goozyshi/RYZENTOSH-5600-550M-RX6600-6750GRE)|                                                              |                                                              |
+| GALAX B550M (R5 5600G + RX 6700 XT) | [链接](https://github.com/Budhycc/OpenCore-GALAX-B550M-R5-5600g-RX-6700-XT-Hackintosh) | | 5600G APU + RX 6700 XT / Sequoia |
 | Asus ROG CROSSHAIR VI HERO         | [链接](https://github.com/YWQBX/RyzenProEFI)                 |                                                              |                                                              |
 | Asus Crosshair VIII Hero           | [链接](https://github.com/steeve/ryzentosh)                  |                                                              |                                                              |
 | Asus X470 Pro                      | [链接](https://github.com/danielskowronski/BigSur_Hackintosh_on_ASUS_X470-PRO) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com)      |
@@ -2588,6 +2591,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | PC711Probe | [hrx114514x](https://github.com/hrx114514x/PC711Probe) | Lilu 插件：修 SK hynix PC711/BC711/BC511、Samsung PM991 的 IONVMeFamily Identify 超时 panic（macOS 26 原生识别则不加载） |
 | PCM Power Gadget for macOS | [RuyimgByCN](https://github.com/RuyimgByCN/pcm-power-gadget-macos) | 基于 Intel PCM 的原生功耗 / 频率 / 温度 / 性能监控（macOS 12–26） |
 | IOAudioHDA | [chris1111](https://github.com/chris1111/IOAudioHDA) | 原生 HD Audio 单 kext（bootloader 注入，非 Lilu 插件，无需 AppleALC / alcid），macOS 11–27 |
+| CirrusAudioFixup | [hoaug-tran](https://github.com/hoaug-tran/CirrusAudioFixup) | Cirrus Logic 智能功放（Smart Amp）kext，macOS 14+ |
 | SharpScaler | [ConradZn](https://github.com/ConradZn/SharpScaler) | PrismUI V3 原生 HiDPI & Intel Pipe Scaler 工作室：任意屏 2× HiDPI / SKL-KBL-CFL-ICL 硬件缩放 / macOS 13–26 |
 | RTL8852AU-macOS | [ozzylac](https://github.com/ozzylac/RTL8852AU-macOS) | Realtek RTL8852AU/RTL8832AU USB 无线网卡 kext（linux rtl8852au 移植）+ 菜单栏 App，macOS 26 |
 | kraken-mac | [zreedeecom](https://github.com/zreedeecom/kraken-mac) | NZXT Kraken Z53/Z63/Z73 一体式水冷风扇 / 水泵 / LCD 控制（Rust 原生服务） |

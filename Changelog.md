@@ -1,4 +1,12 @@
-- 2026年 12月 25日
+- 2026年 12月 26日
+  - 新增机型（笔记本）：
+    - Lenovo ThinkBook 14 G4 +IAP (21A0)（Orange-11126 / i5-1235U Alder Lake / Iris Xe 8086:46A6 / MT7921 AirportMtkWlan + SimpleMtkBtFw / AppleALC + SimpleHDA / VoodooI2C + VoodooPS2 / OC / MacBookPro16,2 / 启动参数 keepsyms=1 debug=0x100 -amfipassbeta -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling / 三码已清空，USB 表与 SSDT 机型定制）
+    - Sony VAIO Fit 15 SVE1711（Lost-Entrepreneur439 / i5-3337U Ivy Bridge / HD 4000 + GT 735M Optimus 屏蔽 / BCM43142 Wi-Fi 不可用 / RTL8111 / OC / Catalina 10.15 / MacBookAir5,2）
+    - TIMI A7S TM2037（WillisVine / Ryzen 7 5800H Cezanne / Radeon Vega 8 NootedRed 0.8.10 + RTX 3060 10DE:2520 SSDT-NoHybGfx 断电 / AX200 itlwm + IntelBluetoothFirmware / ALC256 layout 11 / VoodooI2C + VoodooI2CHID / OC 1.0.8 / 建议 Sonoma 15.x）
+  - 新增台式机：
+    - GALAX B550M（Budhycc / R5 5600G APU + RX 6700 XT / Sequoia / OpenCore）
+  - 新增驱动 & 工具：
+    - CirrusAudioFixup（hoaug-tran / ★17 / Cirrus Logic 智能功放（Smart Amp）kext，macOS 14+）
   - 新增机型（笔记本）：
     - Samsung Galaxy Book NT750XDA-KF59U（lshbluesky / i5-1135G7 Tiger Lake / Iris Xe G7 / ALC256 / AX201 / Samsung I2C 触控板 / Catalina 10.15.7 – Sonoma 14 / OC 1.0.8）
     - Razer Blade 15 Advanced 2021 RTX 3070（kaminzhi / i7-11800H / UHD 8086:9A60 + RTX 3070 10DE:249D / Sequoia 15.8.5 24H350 / OC 1.0.9 DEBUG / MacBookPro16,2 / EFI/OC-iGPU 核显模式 + EFI/OC 独显模式 / grub 自动切换 / 仅限该型号）

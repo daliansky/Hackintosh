@@ -10,8 +10,12 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 25, 2026
+Last updated: December 26, 2026
 
+- New laptops: Lenovo ThinkBook 14 G4 +IAP (i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0), Sony VAIO Fit 15 (i5-3337U / HD 4000 + GT 735M disabled / Catalina), TIMI A7S TM2037 (Ryzen 7 5800H / Vega 8 + RTX 3060 power-off / AX200)
+- New desktops: GALAX B550M (R5 5600G + RX 6700 XT / Sequoia)
+- New drivers & tools: CirrusAudioFixup (Cirrus Logic Smart Amp kext, macOS 14+)
+- December 25 update
 - New laptop models: Samsung Galaxy Book NT750XDA-KF59U (i5-1135G7 / Iris Xe G7 / ALC256 / AX201), Razer Blade 15 Advanced 2021 (i7-11800H / RTX 3070 / Sequoia 15.8.5), ThinkPad T14p Gen 1 2023 (i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1), Lenovo Qitian A7400 AIO (i3-6100 / HD 530 / ALC235 / Monterey 12.7.6), ThinkBook 16 G5+ APO (R7 7840H / 780M / Tahoe 26.6.2), Xiaoxin Pro 14 2021 Intel (i5-1135G7 / Iris Xe / Tahoe 26.7.4), Inspiron 3505 (R5 3450U / Vega 8 / macOS 12), Hasee Z8-CT7NA (i7-9750H / RTX 2060 / macOS 15.8.3)
 - Supplementary links (laptops): ThinkPad E480 (Simplyph0 script-generated EFI / Sequoia 15.8.5), XiaoXin Pro 13 (daliansky ★892), LOQ 15IAX9 (hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5), MSI MAG B460M (leggod ★139 / macOS 26)
 - New desktops & mini PCs: NUC8i7HVK (Hades Canyon / Tahoe & Sequoia), NUC11PAHi7 (Iris Xe / Tahoe 26.7.1), GA-B250M-DS3H (Sequoia 15.8.5), ASUS EX-B250M-V3 (i7-7700 / Sequoia 15.8.5), Z87P-D3 + RX580 (Sonoma → Tahoe), GEEKOM A8 (R7 8745HS / 780M / Tahoe 26.7.5), Nucintosh (general NUC EFI)
@@ -21,14 +25,9 @@ Last updated: December 25, 2026
 - More links (laptops): Dell Inspiron 7590 (vcvvvc / OpenCore), MSI GF63 Thin 9SCXR (rahulhingve / Sonoma & macOS 15), RedmiBook Pro 15S 2021 (wahaha1024 / R5-5600H / Sequoia 15.8.3)
 - New desktops: none (this batch is mostly laptop EFIs; no new desktops or mini PCs added)
 - New drivers & tools: none (no new drivers or tools in this batch; only notes such as the WTLWireless rename)
-- New category (ARM / Android Tablet): OPPO Pad Mini (OPD2515), OnePlus Pad 2 Pro (OPD2413), Xiaomi Pad 8 Pro (piano), Xiaomi Pad 6S Pro (sheng) and 29 more ARM / Android tablet EFIs and UniXNU ports; also added resources such as CrossDarwin/macOS-ForSheng, unixnu-huanmeng, mipad-dp-touch
-- December 23 update
-- New laptop models: Acer Nitro 5 AN515-57 (i7-11800H / UHD 0x9A60 / WhateverXe 0.8.7 / Tahoe 26), Dell i5-1240P (Iris Xe / WhateverXe 0.8.0 / Tahoe 26.7.4), Compaq Presario CQ42-160TU (i7 M 620 / Iron Lake), Huawei MateBook E 2023 (i7-1260U / Iris Xe / Tahoe 26.7.1), Lenovo ThinkBook 16 G8 IRL (Core 5 210H / Sequoia 15.8.4), ThinkBook 14 G6 IRL (i5-13500H / WhateverXe 0.9.0 / Tahoe 26.7.4), ThinkBook 16p Gen 6 ADR (Ryzen 9 9955HX + RTX 5060 / Sequoia 15.8.3), Samsung Galaxy Book Flex 930QCG (i5-1035G4 / Tahoe), Eve V 2017 (Core m3-7Y30 / HD 615 / Tahoe 26.7.4)
-- More links (laptops): HUAWEI MateBook D16 2024 (Miemdert / PercentualeReale / SogliaBatteria), Huawei MateBook 14 2024 (blackrion / matebook-hackintosh), ThinkPad X1 Carbon 6th Gen (Jarvisnguyen99), Acer Nitro V15 RTX 4050 (sasiskax41)
-- New desktops: MSI B760 / i5-12400F + RX 6600 XT (Sequoia 15 + Tahoe 26 dual EFI / MacPro7,1); more links: HP EliteDesk 800 G4 DM (lizanyang3), Lenovo Yoga Slim 7x (Humboldt-Zh / iCloud Fix)
-- New drivers & tools: none (this batch is mostly machine EFIs; soul-cat/InterBlackMac contains two EFIs, 930QCG and MSI B760)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
+<!-- Entries from Dec 24 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -837,6 +836,7 @@ Laptops
 | Lenovo ThinkBook 14 G7+ IAH (21TK) | [Link](https://github.com/Fromnowon/ThinkBook-14-G7-IAH-Hackintosh) | | Ultra 9 285H / Arc 140T / 3072×1920 120Hz / Tahoe (source-based stack, no prebuilt EFI) |
 | Lenovo ThinkBook 14 G7+ IAH (Core Ultra 5 225H) | [Link](https://github.com/SorasakiHinaHusband/ThinkBook-14-G7-IAH-225H-Hackintosh) | | Core Ultra 5 225H / Arc 130T / 3K 120Hz / Tahoe 26.0 / OC 1.0.8 (WTLIntelGfx XeGfx+XeMTLDriver, SMBIOS scrubbed) |
 | Lenovo ThinkBook 16 G8 IRL (21SH) | [Link](https://github.com/ayushshukla8920/ThinkBook-16-G8-IRL-Hackintosh) | | Core 5 210H / Xe A7AB / Intel CNVi 51F1 / ALC257 layout 11 / WhateverXe + WhateverXe Graphics / AirportItlwm 2.4.0-alpha / Sequoia 15.8.4 / MacBookPro16,2 |
+| Lenovo ThinkBook 14 G4 +IAP (21A0) | [Link](https://github.com/Orange-11126/ThinkBook-14-G4-IAP-Hackintosh-EFI) | | i5-1235U Alder Lake / Iris Xe / WhateverXe + AppleALC + SimpleHDA / MT7921 AirportMtkWlan / OC / MacBookPro16,2 (SMBIOS cleared, USB map and SSDT customized for this model) |
 | Lenovo ThinkBook 14 G6 IRL (21KG) | [Link](https://github.com/yeyoudev/ThinkBook14-G6-IRL-Hackintosh-Tahoe) | | i5-13500H / Iris Xe A7A0 1536MB (Metal 2) / RTL8852BE (AirPort_RTW89 0.8.0) / ALC257 SimpleHDA shdaid=101 / WhateverXe 0.9.0 + AMFIAnchor 0.1.2 / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
 | Lenovo ThinkBook 16p Gen 6 ADR (21U1) | [Link](https://github.com/Haakka/ThinkBook-16p-Gen6-Hackintosh-EFI) | | Ryzen 9 9955HX + RTX 5060 (NullMoth Metal 3) / MT7925 WTLWireless 0.15.5 / ALC287 layout 18 / ThinkBookFan.kext + ThinkBookControl / Sequoia 15.8.3 / MacPro7,1 |
 | Lenovo IdeaPad L340-15API | [Link](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI) | | Ryzen 7 3700U / Vega 10 (NootedRed) / Sonoma |
@@ -1352,8 +1352,10 @@ Laptops
 | GPD P2 MAX                   | [Link](https://github.com/Azkali/GPD-P2-MAX-Hackintosh)                             |                                                                              |                                                                                                             |
 | MSI barebone ProBox23          | [Link](https://github.com/Twilightlee/MSI_ProBox23_hackintosh)                      |                                                                              |                                                                                                             |
 | MaiBenBen_Damai5             | [Link](https://github.com/jasminebd/MaiBenBen-Damai5)                               |                                                                              | Maibenben Damai 5                                                                                               |
+| TIMI A7S (TM2037)           | [Link](https://github.com/WillisVine/TIMI-A7S-Hackintosh-OpenCore) | | Ryzen 7 5800H / Vega 8 (NootedRed) + RTX 3060 power-off / AX200 / ALC256 layout 11 / OC 1.0.8 |
 | Sony VAIO pro13              | [Link](https://github.com/raydoom/hackintosh-sony-vaio-pro13)                       |                                                                              |                                                                                                             |
 | Sony VAIO SVS1512X9E/SVS1512X9EB | [Link](https://github.com/huhugh221/Efi-Hackintosh-SVS1512X9E-B-VAIO) | | |
+| Sony VAIO Fit 15 (SVE1711) | [Link](https://github.com/Lost-Entrepreneur439/vaio-fit-15-hackintosh) | | i5-3337U / HD 4000 + GT 735M disabled / BCM43142 (Wi-Fi not working) / Catalina 10.15 |
 | Terrans Force/Devil Rays DR7 | [Link](https://github.com/Jie2GG/Hackintosh-Devil-Rays-DR7)                         |                                                                              | Terrans Force                                                                                                    |
 | MONSTER Tulpar T7 V20.1      | [Link](https://github.com/sutsurup/MONSTER-Hackintosh)                              | [Link](https://github.com/sutsurup/MONSTER-Hackintosh/blob/master/README.md) |                                                                                                             |
 | One-Netbook OneMix3 Pro           | [Link](https://github.com/lulujyc/OneMix3Pro-OpenCore)                              |                                                                              |                                                                                                             |
@@ -1548,6 +1550,7 @@ Laptops
 | Asus ROG Strix B550-F Gaming       | [Link](https://github.com/FloridaMan7588/MacOS-efi)          |                                                              |                                                              |
 | Asus Rog Strix B550i               | [Link](https://github.com/huukhai/hackintosh-rog-b550i) [Link](https://github.com/tahmid-H/Asus-ROG-B550I-EFI) |                                                              |                                                              |
 | Asus TUF Gaming B550M-Plus         | [Link](https://github.com/ahmetdereli/Hackintosh-Opencore-Asus-TUF-Gaming-B550M-Plus-WI-FI-RX570) [Link](https://github.com/LuckyDeepSea/Hackintosh-ASUS-TUF-GAMING-B550M-PLUS-WIFI-II-5600X-RX6800XT-OpenCore-EFI) [Link](https://github.com/Purple-CSGO/Hackintosh-OpenCore-B550M-TUF-PLUS-WIFI-MacOS-EFI) or [R5-5600-550M-RX6600-6750GRE](https://github.com/goozyshi/RYZENTOSH-5600-550M-RX6600-6750GRE)|                                                              |                                                              |
+| GALAX B550M (R5 5600G + RX 6700 XT) | [Link](https://github.com/Budhycc/OpenCore-GALAX-B550M-R5-5600g-RX-6700-XT-Hackintosh) | | 5600G APU + RX 6700 XT / Sequoia |
 | Asus ROG CROSSHAIR VI HERO         | [Link](https://github.com/YWQBX/RyzenProEFI)                 |                                                              |                                                              |
 | Asus Crosshair VIII Hero           | [Link](https://github.com/steeve/ryzentosh)                  |                                                              |                                                              |
 | Asus X470 Pro                      | [Link](https://github.com/danielskowronski/BigSur_Hackintosh_on_ASUS_X470-PRO) |                                                              | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com)      |
@@ -2588,6 +2591,7 @@ Reference projects:
 | PC711Probe | [hrx114514x](https://github.com/hrx114514x/PC711Probe) | Lilu plugin: fixes IONVMeFamily Identify-timeout panics on SK hynix PC711/BC711/BC511 and Samsung PM991 (does not load when macOS 26 identifies the drive natively) |
 | PCM Power Gadget for macOS | [RuyimgByCN](https://github.com/RuyimgByCN/pcm-power-gadget-macos) | Native power / frequency / temperature / performance monitor based on Intel PCM (macOS 12-26) |
 | IOAudioHDA | [chris1111](https://github.com/chris1111/IOAudioHDA) | Native HD Audio single kext (injected by the bootloader, not a Lilu plugin, no AppleALC / alcid), macOS 11-27 |
+| CirrusAudioFixup | [hoaug-tran](https://github.com/hoaug-tran/CirrusAudioFixup) | Cirrus Logic Smart Amp kext, macOS 14+ |
 | SharpScaler | [ConradZn](https://github.com/ConradZn/SharpScaler) | PrismUI V3 native HiDPI & Intel Pipe Scaler studio: 2x HiDPI on any display / SKL-KBL-CFL-ICL hardware scaling / macOS 13-26 |
 | RTL8852AU-macOS | [ozzylac](https://github.com/ozzylac/RTL8852AU-macOS) | Realtek RTL8852AU/RTL8832AU USB Wi-Fi kext (ported from linux rtl8852au) + menu bar app, macOS 26 |
 | kraken-mac | [zreedeecom](https://github.com/zreedeecom/kraken-mac) | NZXT Kraken Z53/Z63/Z73 AIO liquid cooler fan / pump / LCD control (native Rust service) |
