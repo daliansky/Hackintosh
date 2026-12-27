@@ -17,6 +17,13 @@
     - IntelGate（kaptenamv / ★2 / Swift / Intel Mac 兼容性检测 + macOS 安装器 + 启动 U 盘制作，MIT 免费）
     - tcc-helper（GeekAudio / ★7 / Swift / AMFI 关闭时按 Info.plist 反推权限写 TCC 数据库，含 Computer Use 授权）
     - QCA6174A Wireless（honesty-i-dont-know / AirportQCA6174 0.1.4 + QCA6174Bluetooth 0.3.0 + QCASleepHelper 0.3.1 / PCIe 168c:003e Dell 1028:0310 + USB 0cf3:e007 / Tahoe 26.7.5 / OC / WPA2 AES+TKIP、蓝牙音频、iCloud 定位实测）
+  - 新增 ARM 平板：
+    - OPPO Pad 5 Pro（qqraise / OPD2511 / OPD2512 / SM8850P 第五代骁龙 8 至尊版 / Adreno 840 / 13.2 英寸 3392×2400 144Hz LCD UFS 4.1 / macOS 27.3 26C5035r arm64e / 纯源码 UniXNU Format 2 移植，零二进制）
+    - 小米平板 7 Pro（yehua123-oos / muyu / SM8635 cliffs / Adreno 735 / iPadOS 27.0.1 24A446 arm64e 主线路：Metal 桌面 + Wi-Fi + Iris 视频链路已验证；iPadOS 17.7.11 存档分支）
+    - 联想拯救者 Y700 一代（Atu12138 / TB-9707F / SM8250-AC kona 骁龙 870 / iPadOS 17.7.11 21H461 / UFS 128GB 双槽双系统，Android 保留 slot a，porting-record 13/13 校验通过）
+    - 华为 MatePad 11（cccccccjz / DBY-W09 / SM8250 kona / Adreno 650 / macOS 27.3 xnu-12377 / 离线 bring-up 阶段，锁 BL 不可刷，暂不可实机引导）
+    - Amazon Fire HD 8 2020（frost-1256 / onyx / MT8168 / iOS 16.7.16 20H392 / 800×1280 竖屏 GT9110 触屏 / microSD 非破坏安装，U-Boot fastboot）
+    - 补链接：一加平板 Pro caihong（xin1104 / OPD2404 国行 16+512 / SM8650 / Adreno 750 NativeMetal 16 KiB / macOS 27.3 26C62 / 144Hz 广色域内屏 + USB-C 双外显 + 磁吸键盘压感笔）
   - 新增机型（笔记本）：
     - Lenovo ThinkBook 14 G4 +IAP (21A0)（Orange-11126 / i5-1235U Alder Lake / Iris Xe 8086:46A6 / MT7921 AirportMtkWlan + SimpleMtkBtFw / AppleALC + SimpleHDA / VoodooI2C + VoodooPS2 / OC / MacBookPro16,2 / 启动参数 keepsyms=1 debug=0x100 -amfipassbeta -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling / 三码已清空，USB 表与 SSDT 机型定制）
     - Sony VAIO Fit 15 SVE1711（Lost-Entrepreneur439 / i5-3337U Ivy Bridge / HD 4000 + GT 735M Optimus 屏蔽 / BCM43142 Wi-Fi 不可用 / RTL8111 / OC / Catalina 10.15 / MacBookAir5,2）

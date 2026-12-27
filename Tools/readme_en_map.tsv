@@ -1072,3 +1072,13 @@ i3-7100T / HD 630 / RTL8822BE / 触屏 TouchRelay / Sequoia 15.7.9 / iMac19,1	i3
 AMFI 关闭（amfi=0x80）时按 Info.plist 反推权限并写入 TCC 数据库，绕过权限弹窗	Writes TCC entries by reverse-mapping permissions from Info.plist when AMFI is off (amfi=0x80), bypassing permission prompts
 Intel Mac 安装器辅助：检测型号、推荐 macOS 版本、制作启动 U 盘（MIT 免费）	Intel Mac installer helper: detects model, recommends macOS versions, creates bootable USB (MIT, free)
 Yoga 920 菜单栏一体工具：电池养护 / 指纹解锁 / 自适应亮度 / 自动旋转	Yoga 920 all-in-one menu bar tool: battery care / fingerprint unlock / adaptive brightness / auto-rotate
+- 新增 ARM 平板：OPPO Pad 5 Pro（SM8850P / macOS 27.3 源码移植）、小米平板 7 Pro（iPadOS 27）、拯救者 Y700 一代（骁龙 870 / iPadOS 17）、华为 MatePad 11（SM8250 / macOS 27 bring-up）、Amazon Fire HD 8（MT8168 / iOS 16.7.16）	- New ARM tablets: OPPO Pad 5 Pro (SM8850P / native macOS 27.3 port), Xiaomi Pad 7 Pro (iPadOS 27), Lenovo Legion Y700 Gen 1 (Snapdragon 870 / iPadOS 17), Huawei MatePad 11 (SM8250 / macOS 27 bring-up), Amazon Fire HD 8 (MT8168 / iOS 16.7.16)
+<!-- 以下为 12月26日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 26 and earlier are archived in Changelog.md -->
+SM8650 / Adreno 750 NativeMetal 16 KiB；国行 OPD2404 实机全链路验证（144Hz + USB-C 双外显 + 磁吸键盘手写笔）	SM8650 / Adreno 750 NativeMetal 16 KiB; China OPD2404 fully verified on hardware (144Hz + USB-C dual external displays + magnetic keyboard and stylus)
+SM8850P / Adreno 840 / 13.2" 3392×2400 144Hz / macOS 27.3 源码移植（Format 2，零二进制）	SM8850P / Adreno 840 / 13.2" 3392x2400 144Hz / macOS 27.3 source-only port (Format 2, zero binaries)
+小米平板 7 Pro（muyu）	Xiaomi Pad 7 Pro (muyu)
+SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e（Metal 桌面 + Wi-Fi 已验证）	SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e (Metal desktop + Wi-Fi verified)
+联想拯救者 Y700 一代（TB-9707F）	Lenovo Legion Y700 Gen 1 (TB-9707F)
+SM8250-AC 骁龙 870 / iPadOS 17.7.11 / UFS 双系统 128GB 双槽	SM8250-AC Snapdragon 870 / iPadOS 17.7.11 / 128GB dual-slot UFS dual-boot
+SM8250 / Adreno 650 / macOS 27.3（离线 bring-up，锁 BL 暂不可刷）	SM8250 / Adreno 650 / macOS 27.3 (offline bring-up, locked bootloader not flashable yet)
+MT8168 / iOS 16.7.16 / 800×1280 触屏 / microSD 非破坏安装	MT8168 / iOS 16.7.16 / 800x1280 touchscreen / non-destructive microSD install

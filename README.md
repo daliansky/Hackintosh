@@ -16,19 +16,15 @@
 - 补充链接（笔记本）：Lenovo Yoga Duet 2020（82E9 / i5-10210U / Sequoia 15.8.5 触屏完整存档）、机械革命翼龙 15 Pro 2024（8845H / RTX 4070 / Tahoe 26.7.5）、HP EliteBook 840 G3（justuche224 / Tahoe 26.7.5 IOAudioHDA）、HP EliteBook 840 G6（bangmujer / macOS 26.4 内置麦克风 + 摄像头）、ThinkPad T14 G2 Intel（alvanmarsel / WhateverXe HDMI 音频 / Sequoia 15.8.5）
 - 新增台式机：Lenovo ThinkCentre M75s Gen 2（R7 PRO 4750G / Vega 8 / Sequoia 15.8.5）、HP Pavilion 24-r031a AIO（i3-7100T / HD 630 / Sequoia 15.7.9）
 - 新增驱动 & 工具：yoga-hub（Yoga 920 菜单栏一体工具）、IntelGate（Intel Mac 安装器辅助）、tcc-helper（AMFI 关闭时 TCC 权限写入）；驱动：QCA6174A 原生 Wi-Fi + 蓝牙套件
+- 新增 ARM 平板：OPPO Pad 5 Pro（SM8850P / macOS 27.3 源码移植）、小米平板 7 Pro（iPadOS 27）、拯救者 Y700 一代（骁龙 870 / iPadOS 17）、华为 MatePad 11（SM8250 / macOS 27 bring-up）、Amazon Fire HD 8（MT8168 / iOS 16.7.16）
 - 以下为 12月26日 更新
 - 新增机型（笔记本）：Lenovo ThinkBook 14 G4 +IAP（i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0）、Sony VAIO Fit 15（i5-3337U / HD 4000 + GT 735M 屏蔽 / Catalina）、TIMI A7S TM2037（Ryzen 7 5800H / Vega 8 + RTX 3060 断电 / AX200）
 - 新增台式机：GALAX B550M（R5 5600G + RX 6700 XT / Sequoia）
 - 新增驱动 & 工具：CirrusAudioFixup（Cirrus Logic 智能功放 kext，macOS 14+）
 - 新增 ARM 单板机：Raspberry Pi 5（ProjectMalum / macOS 27.2.1 原生 Metal）、Raspberry Pi 4（xnu-bcm2711 / XNU 移植）
-- 以下为 12月25日 更新
-- 新增机型（笔记本）：Samsung Galaxy Book NT750XDA-KF59U（i5-1135G7 / Iris Xe G7 / ALC256 / AX201）、Razer Blade 15 Advanced 2021（i7-11800H / RTX 3070 / Sequoia 15.8.5）、ThinkPad T14p Gen 1 2023（i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1）、Lenovo 启天 A7400 AIO（i3-6100 / HD 530 / ALC235 / Monterey 12.7.6）、ThinkBook 16 G5+ APO（R7 7840H / 780M / Tahoe 26.6.2）、小新 Pro 14 2021 Intel（i5-1135G7 / Iris Xe / Tahoe 26.7.4）、Inspiron 3505（R5 3450U / Vega 8 / macOS 12）、神舟 Z8-CT7NA（i7-9750H / RTX 2060 / macOS 15.8.3）
-- 补充链接（笔记本）：ThinkPad E480（Simplyph0 脚本生成 EFI / Sequoia 15.8.5）、小新 Pro 13（daliansky ★892）、LOQ 15IAX9（hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5）、MSI MAG B460M（leggod ★139 / macOS 26）
-- 新增台式机 & 迷你主机：NUC8i7HVK（Hades Canyon / Tahoe & Sequoia）、NUC11PAHi7（Iris Xe / Tahoe 26.7.1）、GA-B250M-DS3H（Sequoia 15.8.5）、ASUS EX-B250M-V3（i7-7700 / Sequoia 15.8.5）、Z87P-D3 + RX580（Sonoma → Tahoe）、GEEKOM A8（R7 8745HS / 780M / Tahoe 26.7.5）、Nucintosh（NUC 通用 EFI）
-- 新增驱动 & 工具：D-LinkUtility-Package（MediaTek USB 网卡驱动包 ★92）、WirelessAdapterCloverBigSur（Realtek USB 网卡驱动包 ★60）、WiFi-Mode-Switcher（Intel Wi-Fi itlwm/ForbiddenItlwm 切换）、Mechrevo Toolbox（机械革命 macOS 控制中心）、hackbook（GUI 硬件检测 + OpenCore 生成 ★29）、s0ix-sleep-macos（AMD Fire Range + NVIDIA Blackwell S0ix 睡眠）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月25日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月26日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -1457,7 +1453,7 @@
 | 联想小新 Pad Pro GT（TB710FU） | [链接](https://github.com/limingerf/UniXNU-tb710fu) | | SM8650Q-AB / macOS 27 干净 bring-up |
 | 一加平板 3 Pro（iceland / OPD2513） | [链接](https://github.com/zhangxucheng018/UniXNU-iceland) | | SM8850P / macOS 27（arm64e） |
 | 小米平板 6S Pro（sheng）三系统冷启 | [链接](https://github.com/mccding/UniXNU-xiaomipad6spro) | | SM8550 / macOS 27.3 + Debian + HyperOS 冷启 |
-| 一加平板 Pro（caihong / OPD2404） | [链接](https://github.com/breezeczz/UniXNU-caihong) | | SM8650 / Adreno 750 NativeMetal 16 KiB |
+| 一加平板 Pro（caihong / OPD2404） | [链接](https://github.com/breezeczz/UniXNU-caihong) [链接](https://github.com/xin1104/oneplus-pad-pro-macOS) | | SM8650 / Adreno 750 NativeMetal 16 KiB；国行 OPD2404 实机全链路验证（144Hz + USB-C 双外显 + 磁吸键盘手写笔） |
 | 三星 Galaxy Tab S8（SM-X700） | [链接](https://github.com/Jakjjeong/UniXNU-gts8wifi) | | 骁龙 8 Gen 2 / macOS 27.3 实验性 |
 | 小米平板 5（nabu） | [链接](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / GitHub Actions 构建 XNU |
 | OPPO Pad Mini（OPD2515）iPadOS arm64e | [链接](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e（UniXNU Format-2） |
@@ -1479,6 +1475,11 @@
 | 小米平板 6 Max 14（yudi）UniXNU | [链接](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
 | 联想拯救者 Y700 二代（TB320FC） | [链接](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | 联想小新 Pad Pro GT（TB710FU）双启 | [链接](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 双启 |
+| OPPO Pad 5 Pro（OPD2511） | [链接](https://github.com/qqraise/OPPO-Pad-5-Pro-macOS) | | SM8850P / Adreno 840 / 13.2" 3392×2400 144Hz / macOS 27.3 源码移植（Format 2，零二进制） |
+| 小米平板 7 Pro（muyu） | [链接](https://github.com/yehua123-oos/UniXNU-muyu-pad7pro-verynew) | | SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e（Metal 桌面 + Wi-Fi 已验证） |
+| 联想拯救者 Y700 一代（TB-9707F） | [链接](https://github.com/Atu12138/UniXNU-tb9707f) | | SM8250-AC 骁龙 870 / iPadOS 17.7.11 / UFS 双系统 128GB 双槽 |
+| 华为 MatePad 11（DBY-W09） | [链接](https://github.com/cccccccjz/dby-w09-macos27) | | SM8250 / Adreno 650 / macOS 27.3（离线 bring-up，锁 BL 暂不可刷） |
+| Amazon Fire HD 8 2020（onyx） | [链接](https://github.com/frost-1256/onyx-unixnu) | | MT8168 / iOS 16.7.16 / 800×1280 触屏 / microSD 非破坏安装 |
 
 ### ARM / Android 平板相关资源
 

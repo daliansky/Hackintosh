@@ -16,19 +16,15 @@ Last updated: December 27, 2026
 - Extra links (laptops): Lenovo Yoga Duet 2020 (82E9 / i5-10210U / Sequoia 15.8.5 touchscreen archive), MECHREVO Yilong 15 Pro 2024 (8845H / RTX 4070 / Tahoe 26.7.5), HP EliteBook 840 G3 (justuche224 / Tahoe 26.7.5 IOAudioHDA), HP EliteBook 840 G6 (bangmujer / macOS 26.4 internal microphone + camera), ThinkPad T14 G2 Intel (alvanmarsel / WhateverXe HDMI audio / Sequoia 15.8.5)
 - New desktops: Lenovo ThinkCentre M75s Gen 2 (R7 PRO 4750G / Vega 8 / Sequoia 15.8.5), HP Pavilion 24-r031a AIO (i3-7100T / HD 630 / Sequoia 15.7.9)
 - New drivers & tools: yoga-hub (Yoga 920 all-in-one menu bar tool), IntelGate (Intel Mac installer helper), tcc-helper (TCC permission writer when AMFI is off); driver: QCA6174A native Wi-Fi + Bluetooth suite
+- New ARM tablets: OPPO Pad 5 Pro (SM8850P / native macOS 27.3 port), Xiaomi Pad 7 Pro (iPadOS 27), Lenovo Legion Y700 Gen 1 (Snapdragon 870 / iPadOS 17), Huawei MatePad 11 (SM8250 / macOS 27 bring-up), Amazon Fire HD 8 (MT8168 / iOS 16.7.16)
 - December 26 update
 - New laptops: Lenovo ThinkBook 14 G4 +IAP (i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0), Sony VAIO Fit 15 (i5-3337U / HD 4000 + GT 735M disabled / Catalina), TIMI A7S TM2037 (Ryzen 7 5800H / Vega 8 + RTX 3060 power-off / AX200)
 - New desktops: GALAX B550M (R5 5600G + RX 6700 XT / Sequoia)
 - New drivers & tools: CirrusAudioFixup (Cirrus Logic Smart Amp kext, macOS 14+)
 - New ARM single-board machines: Raspberry Pi 5 (ProjectMalum / native Metal macOS 27.2.1), Raspberry Pi 4 (xnu-bcm2711 / XNU port)
-- December 25 update
-- New laptop models: Samsung Galaxy Book NT750XDA-KF59U (i5-1135G7 / Iris Xe G7 / ALC256 / AX201), Razer Blade 15 Advanced 2021 (i7-11800H / RTX 3070 / Sequoia 15.8.5), ThinkPad T14p Gen 1 2023 (i5-13500H / Iris Xe / WhateverXe / Tahoe 26.7.1), Lenovo Qitian A7400 AIO (i3-6100 / HD 530 / ALC235 / Monterey 12.7.6), ThinkBook 16 G5+ APO (R7 7840H / 780M / Tahoe 26.6.2), Xiaoxin Pro 14 2021 Intel (i5-1135G7 / Iris Xe / Tahoe 26.7.4), Inspiron 3505 (R5 3450U / Vega 8 / macOS 12), Hasee Z8-CT7NA (i7-9750H / RTX 2060 / macOS 15.8.3)
-- Supplementary links (laptops): ThinkPad E480 (Simplyph0 script-generated EFI / Sequoia 15.8.5), XiaoXin Pro 13 (daliansky ★892), LOQ 15IAX9 (hpahm Sequoia 15.8.3 + qivarnq3g Tahoe 26.7.5), MSI MAG B460M (leggod ★139 / macOS 26)
-- New desktops & mini PCs: NUC8i7HVK (Hades Canyon / Tahoe & Sequoia), NUC11PAHi7 (Iris Xe / Tahoe 26.7.1), GA-B250M-DS3H (Sequoia 15.8.5), ASUS EX-B250M-V3 (i7-7700 / Sequoia 15.8.5), Z87P-D3 + RX580 (Sonoma → Tahoe), GEEKOM A8 (R7 8745HS / 780M / Tahoe 26.7.5), Nucintosh (general NUC EFI)
-- New drivers & tools: D-LinkUtility-Package (MediaTek USB Wi-Fi driver package ★92), WirelessAdapterCloverBigSur (Realtek USB Wi-Fi driver package ★60), WiFi-Mode-Switcher (Intel Wi-Fi itlwm/ForbiddenItlwm switcher), Mechrevo Toolbox (Mechrevo macOS control center), hackbook (GUI hardware detection + OpenCore generation ★29), s0ix-sleep-macos (AMD Fire Range + NVIDIA Blackwell S0ix sleep)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 25 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 26 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -1457,7 +1453,7 @@ Laptops
 | LenovoXiaoxin Pad Pro GT (TB710FU) | [Link](https://github.com/limingerf/UniXNU-tb710fu) | | SM8650Q-AB / clean macOS 27 bring-up |
 | OnePlus Pad 3 Pro (iceland / OPD2513) | [Link](https://github.com/zhangxucheng018/UniXNU-iceland) | | SM8850P / macOS 27 (arm64e) |
 | Xiaomi Pad 6S Pro (sheng) 3-OS cold boot | [Link](https://github.com/mccding/UniXNU-xiaomipad6spro) | | SM8550 / macOS 27.3 + Debian + HyperOS cold boot |
-| OnePlus Pad Pro (caihong / OPD2404) | [Link](https://github.com/breezeczz/UniXNU-caihong) | | SM8650 / Adreno 750 NativeMetal 16 KiB |
+| OnePlus Pad Pro (caihong / OPD2404) | [Link](https://github.com/breezeczz/UniXNU-caihong) [Link](https://github.com/xin1104/oneplus-pad-pro-macOS) | | SM8650 / Adreno 750 NativeMetal 16 KiB; China OPD2404 fully verified on hardware (144Hz + USB-C dual external displays + magnetic keyboard and stylus) |
 | Samsung Galaxy Tab S8 (SM-X700) | [Link](https://github.com/Jakjjeong/UniXNU-gts8wifi) | | Snapdragon 8 Gen 2 / macOS 27.3 (experimental) |
 | Xiaomi Pad 5 (nabu) | [Link](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / XNU built via GitHub Actions |
 | OPPO Pad Mini (OPD2515)iPadOS arm64e | [Link](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e (UniXNU Format-2) |
@@ -1479,6 +1475,11 @@ Laptops
 | Xiaomi Pad 6 Max 14 (yudi) UniXNU | [Link](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
 | Lenovo Legion Y700 Gen 2 (TB320FC) | [Link](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | Lenovo Xiaoxin Pad Pro GT (TB710FU) dual boot | [Link](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 dual boot |
+| OPPO Pad 5 Pro (OPD2511) | [Link](https://github.com/qqraise/OPPO-Pad-5-Pro-macOS) | | SM8850P / Adreno 840 / 13.2" 3392x2400 144Hz / macOS 27.3 source-only port (Format 2, zero binaries) |
+| Xiaomi Pad 7 Pro (muyu) | [Link](https://github.com/yehua123-oos/UniXNU-muyu-pad7pro-verynew) | | SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e (Metal desktop + Wi-Fi verified) |
+| Lenovo Legion Y700 Gen 1 (TB-9707F) | [Link](https://github.com/Atu12138/UniXNU-tb9707f) | | SM8250-AC Snapdragon 870 / iPadOS 17.7.11 / 128GB dual-slot UFS dual-boot |
+| Huawei MatePad 11 (DBY-W09) | [Link](https://github.com/cccccccjz/dby-w09-macos27) | | SM8250 / Adreno 650 / macOS 27.3 (offline bring-up, locked bootloader not flashable yet) |
+| Amazon Fire HD 8 2020 (onyx) | [Link](https://github.com/frost-1256/onyx-unixnu) | | MT8168 / iOS 16.7.16 / 800x1280 touchscreen / non-destructive microSD install |
 
 ### ARM / Android Tablet Related Resources
 
