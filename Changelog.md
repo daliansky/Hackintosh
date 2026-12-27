@@ -1,4 +1,22 @@
-- 2026年 12月 26日
+- 2026年 12月 27日
+  - 新增机型（笔记本）：
+    - 机械革命蛟龙 16 Pro 潮玩版（Dream-Jiaozi / Ryzen 7 H255 8C16T / RTX 5050 Laptop 8GB NullMoth 3.4.1 / MT7922 13d3:3585 / 2560×1600 180Hz / Sequoia 15.8.1 24H32 / OC 1.0.8 DEBUG / MacPro7,1；配置参考包非完整 EFI，含 SSDT-EC-USBX / SSDT-CPU16 / SSDT-DJ-BAT 电池源码 / HiDPI display-override / DEPENDENCIES 哈希）
+    - Lenovo V15 G3 IAP（mjeq1 / i5-1235U Alder Lake / Iris Xe 1536MB WhateverXe / Tahoe 26.7.5 / OC；单 PC 安装记录，附件含 EFI，config.plist 三码已脱敏）
+    - Lenovo IdeaPad 3 15IIL05 81WE（emiliano-webpages-bit / i7-1065G7 Ice Lake-U / Iris Plus G7 8086:8A52 / ALC230 layout 20 / AX201 ForbiddenItlwm 0.8.0-alpha + BTLEAdvFixup / cursor-fix 修光标裁切 / CamaraLenovo.kext 修黑屏摄像头 / Tahoe 26.7.4 / SIP 全开无 root patch）
+  - 补充链接（笔记本）：
+    - Lenovo Yoga Duet 2020 82E9（Aben8848 / i5-10210U / UHD 620 spoof 0x3e9b / Wacom WACF2200 触屏 / AX201 itlwm / ALC287 功放 COEF 补丁外放 / Sequoia 15.8.5 / 关机断电 + USB-C DP Alt Mode）
+    - 机械革命翼龙 15 Pro 2024 GM5HG7A（marco0158 / R7 8845H / RTX 4070 Laptop Metal 4 / MT7922 XHC0 路由 2150/2150 / SN6140 NMXAudio / Tahoe 26.7.5 / OC 1.0.9 DEBUG / MacBookPro16,2；文档-only 仓库）
+    - HP EliteBook 840 G3（justuche224 / i7-6600U Skylake / HD 520 spoof HD 620 / CX20724 IOAudioHDA 2.0.0 / BlueToolFixup 2.7.2 + NVRAM / ECEnabler 1.0.6 电池 / Tahoe 26.7.5 / MacBookPro16,4）
+    - HP EliteBook 840 G6（bangmujer / i5 Whiskey Lake / UHD 620 / ALC215 alcid 18 / IntelSSTDMIC v1.0.8 layout 6 修内置麦克风 / HPQuantaUVCFix v1.0.2 修 Quanta 0408:5343 摄像头 / macOS 26.4 25E246 / MacBookPro15,2）
+    - ThinkPad T14 G2 Intel 20W1（alvanmarsel-prog / i5-1145G7 Tiger Lake-U / Iris Xe 8086:9A49 / WhateverXe 0.9.0 定制模块 -wex-tgl-hdmi-audio HDMI 48kHz 音频 + Hotplug / Sequoia 15.8.5 / OC 1.0.8 / 一键安装器 exe + dmg）
+  - 新增台式机：
+    - Lenovo ThinkCentre M75s Gen 2（erico-ngadianto / Ryzen 7 PRO 4750G / Radeon Vega 8 1002:1636 NootedRed Metal 3 / ALC623 / Realtek GbE / 64GB DDR4 / Sequoia 15.8.5 / OC 1.0.9 / RyzenHV 0.7.8 虚拟化 / 15 口 USB 映射）
+    - HP Pavilion 24-r031a AIO 838B（StephenFromAccounting / i3-7100T / HD 630 Metal 3 1536MB / RTL8822BE Feixiao 驱动 + TRCC / TouchRelay 触屏 / Sequoia 15.7.9 / iMac19,1 / OpCore Simplify 构建）
+  - 新增驱动 & 工具：
+    - yoga-hub（isaacmateosv / Yoga 920 菜单栏一体工具：Lenovo 电池养护 55-60% / 指纹 YogaFP 集成解锁 / ITE8353 自适应亮度 / 加速度计自动旋转）
+    - IntelGate（kaptenamv / ★2 / Swift / Intel Mac 兼容性检测 + macOS 安装器 + 启动 U 盘制作，MIT 免费）
+    - tcc-helper（GeekAudio / ★7 / Swift / AMFI 关闭时按 Info.plist 反推权限写 TCC 数据库，含 Computer Use 授权）
+    - QCA6174A Wireless（honesty-i-dont-know / AirportQCA6174 0.1.4 + QCA6174Bluetooth 0.3.0 + QCASleepHelper 0.3.1 / PCIe 168c:003e Dell 1028:0310 + USB 0cf3:e007 / Tahoe 26.7.5 / OC / WPA2 AES+TKIP、蓝牙音频、iCloud 定位实测）
   - 新增机型（笔记本）：
     - Lenovo ThinkBook 14 G4 +IAP (21A0)（Orange-11126 / i5-1235U Alder Lake / Iris Xe 8086:46A6 / MT7921 AirportMtkWlan + SimpleMtkBtFw / AppleALC + SimpleHDA / VoodooI2C + VoodooPS2 / OC / MacBookPro16,2 / 启动参数 keepsyms=1 debug=0x100 -amfipassbeta -allow3d -disablegfxfirmware -igfxdvmt -vi2c-force-polling / 三码已清空，USB 表与 SSDT 机型定制）
     - Sony VAIO Fit 15 SVE1711（Lost-Entrepreneur439 / i5-3337U Ivy Bridge / HD 4000 + GT 735M Optimus 屏蔽 / BCM43142 Wi-Fi 不可用 / RTL8111 / OC / Catalina 10.15 / MacBookAir5,2）

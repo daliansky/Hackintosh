@@ -1054,3 +1054,21 @@ ARM 单板机	ARM Single-Board Machines
 树莓派等 ARM 单板机上的 macOS 项目（非虚拟机，原生运行）：	macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, native):
 macOS 27.2.1 原生 · VideoCore VII Metal 加速 · Xcode + iPhone 模拟器实测 · ★976	macOS 27.2.1 native · VideoCore VII Metal acceleration · Xcode + iPhone Simulator tested · ★976
 XNU (xnu-8796) 移植 · fork 自 xnu-bcm2837	XNU (xnu-8796) port · forked from xnu-bcm2837
+- 新增机型（笔记本）：机械革命蛟龙 16 Pro 潮玩版（R7 H255 / RTX 5050 / MT7922 / Sequoia 15.8.1）、Lenovo V15 G3 IAP（i5-1235U / Iris Xe / Tahoe 26.7.5）、Lenovo IdeaPad 3 15IIL05（i7-1065G7 / Iris Plus G7 / Tahoe 26.7.4）	- New laptops: MECHREVO Jiaolong 16 Pro (R7 H255 / RTX 5050 / MT7922 / Sequoia 15.8.1), Lenovo V15 G3 IAP (i5-1235U / Iris Xe / Tahoe 26.7.5), Lenovo IdeaPad 3 15IIL05 (i7-1065G7 / Iris Plus G7 / Tahoe 26.7.4)
+- 补充链接（笔记本）：Lenovo Yoga Duet 2020（82E9 / i5-10210U / Sequoia 15.8.5 触屏完整存档）、机械革命翼龙 15 Pro 2024（8845H / RTX 4070 / Tahoe 26.7.5）、HP EliteBook 840 G3（justuche224 / Tahoe 26.7.5 IOAudioHDA）、HP EliteBook 840 G6（bangmujer / macOS 26.4 内置麦克风 + 摄像头）、ThinkPad T14 G2 Intel（alvanmarsel / WhateverXe HDMI 音频 / Sequoia 15.8.5）	- Extra links (laptops): Lenovo Yoga Duet 2020 (82E9 / i5-10210U / Sequoia 15.8.5 touchscreen archive), MECHREVO Yilong 15 Pro 2024 (8845H / RTX 4070 / Tahoe 26.7.5), HP EliteBook 840 G3 (justuche224 / Tahoe 26.7.5 IOAudioHDA), HP EliteBook 840 G6 (bangmujer / macOS 26.4 internal microphone + camera), ThinkPad T14 G2 Intel (alvanmarsel / WhateverXe HDMI audio / Sequoia 15.8.5)
+- 新增驱动 & 工具：yoga-hub（Yoga 920 菜单栏一体工具）、IntelGate（Intel Mac 安装器辅助）、tcc-helper（AMFI 关闭时 TCC 权限写入）；驱动：QCA6174A 原生 Wi-Fi + 蓝牙套件	- New drivers & tools: yoga-hub (Yoga 920 all-in-one menu bar tool), IntelGate (Intel Mac installer helper), tcc-helper (TCC permission writer when AMFI is off); driver: QCA6174A native Wi-Fi + Bluetooth suite
+<!-- 以下为 12月25日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 25 and earlier are archived in Changelog.md -->
+Big Sur / Tahoe 26.7.5（IOAudioHDA + ECEnabler 修声卡蓝牙电池）	Big Sur / Tahoe 26.7.5 (IOAudioHDA + ECEnabler fixes audio, Bluetooth and battery)
+macOS 26.4（IntelSSTDMIC 修内置麦克风 + HPQuantaUVCFix 修摄像头）	macOS 26.4 (IntelSSTDMIC fixes internal microphone + HPQuantaUVCFix fixes camera)
+i5-1235U / Iris Xe 1536MB（WhateverXe）/ Tahoe 26.7.5 / OC（配置记录，附件含 EFI）	i5-1235U / Iris Xe 1536MB (WhateverXe) / Tahoe 26.7.5 / OC (setup notes, EFI in repo attachments)
+i7-1065G7 / Iris Plus G7 / ALC230 / AX201 ForbiddenItlwm / Tahoe 26.7.4（SIP 全开，cursor-fix + 摄像头修复）	i7-1065G7 / Iris Plus G7 / ALC230 / AX201 ForbiddenItlwm / Tahoe 26.7.4 (SIP fully on, cursor-fix + camera fix)
+OpenCore / OpCore-Simplify；WhateverXe 0.9.0 HDMI 音频 + Hotplug（Sequoia 15.8.5）	OpenCore / OpCore-Simplify; WhateverXe 0.9.0 HDMI audio + hotplug (Sequoia 15.8.5)
+i5-10210U / UHD 620 / AX201 / Sequoia 15.8.5 触屏完整存档	i5-10210U / UHD 620 / AX201 / Sequoia 15.8.5 full touchscreen archive
+Ryzen 7 8845H + RTX 4060/4070 Laptop / 780M 无驱动（NullMoth 解 H.264-HEVC 解码） / MT7922 / Tahoe 26.7.2–26.7.5	Ryzen 7 8845H + RTX 4060/4070 Laptop / 780M no driver (NullMoth for H.264-HEVC decode) / MT7922 / Tahoe 26.7.2-26.7.5
+机械革命 蛟龙 16 Pro 潮玩版	MECHREVO Jiaolong 16 Pro
+Ryzen 7 H255 / RTX 5050 Laptop（NullMoth 3.4.1）/ MT7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1（配置参考包，非完整 EFI）	Ryzen 7 H255 / RTX 5050 Laptop (NullMoth 3.4.1) / MT7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1 (config reference pack, not a complete EFI)
+i3-7100T / HD 630 / RTL8822BE / 触屏 TouchRelay / Sequoia 15.7.9 / iMac19,1	i3-7100T / HD 630 / RTL8822BE / touchscreen TouchRelay / Sequoia 15.7.9 / iMac19,1
+原生 Wi-Fi + 蓝牙驱动 + QCASleepHelper 睡眠助手，PCIe 168c:003e / Dell 1028:0310，Tahoe 26.7.5 / OC，实验性	Native Wi-Fi + Bluetooth drivers + QCASleepHelper sleep helper, PCIe 168c:003e / Dell 1028:0310, Tahoe 26.7.5 / OC, experimental
+AMFI 关闭（amfi=0x80）时按 Info.plist 反推权限并写入 TCC 数据库，绕过权限弹窗	Writes TCC entries by reverse-mapping permissions from Info.plist when AMFI is off (amfi=0x80), bypassing permission prompts
+Intel Mac 安装器辅助：检测型号、推荐 macOS 版本、制作启动 U 盘（MIT 免费）	Intel Mac installer helper: detects model, recommends macOS versions, creates bootable USB (MIT, free)
+Yoga 920 菜单栏一体工具：电池养护 / 指纹解锁 / 自适应亮度 / 自动旋转	Yoga 920 all-in-one menu bar tool: battery care / fingerprint unlock / adaptive brightness / auto-rotate
