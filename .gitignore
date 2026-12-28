@@ -8,3 +8,7 @@ data/
 new_models.md
 requirements.txt
 *.bak
+
+# 本地工具缓存与会话环境
+.envrc
+__pycache__/
