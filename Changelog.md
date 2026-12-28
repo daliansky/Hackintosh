@@ -1,3 +1,31 @@
+- 2026年 12月 28日
+  - 新增机型（笔记本）：
+    - Dell Latitude 7285（widmonstertony / i5/i7 8代 移动 / OC）
+    - Lenovo ThinkPad L480（numancli / i5-8250U / UHD 620 / OC 1.0.8）
+    - 机械革命恒悦 E14（GeekZed / i7-13620H / Tahoe 26 / OC）
+    - 机械革命无界 15X 8745HS（Fffdmin / Ryzen 7 8745HS / Radeon 780M NootedRed / OC）
+    - ASUS Vivobook S15 S5507QA（Adamikoo / Snapdragon ARM64 / QEMU 双系统实验 / Windows 11 ARM64）
+    - Dell Inspiron 14 Plus 7430（asmpupil / OC EFI + build notes）
+    - Lenovo 小新 Air 13 2021 Intel（mofapifeng1202）
+    - dynabook G83/FP（luandapipi91 / i7-10510U 10代 Comet Lake-U / OC）
+  - 补充链接（笔记本）：
+    - Dell Latitude E5590（mr-watterson / i7-10510U UHD 620 / OC）
+    - Lenovo Y7000P IRH8 82YA（lishan85 / i7-13700H / RTX 4060 / Tahoe）
+    - HP ProBook 440 G11（whynusn / Core Ultra 5 125H Meteor Lake 8086: / macOS 26 / mtl）
+    - Dell Latitude E5400（Awjii / XenuPH / 脱敏版 + setup notes）
+    - MSI B560M MORTAR（zipplike / i5-10400 / RTX 5050 / OC）
+  - 新增台式机：
+    - Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT（Mathieumk2 / Tahoe 26 / OC）
+    - ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE 10G（wanfy1 / Tahoe 26 / OC）
+    - ThinkStation P360 + RTX 3080（dsk320 / Intel 台式机 macOS GPU 实验）
+  - 新增驱动 & 工具：
+    - hackbook-radeon（aalmamunsikder / 免费 AMD RX 6000 macOS 显卡驱动）
+    - AMD PMU/SMU 监控（RuyimgByCN / 原生 x86_64 功耗/时钟/温度 + Zen PMU/SMU）
+    - ZJS5 OpenCore 关机修复（ZaydelJmz / macOS 关机后自动重启双 kext 实验）
+    - NVIDIA OpenGL 修复（as777-cyber / Hackintosh NVIDIA OpenGL 修复）
+    - MXC6655 加速度计（maxwell-feng / IOKit 驱动 + 自动屏幕旋转）
+    - Ryzen 7 5700U NootedRed 指南（tonyreeldev / 版本与设置实测）
+
 - 2026年 12月 27日
   - 新增机型（笔记本）：
     - 机械革命蛟龙 16 Pro 潮玩版（Dream-Jiaozi / Ryzen 7 H255 8C16T / RTX 5050 Laptop 8GB NullMoth 3.4.1 / MT7922 13d3:3585 / 2560×1600 180Hz / Sequoia 15.8.1 24H32 / OC 1.0.8 DEBUG / MacPro7,1；配置参考包非完整 EFI，含 SSDT-EC-USBX / SSDT-CPU16 / SSDT-DJ-BAT 电池源码 / HiDPI display-override / DEPENDENCIES 哈希）

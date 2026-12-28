@@ -1082,3 +1082,25 @@ SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e（Metal 桌面 + Wi-Fi 已验证）	S
 SM8250-AC 骁龙 870 / iPadOS 17.7.11 / UFS 双系统 128GB 双槽	SM8250-AC Snapdragon 870 / iPadOS 17.7.11 / 128GB dual-slot UFS dual-boot
 SM8250 / Adreno 650 / macOS 27.3（离线 bring-up，锁 BL 暂不可刷）	SM8250 / Adreno 650 / macOS 27.3 (offline bring-up, locked bootloader not flashable yet)
 MT8168 / iOS 16.7.16 / 800×1280 触屏 / microSD 非破坏安装	MT8168 / iOS 16.7.16 / 800x1280 touchscreen / non-destructive microSD install
+- 新增机型（笔记本）：Dell Latitude 7285、ThinkPad L480（i5-8250U / OC 1.0.8）、机械革命恒悦 E14（i7-13620H / Tahoe 26）、机械革命无界 15X（8745HS / Radeon 780M）、ASUS Vivobook S15 S5507QA（Snapdragon ARM / QEMU 双系统）、Dell Inspiron 14 Plus 7430、Lenovo 小新 Air 13 2021（Intel 版）、dynabook G83/FP（i7-10510U / 10代 Comet Lake-U）	- New laptops: Dell Latitude 7285, ThinkPad L480 (i5-8250U / OC 1.0.8), Mechrevo Hengyue E14 (i7-13620H / Tahoe 26), Mechrevo Wujie 15X (8745HS / Radeon 780M), ASUS Vivobook S15 S5507QA (Snapdragon ARM / QEMU dual-boot), Dell Inspiron 14 Plus 7430, Lenovo XiaoXin Air 13 2021 (Intel), dynabook G83/FP (i7-10510U / 10th-gen Comet Lake-U)
+- 补充链接（笔记本）：Dell Latitude E5590、Y7000P IRH8（lishan85 版）、HP ProBook 440 G11（whynusn mtl 版）、Dell Latitude E5400（Awjii / XenuPH）、MSI B560M MORTAR（RTX 5050 版）	- Added links (laptops): Dell Latitude E5590, Y7000P IRH8 (lishan85), HP ProBook 440 G11 (whynusn mtl), Dell Latitude E5400 (Awjii / XenuPH), MSI B560M MORTAR (RTX 5050)
+- 新增台式机：Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT（Tahoe 26）、ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE（Tahoe 26）、ThinkStation P360（RTX 3080 GPU 实验）	- New desktops: Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT (Tahoe 26), ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE (Tahoe 26), ThinkStation P360 (RTX 3080 GPU experiment)
+- 新增驱动 & 工具：hackbook-radeon（RX 6000 免费 macOS 驱动）、AMD PMU/SMU 监控、ZJS5 OpenCore 关机修复、NVIDIA OpenGL 修复、MXC6655 加速度计 IOKit 驱动	- New drivers & tools: hackbook-radeon (free macOS driver for RX 6000), AMD PMU/SMU monitor, ZJS5 OpenCore shutdown fix, NVIDIA OpenGL fix, MXC6655 accelerometer IOKit driver
+Snapdragon ARM64 / QEMU 双系统实验	Snapdragon ARM64 / QEMU dual-boot experiment
+Ryzen 7 5700U NootedRed 指南	Ryzen 7 5700U NootedRed guide
+NootedRed 版本与设置实测	NootedRed version & settings tested
+2021 款 Intel 版	2021 Intel version
+机械革命 恒悦 E14	Mechrevo Hengyue E14
+7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1（配置参考包，非完整 EFI）	7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1 (config reference pack, not a complete EFI)
+i7-10510U / 10代 Comet Lake-U	i7-10510U / 10th-gen Comet Lake-U
+RX 6000 系列	RX 6000 series
+免费 macOS 显卡驱动	Free macOS graphics driver
+NVIDIA OpenGL 修复	NVIDIA OpenGL fix
+Hackintosh NVIDIA OpenGL 修复	Hackintosh NVIDIA OpenGL fix
+MXC6655 加速度计	MXC6655 accelerometer
+MXC6655 IOKit 驱动 + 自动屏幕旋转	MXC6655 IOKit driver + automatic screen rotation
+Intel 台式机 macOS + RTX 3080 GPU 实验	Intel desktop macOS + RTX 3080 GPU experiment
+AMD PMU/SMU 监控	AMD PMU/SMU monitor
+原生 macOS x86_64 AMD 功耗/时钟/温度 + Zen PMU/SMU 监控	Native macOS x86_64 AMD power/clock/thermal + Zen PMU/SMU monitor
+ZJS5 OpenCore 关机修复	ZJS5 OpenCore shutdown fix
+macOS 关机后自动重启的实验性双 kext 修复	Experimental dual-kext fix for macOS auto-restart after shutdown
