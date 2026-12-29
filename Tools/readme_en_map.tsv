@@ -1104,3 +1104,8 @@ AMD PMU/SMU 监控	AMD PMU/SMU monitor
 原生 macOS x86_64 AMD 功耗/时钟/温度 + Zen PMU/SMU 监控	Native macOS x86_64 AMD power/clock/thermal + Zen PMU/SMU monitor
 ZJS5 OpenCore 关机修复	ZJS5 OpenCore shutdown fix
 macOS 关机后自动重启的实验性双 kext 修复	Experimental dual-kext fix for macOS auto-restart after shutdown
+- 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）	- New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
+- 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）	- Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
+机械革命 蛟龙 16 Pro	MECHREVO Jiaolong 16 Pro
+Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记（已脱敏）	Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC config & hardware notes (sanitized)
+玄派玄智星墨影 MetawiseBook (7840H)	Metaphyuni MetawiseBook (7840H)

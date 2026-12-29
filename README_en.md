@@ -10,8 +10,11 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
+- New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
+- Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
+- December 28 update
 - New laptops: Dell Latitude 7285, ThinkPad L480 (i5-8250U / OC 1.0.8), Mechrevo Hengyue E14 (i7-13620H / Tahoe 26), Mechrevo Wujie 15X (8745HS / Radeon 780M), ASUS Vivobook S15 S5507QA (Snapdragon ARM / QEMU dual-boot), Dell Inspiron 14 Plus 7430, Lenovo XiaoXin Air 13 2021 (Intel), dynabook G83/FP (i7-10510U / 10th-gen Comet Lake-U)
 - Added links (laptops): Dell Latitude E5590, Y7000P IRH8 (lishan85), HP ProBook 440 G11 (whynusn mtl), Dell Latitude E5400 (Awjii / XenuPH), MSI B560M MORTAR (RTX 5050)
 - New desktops: Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT (Tahoe 26), ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE (Tahoe 26), ThinkStation P360 (RTX 3080 GPU experiment)
@@ -1132,6 +1135,7 @@ Laptops
 | Mechrevo Kuangshi X | [Link](https://github.com/encoXJH/hackintosh-Mechanical-Revolution) | | i7-14650HX / RTX 5060 (requires 1401 driver) / AX201 / Tahoe 26.7.1 |
 | Mechrevo Yaoshi 16Ultra | [Link](https://github.com/hantong1/Mechrevo-255HX-RTX5060-Hackintosh-EFI) | | Core Ultra 7 255HX / RTX 5060 (requires 1401 driver) / Tahoe 26.7.3 / OC 1.0.9 / MacBookPro16,2 |
 | Mechrevo Jiaolong 15 Pro | [Link](https://github.com/QAQxiaoyu14/mechrevo-jiaolong15pro-hackintosh-journey) | | Ryzen 7 7435H / RTX 4060 / MT7922 / Sequoia 15.8.4 real-machine journey notes (boot stability experiments) |
+| MECHREVO Jiaolong 16 Pro | [Link](https://github.com/Dream-Jiaozi/Jiaolong16Pro-Hackintosh) | | Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC config & hardware notes (sanitized) |
 | Mechrevo Wujie 15X (8745HS) | [Link](https://github.com/Fffdmin/MECHREVO-WUJIE15X-8745HS-Hackintosh) | | 8745HS / Radeon 780M |
 | Mechrevo Hengyue E14 | [Link](https://github.com/GeekZed/Mechrevo-E14-i7-13620H-Hackintosh) | | i7-13620H / Tahoe 26 |7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1 (config reference pack, not a complete EFI) |
 
@@ -1390,7 +1394,8 @@ Laptops
 | Microsoft Surface Laptop 4 | [Link](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Bootloader built on Windows, Tahoe / S0ix patches |
 | Unowhy Y13 | [Link](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake accel / Mojave |
 | TECNO MEGABOOK T15DA | [Link](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7 (NootedRed 0.8.10)/ Sequoia 15.6.1 |
-| Lenovo Yoga Slim 7x (Snapdragon X Elite) | [Link](https://github.com/sqlsec/Snapdragon-Hackintosh) [Link](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) | | Snapdragon X Elite Oryon 12-core / Adreno X1-85 / boot macOS 27.3 directly from UEFI (ARM Hackintosh) |
+| Lenovo Yoga Slim 7x (Snapdragon X Elite) | [Link](https://github.com/sqlsec/Snapdragon-Hackintosh) [Link](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [Link](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) | | Snapdragon X Elite Oryon 12-core / Adreno X1-85 / boot macOS 27.3 directly from UEFI (ARM Hackintosh) |
+| Metaphyuni MetawiseBook (7840H) | [Link](https://github.com/beiqi7/METAPHYUNI-MetawiseBook-7840H-Hackintosh) | | Ryzen 7 7840H / Radeon 780M / Tahoe 26 / OC 1.0.8 |
 | ASUS Vivobook 14 Snapdragon X1407QA | [Link](https://github.com/FlintyLemming/snapdragon-hackintosh-x1) | | Snapdragon X (Adreno X1-85 lineage) / macOS 27.3 direct UEFI boot |
 | Snapdragon 8 Elite tablet | [Link](https://github.com/mccding/Snapdragon8Elite-Hackintosh) | | Snapdragon 8 Elite tablet / macOS 27 native zero-translation Metal |
 | Axioo Hype 7 AMD X8 | [Link](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3 (RembrandtGPU + RBAMDFramebuffer)/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |

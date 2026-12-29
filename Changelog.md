@@ -1,3 +1,10 @@
+- 2026年 12月 29日
+  - 新增机型（笔记本）：
+    - 机械革命蛟龙 16 Pro（Dream-Jiaozi / Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记已脱敏）
+    - 玄派玄智星墨影 MetawiseBook 7840H（beiqi7 / Ryzen 7 7840H / Radeon 780M / Tahoe 26 / OC 1.0.8）
+  - 补充链接（笔记本）：
+    - 联想 Yoga Slim 7x 83ED（iicto / Snapdragon X1E-78-100 / macOS 27.3 UniXNU EFI & 配套增强套件：Wave 5B 原生 Adreno Metal V2、90Hz 3K OLED HDR、离电深睡 ~1.37W、关机防卡死）
+
 - 2026年 12月 28日
   - 新增机型（笔记本）：
     - Dell Latitude 7285（widmonstertony / i5/i7 8代 移动 / OC）

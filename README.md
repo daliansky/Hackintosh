@@ -10,8 +10,11 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月28日
+更新日期：2026年12月29日
 
+- 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）
+- 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）
+- 以下为 12月28日 更新
 - 新增机型（笔记本）：Dell Latitude 7285、ThinkPad L480（i5-8250U / OC 1.0.8）、机械革命恒悦 E14（i7-13620H / Tahoe 26）、机械革命无界 15X（8745HS / Radeon 780M）、ASUS Vivobook S15 S5507QA（Snapdragon ARM / QEMU 双系统）、Dell Inspiron 14 Plus 7430、Lenovo 小新 Air 13 2021（Intel 版）、dynabook G83/FP（i7-10510U / 10代 Comet Lake-U）
 - 补充链接（笔记本）：Dell Latitude E5590、Y7000P IRH8（lishan85 版）、HP ProBook 440 G11（whynusn mtl 版）、Dell Latitude E5400（Awjii / XenuPH）、MSI B560M MORTAR（RTX 5050 版）
 - 新增台式机：Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT（Tahoe 26）、ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE（Tahoe 26）、ThinkStation P360（RTX 3080 GPU 实验）
@@ -1132,6 +1135,7 @@
 | 机械革命 旷世 X | [链接](https://github.com/encoXJH/hackintosh-Mechanical-Revolution) | | i7-14650HX / RTX 5060（需 1401 驱动）/ AX201 / Tahoe 26.7.1 |
 | 机械革命 耀世 16Ultra | [链接](https://github.com/hantong1/Mechrevo-255HX-RTX5060-Hackintosh-EFI) | | Core Ultra 7 255HX / RTX 5060（需 1401 驱动）/ Tahoe 26.7.3 / OC 1.0.9 / MacBookPro16,2 |
 | 机械革命 蛟龙 15 Pro | [链接](https://github.com/QAQxiaoyu14/mechrevo-jiaolong15pro-hackintosh-journey) | | Ryzen 7 7435H / RTX 4060 / MT7922 / Sequoia 15.8.4 实机历程记录（开机稳定性实验） |
+| 机械革命 蛟龙 16 Pro | [链接](https://github.com/Dream-Jiaozi/Jiaolong16Pro-Hackintosh) | | Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记（已脱敏） |
 | 机械革命 无界 15X (8745HS) | [链接](https://github.com/Fffdmin/MECHREVO-WUJIE15X-8745HS-Hackintosh) | | 8745HS / Radeon 780M |
 | 机械革命 恒悦 E14 | [链接](https://github.com/GeekZed/Mechrevo-E14-i7-13620H-Hackintosh) | | i7-13620H / Tahoe 26 |7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1（配置参考包，非完整 EFI） |
 
@@ -1390,7 +1394,8 @@
 | Microsoft Surface Laptop 4 | [链接](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Windows 下制作引导，Tahoe / S0ix 补丁 |
 | Unowhy Y13 | [链接](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake 加速 / Mojave |
 | TECNO MEGABOOK T15DA | [链接](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7（NootedRed 0.8.10）/ Sequoia 15.6.1 |
-| 联想 Yoga Slim 7x（Snapdragon X Elite） | [链接](https://github.com/sqlsec/Snapdragon-Hackintosh) [链接](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) | | 骁龙 X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3（ARM 黑苹果） |
+| 联想 Yoga Slim 7x（Snapdragon X Elite） | [链接](https://github.com/sqlsec/Snapdragon-Hackintosh) [链接](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [链接](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) | | 骁龙 X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3（ARM 黑苹果） |
+| 玄派玄智星墨影 MetawiseBook (7840H) | [链接](https://github.com/beiqi7/METAPHYUNI-MetawiseBook-7840H-Hackintosh) | | Ryzen 7 7840H / Radeon 780M / Tahoe 26 / OC 1.0.8 |
 | 华硕无畏 14 骁龙版 X1407QA | [链接](https://github.com/FlintyLemming/snapdragon-hackintosh-x1) | | 骁龙 X (Adreno X1-85 同源) / macOS 27.3 UEFI 直接启动 |
 | 骁龙 8 至尊版平板 | [链接](https://github.com/mccding/Snapdragon8Elite-Hackintosh) | | 骁龙 8 Elite 平板 / macOS 27 原生零转译 Metal |
 | Axioo Hype 7 AMD X8 | [链接](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3（RembrandtGPU + RBAMDFramebuffer）/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |
