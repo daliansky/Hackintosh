@@ -14,6 +14,7 @@ Last updated: December 30, 2026
 
 - New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
 - Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
+- Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
 - December 29 update
 - New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
 - Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
@@ -2355,7 +2356,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | NootedRed | [ChefKissInc](https://github.com/ChefKissInc/NootedRed) | iGPU | iGPU support |
 | RX 780M Hackintosh | [OscarrWu](https://github.com/OscarrWu/780m-hackintosh) | 780M (RDNA3) | Native kext, powers up PSP/SMU/GPU directly |
 | nullarc | [luuumi-dev](https://github.com/luuumi-dev/nullarc) | 780M | Metal / WindowServer 120Hz / Vulkan |
-| RX 9070 RDNA4 | [RX4Darwin](https://github.com/RX4Darwin/AMDRadeonRDNA4.kext) | RX 9070/9070 XT | Experimental, Metal via paravirtual GPU |
+| RX 9070 RDNA4 | [RX4Darwin](https://github.com/RX4Darwin/AMDRadeonRDNA4) | RX 9060/9060 XT/9070/9070 GRE/AI PRO R9700 (RDNA4) | Lilu plugin, native Metal/OpenGL/Vulkan (paravirtual GPU optional) |
 | Navi3Darwin | [vv1raq](https://github.com/vv1raq/Navi3Darwin) | RX 7000 series (RDNA3 Navi 31/32/33) | Experimental RDNA3 driver written from scratch |
 | RX 9070 / 9060 XT driver collection | [ekremx25](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS) [ekremx25/macOS27](https://github.com/ekremx25/9070XT-Hackintosh-macOS27) | RX 9070 / 9070 XT / 9060 XT (RDNA4) | Kernel driver + distribution tooling |
 | RX 9070 XT build log | [806118964](https://github.com/806118964/rx9070xt-macos-tahoe) | RX 9070 XT (Navi 48) | ZooTycoon on a Ryzen 7 9850X3D running Tahoe 26.7.3 |

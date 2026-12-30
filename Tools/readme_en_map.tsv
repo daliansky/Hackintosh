@@ -1112,3 +1112,5 @@ Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记（已脱敏�
 - 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）	- New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
 - 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）	- Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
 <!-- 以下为 12月27日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 27 and earlier are archived in Changelog.md -->
+- 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）	- Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
+Lilu 插件，原生 Metal/OpenGL/Vulkan（可切 paravirtual GPU）	Lilu plugin, native Metal/OpenGL/Vulkan (paravirtual GPU optional)

@@ -14,6 +14,7 @@
 
 - 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
 - 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
+- 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）
 - 以下为 12月29日 更新
 - 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）
 - 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）
@@ -2355,7 +2356,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | NootedRed | [ChefKissInc](https://github.com/ChefKissInc/NootedRed) | 核显 iGPU | iGPU 支持 |
 | RX 780M Hackintosh | [OscarrWu](https://github.com/OscarrWu/780m-hackintosh) | 780M (RDNA3) | 原生 kext，PSP/SMU/GPU 直接上电 |
 | nullarc | [luuumi-dev](https://github.com/luuumi-dev/nullarc) | 780M | Metal / WindowServer 120Hz / Vulkan |
-| RX 9070 RDNA4 | [RX4Darwin](https://github.com/RX4Darwin/AMDRadeonRDNA4.kext) | RX 9070/9070 XT | 实验性，Metal via paravirtual GPU |
+| RX 9070 RDNA4 | [RX4Darwin](https://github.com/RX4Darwin/AMDRadeonRDNA4) | RX 9060/9060 XT/9070/9070 GRE/AI PRO R9700 (RDNA4) | Lilu 插件，原生 Metal/OpenGL/Vulkan（可切 paravirtual GPU） |
 | Navi3Darwin | [vv1raq](https://github.com/vv1raq/Navi3Darwin) | RX 7000 系 (RDNA3 Navi 31/32/33) | 实验性从零实现的 RDNA3 驱动 |
 | RX 9070 / 9060 XT 驱动合集 | [ekremx25](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS) [ekremx25/macOS27](https://github.com/ekremx25/9070XT-Hackintosh-macOS27) | RX 9070 / 9070 XT / 9060 XT (RDNA4) | kernel 驱动 + 分发工具 |
 | RX 9070 XT 装机记录 | [806118964](https://github.com/806118964/rx9070xt-macos-tahoe) | RX 9070 XT (Navi 48) | ZooTycoon 于 Ryzen 7 9850X3D 上的 Tahoe 26.7.3 实装 |

@@ -3,6 +3,8 @@
     - ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控 / OC 配置，睡眠待补 SSDT）
   - 补充链接（ARM 平板）：
     - 联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P 骁龙 8 Elite Gen 5 / Adreno 840 / macOS 27.3 / Android 双槽共存）
+  - 更新驱动 & 工具：
+    - RX4Darwin/AMDRadeonRDNA4（RDNA4：RX 9060/9060 XT/9070/9070 GRE/AI PRO R9700，原生 Metal/OpenGL/Vulkan，Lilu 插件；旧仓库名 AMDRadeonRDNA4.kext 已改名跳转）
 
 - 2026年 12月 29日
   - 新增机型（笔记本）：
