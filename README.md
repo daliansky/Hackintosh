@@ -10,8 +10,11 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月29日
+更新日期：2026年12月30日
 
+- 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
+- 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
+- 以下为 12月29日 更新
 - 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）
 - 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）
 - 以下为 12月28日 更新
@@ -19,14 +22,9 @@
 - 补充链接（笔记本）：Dell Latitude E5590、Y7000P IRH8（lishan85 版）、HP ProBook 440 G11（whynusn mtl 版）、Dell Latitude E5400（Awjii / XenuPH）、MSI B560M MORTAR（RTX 5050 版）
 - 新增台式机：Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT（Tahoe 26）、ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE（Tahoe 26）、ThinkStation P360（RTX 3080 GPU 实验）
 - 新增驱动 & 工具：hackbook-radeon（RX 6000 免费 macOS 驱动）、AMD PMU/SMU 监控、ZJS5 OpenCore 关机修复、NVIDIA OpenGL 修复、MXC6655 加速度计 IOKit 驱动
-- 以下为 12月27日 更新
-- 新增机型（笔记本）：Lenovo ThinkBook 14 G4 +IAP（i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0）、Sony VAIO Fit 15（i5-3337U / HD 4000 + GT 735M 屏蔽 / Catalina）、TIMI A7S TM2037（Ryzen 7 5800H / Vega 8 + RTX 3060 断电 / AX200）
-- 新增台式机：GALAX B550M（R5 5600G + RX 6700 XT / Sequoia）
-- 新增驱动 & 工具：CirrusAudioFixup（Cirrus Logic 智能功放 kext，macOS 14+）
-- 新增 ARM 单板机：Raspberry Pi 5（ProjectMalum / macOS 27.2.1 原生 Metal）、Raspberry Pi 4（xnu-bcm2711 / XNU 移植）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月26日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月27日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -962,7 +960,7 @@
 | Thinkpad T470S                     | [链接](https://github.com/Altairko/Lenovo-T470s-Clover) [链接](https://github.com/YBN-JUAN/T470s-OpenCore-EFI) |                                                              | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) `00JT494`联想版 |
 | ThinkPad T470p                     | [链接](https://github.com/lohcve/EFI_T470P)                  | [链接](https://github.com/lohcve/EFI_T470P/blob/master/README.md) | ThinkPad T470p                                               |
 | ThinkPad T480                      | [链接](https://github.com/rhkjyn/T480-Hackintosh-FULL) [链接](https://github.com/stefanospin7/thinkpad-t480-hackintosh-tahoe) [链接](https://github.com/EETagent/T480-OpenCore-Hackintosh) |                                                              | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
-| ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) [链接](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[链接](https://github.com/bdragonh/T480S-BIGSUR-EFI) | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
+| ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) [链接](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[链接](https://github.com/bdragonh/T480S-BIGSUR-EFI) [链接](https://github.com/afh21-21/Thinkpad-T480s-Hackintosh-With-Touch) | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T480s                     | [链接](https://github.com/kk1987/T480s-hackintosh) <br /> | [链接](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | ThinkPad T480s<br />网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T490                      | [链接](https://github.com/yusifsalam/t490-macos) [链接](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) [链接](https://github.com/SanketRohilla/ThinkPad-T490-Hackintosh) |                                                              | Sonoma ~ Tahoe |
 | ThinkPad X13 | [链接](https://github.com/lieInYourCloset/Thinkpad-X13-Hackintosh) | | i5-10210U / OpenCore |
@@ -1481,7 +1479,7 @@
 | 小米平板 5 Pro Wi-Fi（elish）XNU | [链接](https://github.com/elish-XNU/UniXNU-elish) | | SM8250-AC / XNU·iPadOS 17 |
 | 联想小新 Pad Pro 12.7 2025（TB375FC） | [链接](https://github.com/liimagination/UniXNU-tb375fc) | | MT6897 / macOS 27.3 Desktop |
 | 联想拯救者 Y700 三代（TB321FU） | [链接](https://github.com/Nothing1024/y700-gen3-macos) | | SM8650P / macOS 27.3 arm64e |
-| 联想拯救者 Y700 五代（TB323FU） | [链接](https://github.com/juniorWee/y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
+| 联想拯救者 Y700 五代（TB323FU） | [链接](https://github.com/juniorWee/y700-gen5-macos) [链接](https://github.com/simonpham/legion-y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
 | 联想拯救者 Y700 四代（TB322FC） | [链接](https://github.com/chenyuhao0628/legion-y700-gen4-macos) | | SM8750P / macOS 27.3 裸机 bring-up |
 | 联想拯救者 Y700 四代（TB322FC）26C5035r | [链接](https://github.com/5aaee9/tb322fc-unixnu-macos) | | SM8750P / macOS 27.3（26C5035r） |
 | 小米平板 6 Max 14（yudi）UniXNU | [链接](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |

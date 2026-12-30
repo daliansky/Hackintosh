@@ -10,8 +10,11 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 29, 2026
+Last updated: December 30, 2026
 
+- New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
+- Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
+- December 29 update
 - New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
 - Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
 - December 28 update
@@ -19,14 +22,9 @@ Last updated: December 29, 2026
 - Added links (laptops): Dell Latitude E5590, Y7000P IRH8 (lishan85), HP ProBook 440 G11 (whynusn mtl), Dell Latitude E5400 (Awjii / XenuPH), MSI B560M MORTAR (RTX 5050)
 - New desktops: Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT (Tahoe 26), ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE (Tahoe 26), ThinkStation P360 (RTX 3080 GPU experiment)
 - New drivers & tools: hackbook-radeon (free macOS driver for RX 6000), AMD PMU/SMU monitor, ZJS5 OpenCore shutdown fix, NVIDIA OpenGL fix, MXC6655 accelerometer IOKit driver
-- December 27 update
-- New laptops: Lenovo ThinkBook 14 G4 +IAP (i5-1235U / Iris Xe / WhateverXe / MT7921 / 21A0), Sony VAIO Fit 15 (i5-3337U / HD 4000 + GT 735M disabled / Catalina), TIMI A7S TM2037 (Ryzen 7 5800H / Vega 8 + RTX 3060 power-off / AX200)
-- New desktops: GALAX B550M (R5 5600G + RX 6700 XT / Sequoia)
-- New drivers & tools: CirrusAudioFixup (Cirrus Logic Smart Amp kext, macOS 14+)
-- New ARM single-board machines: Raspberry Pi 5 (ProjectMalum / native Metal macOS 27.2.1), Raspberry Pi 4 (xnu-bcm2711 / XNU port)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 26 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 27 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -962,7 +960,7 @@ Laptops
 | Thinkpad T470S                     | [Link](https://github.com/Altairko/Lenovo-T470s-Clover) [Link](https://github.com/YBN-JUAN/T470s-OpenCore-EFI) |                                                              | Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) `00JT494` Lenovo version |
 | ThinkPad T470p                     | [Link](https://github.com/lohcve/EFI_T470P)                  | [Link](https://github.com/lohcve/EFI_T470P/blob/master/README.md) | ThinkPad T470p                                               |
 | ThinkPad T480                      | [Link](https://github.com/rhkjyn/T480-Hackintosh-FULL) [Link](https://github.com/stefanospin7/thinkpad-t480-hackintosh-tahoe) [Link](https://github.com/EETagent/T480-OpenCore-Hackintosh) |                                                              | Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) |
-| ThinkPad T480s                     | [Link](https://github.com/kk1987/T480s-hackintosh) [Link](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[Link](https://github.com/bdragonh/T480S-BIGSUR-EFI) | [Link](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) |
+| ThinkPad T480s                     | [Link](https://github.com/kk1987/T480s-hackintosh) [Link](https://github.com/bdragonh/T480S-BIGSUR-EFI)<br />[Link](https://github.com/bdragonh/T480S-BIGSUR-EFI) [Link](https://github.com/afh21-21/Thinkpad-T480s-Hackintosh-With-Touch) | [Link](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T480s                     | [Link](https://github.com/kk1987/T480s-hackintosh) <br /> | [Link](https://github.com/kk1987/T480s-hackintosh/blob/master/README.md) | ThinkPad T480s<br />Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) |
 | ThinkPad T490                      | [Link](https://github.com/yusifsalam/t490-macos) [Link](https://github.com/5T33Z0/Thinkpad-T490-Hackintosh-OpenCore) [Link](https://github.com/SanketRohilla/ThinkPad-T490-Hackintosh) |                                                              | Sonoma ~ Tahoe |
 | ThinkPad X13 | [Link](https://github.com/lieInYourCloset/Thinkpad-X13-Hackintosh) | | i5-10210U / OpenCore |
@@ -1481,7 +1479,7 @@ Laptops
 | Xiaomi Pad 5 Pro Wi-Fi (elish) XNU | [Link](https://github.com/elish-XNU/UniXNU-elish) | | SM8250-AC / XNU·iPadOS 17 |
 | LenovoXiaoxin Pad Pro 12.7 2025 (TB375FC) | [Link](https://github.com/liimagination/UniXNU-tb375fc) | | MT6897 / macOS 27.3 Desktop |
 | Lenovo Legion Y700 Gen 3 (TB321FU) | [Link](https://github.com/Nothing1024/y700-gen3-macos) | | SM8650P / macOS 27.3 arm64e |
-| Lenovo Legion Y700 Gen 5 (TB323FU) | [Link](https://github.com/juniorWee/y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
+| Lenovo Legion Y700 Gen 5 (TB323FU) | [Link](https://github.com/juniorWee/y700-gen5-macos) [Link](https://github.com/simonpham/legion-y700-gen5-macos) | | SM8850P / 165Hz / macOS 27.3 |
 | Lenovo Legion Y700 Gen 4 (TB322FC) | [Link](https://github.com/chenyuhao0628/legion-y700-gen4-macos) | | SM8750P / bare-metal macOS 27.3 bring-up |
 | Lenovo Legion Y700 Gen 4 (TB322FC) 26C5035r | [Link](https://github.com/5aaee9/tb322fc-unixnu-macos) | | SM8750P / macOS 27.3 (26C5035r) |
 | Xiaomi Pad 6 Max 14 (yudi) UniXNU | [Link](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
