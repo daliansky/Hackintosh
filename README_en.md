@@ -10,22 +10,21 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 
+- New laptop model: Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8)
+- Driver update: RedNavi repository moved to rednavi-devs (RDNA3 RX 7800 XT / 7700 XT / 7600 native display + Vulkan + Metal)
+- New driver & tool: hackperfect (terminal diagnostics: scans drivers / USB ports / OC config, fixes hidden USB ports)
+- December 30 update
 - New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
 - Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
 - Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
 - December 29 update
 - New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
 - Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
-- December 28 update
-- New laptops: Dell Latitude 7285, ThinkPad L480 (i5-8250U / OC 1.0.8), Mechrevo Hengyue E14 (i7-13620H / Tahoe 26), Mechrevo Wujie 15X (8745HS / Radeon 780M), ASUS Vivobook S15 S5507QA (Snapdragon ARM / QEMU dual-boot), Dell Inspiron 14 Plus 7430, Lenovo XiaoXin Air 13 2021 (Intel), dynabook G83/FP (i7-10510U / 10th-gen Comet Lake-U)
-- Added links (laptops): Dell Latitude E5590, Y7000P IRH8 (lishan85), HP ProBook 440 G11 (whynusn mtl), Dell Latitude E5400 (Awjii / XenuPH), MSI B560M MORTAR (RTX 5050)
-- New desktops: Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT (Tahoe 26), ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE (Tahoe 26), ThinkStation P360 (RTX 3080 GPU experiment)
-- New drivers & tools: hackbook-radeon (free macOS driver for RX 6000), AMD PMU/SMU monitor, ZJS5 OpenCore shutdown fix, NVIDIA OpenGL fix, MXC6655 accelerometer IOKit driver
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 27 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 28 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -841,6 +840,7 @@ Laptops
 | Lenovo ThinkBook 16 G8 IRL (21SH) | [Link](https://github.com/ayushshukla8920/ThinkBook-16-G8-IRL-Hackintosh) | | Core 5 210H / Xe A7AB / Intel CNVi 51F1 / ALC257 layout 11 / WhateverXe + WhateverXe Graphics / AirportItlwm 2.4.0-alpha / Sequoia 15.8.4 / MacBookPro16,2 |
 | Lenovo ThinkBook 14 G4 +IAP (21A0) | [Link](https://github.com/Orange-11126/ThinkBook-14-G4-IAP-Hackintosh-EFI) | | i5-1235U Alder Lake / Iris Xe / WhateverXe + AppleALC + SimpleHDA / MT7921 AirportMtkWlan / OC / MacBookPro16,2 (SMBIOS cleared, USB map and SSDT customized for this model) |
 | Lenovo ThinkBook 14 G6 IRL (21KG) | [Link](https://github.com/yeyoudev/ThinkBook14-G6-IRL-Hackintosh-Tahoe) | | i5-13500H / Iris Xe A7A0 1536MB (Metal 2) / RTL8852BE (AirPort_RTW89 0.8.0) / ALC257 SimpleHDA shdaid=101 / WhateverXe 0.9.0 + AMFIAnchor 0.1.2 / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
+| Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR) | [Link](https://github.com/lcy0828/ThinkBook-14p-2025-Ryzen-Hackintosh-EFI) | | Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8 (dual-screen 120Hz, config.plist sanitized) |
 | Lenovo ThinkBook 16p Gen 6 ADR (21U1) | [Link](https://github.com/Haakka/ThinkBook-16p-Gen6-Hackintosh-EFI) | | Ryzen 9 9955HX + RTX 5060 (NullMoth Metal 3) / MT7925 WTLWireless 0.15.5 / ALC287 layout 18 / ThinkBookFan.kext + ThinkBookControl / Sequoia 15.8.3 / MacPro7,1 |
 | Lenovo IdeaPad L340-15API | [Link](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI) | | Ryzen 7 3700U / Vega 10 (NootedRed) / Sonoma |
 | Lenovo IdeaPad Gaming 3i 15IMH05 (82CG) | [Link](https://github.com/thallesgsrv/Lenovo-IdeaPad-Gaming-3i-Hackintosh) | | OC 1.0.8 / Ventura + Sonoma (experimental) |
@@ -2364,7 +2364,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | Radeon 890M (Strix Point) | [thanhnndev](https://github.com/thanhnndev/strix-890m-macos) | Radeon 890M (Strix Point) | Driver stack + install/verify docs |
 | RX 7900 XT | [leolivm](https://github.com/leolivm/vermilion) | RX 7900 XT (RDNA3) | High refresh rate / multi-monitor |
 | AMDGPU macOS | [lemonade-sdk](https://github.com/lemonade-sdk/mac_linuxgpu) | All AMD Radeon | Port of the Linux amdgpu driver |
-| RedNavi (RX 7800 XT) | [Helemen7](https://github.com/Helemen7/RedNavi) | RDNA3 Navi 32 (debut: RX 7800 XT) | Display / Vulkan (RADV) / Metal, research prototype |
+| RedNavi (RX 7800 XT) | [rednavi-devs](https://github.com/rednavi-devs/RedNavi) ★46 | RDNA3 Navi 32/33 (RX 7800 XT / 7700 XT / 7600) | Native display + Vulkan (RADV) + Metal, experimental Beta (SIP must be disabled); former Helemen7 repository relocated |
 | RX 9060 XT driver | [pastasugo89](https://github.com/pastasugo89/RX9060XT_macOS_driver) | RX 9060 XT (Navi 44) | Experimental Metal driver |
 | Tahiti VCE encoding | [Fedex2002](https://github.com/Fedex2002/tahiti-vce-macos) | Tahiti series (HD 7000/R9) | H.264 hardware encoding + OCLP |
 | Radeon 680M RembrandtGfx | [wzh4869](https://github.com/wzh4869/Radeon-680M-Hackintosh) | 680M (Rembrandt,rev 02/c7)| Source snapshot + compatibility patches + test tools, Tahoe 26.7.2 / 25G332 / 120Hz internal display |
@@ -2686,6 +2686,7 @@ Reference projects:
 | OpenCore_NO_ACPI_Build | [wjz304](https://github.com/wjz304/OpenCore_NO_ACPI_Build) | OpenCore Mod auto build (star 107) |
 | MHelper | [FranciumOS-org](https://github.com/FranciumOS-org/MHelper) | GHelper for macOS: ASUS laptop performance modes / fans / battery charge limit / RGB backlight (menu-bar app, works with AsusSMC) |
 | TheHackintosher | [akom1976](https://github.com/akom1976/TheHackintosher) | Native macOS diagnostics app: Intel/AMD Hackintosh seven-module hardware scan + fix suggestions |
+| hackperfect | [riftaway7-code](https://github.com/riftaway7-code/hackperfect) | Terminal diagnostic tool: auto-scans drivers / USB ports / OC config / graphics / battery & sleep, fixes USB ports hidden by firmware and low power mode |
 | oneclickmac | [nathanaellbc](https://github.com/nathanaellbc/oneclickmac) | One-click macOS installer on Windows: hardware check / download system / write OpenCore USB stick |
 | Nullmoth-Liberator-Manual-Install | [Litemint09](https://github.com/Litemint09/Nullmoth-Liberator-Manual-Install) | NullMoth Golden Gate manual install script |
 | AirportMarvell | [Xiufeng-dev](https://github.com/Xiufeng-dev/AirportMarvell) | Native Wi-Fi driver for Marvell AVASTAR 88W8897: tested on Surface Pro 4, per-version builds for macOS 12-26 (PCIe 11ab:2b38) |

@@ -10,22 +10,21 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月30日
+更新日期：2026年12月31日
 
+- 新增机型（笔记本）：Lenovo ThinkBook 14+ 2025 锐龙版（21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8）
+- 更新驱动：RedNavi 仓库迁移至 rednavi-devs（RDNA3 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan + Metal）
+- 新增驱动 & 工具：hackperfect（终端诊断：扫描驱动 / USB 端口 / OC 配置，修复隐藏 USB 端口）
+- 以下为 12月30日 更新
 - 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
 - 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
 - 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）
 - 以下为 12月29日 更新
 - 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）
 - 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）
-- 以下为 12月28日 更新
-- 新增机型（笔记本）：Dell Latitude 7285、ThinkPad L480（i5-8250U / OC 1.0.8）、机械革命恒悦 E14（i7-13620H / Tahoe 26）、机械革命无界 15X（8745HS / Radeon 780M）、ASUS Vivobook S15 S5507QA（Snapdragon ARM / QEMU 双系统）、Dell Inspiron 14 Plus 7430、Lenovo 小新 Air 13 2021（Intel 版）、dynabook G83/FP（i7-10510U / 10代 Comet Lake-U）
-- 补充链接（笔记本）：Dell Latitude E5590、Y7000P IRH8（lishan85 版）、HP ProBook 440 G11（whynusn mtl 版）、Dell Latitude E5400（Awjii / XenuPH）、MSI B560M MORTAR（RTX 5050 版）
-- 新增台式机：Gigabyte X570 AORUS ELITE + 5950X + RX 6600 XT（Tahoe 26）、ASUS PRIME B550M-K + R7 5700X3D + RX 6750 GRE（Tahoe 26）、ThinkStation P360（RTX 3080 GPU 实验）
-- 新增驱动 & 工具：hackbook-radeon（RX 6000 免费 macOS 驱动）、AMD PMU/SMU 监控、ZJS5 OpenCore 关机修复、NVIDIA OpenGL 修复、MXC6655 加速度计 IOKit 驱动
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月27日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月28日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -841,6 +840,7 @@
 | Lenovo ThinkBook 16 G8 IRL (21SH) | [链接](https://github.com/ayushshukla8920/ThinkBook-16-G8-IRL-Hackintosh) | | Core 5 210H / Xe A7AB / Intel CNVi 51F1 / ALC257 layout 11 / WhateverXe + WhateverXe Graphics / AirportItlwm 2.4.0-alpha / Sequoia 15.8.4 / MacBookPro16,2 |
 | Lenovo ThinkBook 14 G4 +IAP (21A0) | [链接](https://github.com/Orange-11126/ThinkBook-14-G4-IAP-Hackintosh-EFI) | | i5-1235U Alder Lake / Iris Xe / WhateverXe + AppleALC + SimpleHDA / MT7921 AirportMtkWlan / OC / MacBookPro16,2（三码已清空，USB 表与 SSDT 机型定制） |
 | Lenovo ThinkBook 14 G6 IRL (21KG) | [链接](https://github.com/yeyoudev/ThinkBook14-G6-IRL-Hackintosh-Tahoe) | | i5-13500H / Iris Xe A7A0 1536MB（Metal 2） / RTL8852BE（AirPort_RTW89 0.8.0） / ALC257 SimpleHDA shdaid=101 / WhateverXe 0.9.0 + AMFIAnchor 0.1.2 / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
+| Lenovo ThinkBook 14+ 2025 锐龙版 (21VR) | [链接](https://github.com/lcy0828/ThinkBook-14p-2025-Ryzen-Hackintosh-EFI) | | Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8（双屏 120Hz，config.plist 已脱敏） |
 | Lenovo ThinkBook 16p Gen 6 ADR (21U1) | [链接](https://github.com/Haakka/ThinkBook-16p-Gen6-Hackintosh-EFI) | | Ryzen 9 9955HX + RTX 5060（NullMoth Metal 3） / MT7925 WTLWireless 0.15.5 / ALC287 layout 18 / ThinkBookFan.kext + ThinkBookControl / Sequoia 15.8.3 / MacPro7,1 |
 | Lenovo IdeaPad L340-15API | [链接](https://github.com/BlackPantherSL/Lenovo-Ideapad-L340-Ryzen-7-Hackintosh-OpenCore-EFI) | | Ryzen 7 3700U / Vega 10 (NootedRed) / Sonoma |
 | Lenovo IdeaPad Gaming 3i 15IMH05 (82CG) | [链接](https://github.com/thallesgsrv/Lenovo-IdeaPad-Gaming-3i-Hackintosh) | | OC 1.0.8 / Ventura + Sonoma（实验性） |
@@ -2364,7 +2364,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | Radeon 890M (Strix Point) | [thanhnndev](https://github.com/thanhnndev/strix-890m-macos) | Radeon 890M (Strix Point) | 驱动栈 + 安装/验证文档 |
 | RX 7900 XT | [leolivm](https://github.com/leolivm/vermilion) | RX 7900 XT (RDNA3) | 高刷新率 / 多显示器 |
 | AMDGPU macOS | [lemonade-sdk](https://github.com/lemonade-sdk/mac_linuxgpu) | 全 AMD Radeon | Linux amdgpu 驱动移植 |
-| RedNavi（RX 7800 XT） | [Helemen7](https://github.com/Helemen7/RedNavi) | RDNA3 Navi 32（RX 7800 XT 首发） | 显示 / Vulkan (RADV) / Metal，研究原型 |
+| RedNavi（RX 7800 XT） | [rednavi-devs](https://github.com/rednavi-devs/RedNavi) ★46 | RDNA3 Navi 32/33（RX 7800 XT / 7700 XT / 7600） | 原生显示 + Vulkan (RADV) + Metal，实验性 Beta（需 SIP 关闭）；原 Helemen7 仓库已迁移 |
 | RX 9060 XT 驱动 | [pastasugo89](https://github.com/pastasugo89/RX9060XT_macOS_driver) | RX 9060 XT (Navi 44) | 实验性 Metal 驱动 |
 | Tahiti VCE 编码 | [Fedex2002](https://github.com/Fedex2002/tahiti-vce-macos) | Tahiti 系列 (HD 7000/R9) | H.264 硬件编码 + OCLP |
 | Radeon 680M RembrandtGfx | [wzh4869](https://github.com/wzh4869/Radeon-680M-Hackintosh) | 680M（Rembrandt，rev 02/c7）| 源码快照+兼容补丁+测试工具，Tahoe 26.7.2 / 25G332 / 内屏 120Hz |
@@ -2686,6 +2686,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | OpenCore_NO_ACPI_Build | [wjz304](https://github.com/wjz304/OpenCore_NO_ACPI_Build) | OpenCore Mod 自动构建（★107） |
 | MHelper | [FranciumOS-org](https://github.com/FranciumOS-org/MHelper) | GHelper 的 macOS 版：ASUS 笔记本性能模式 / 风扇 / 电池限充 / RGB 背光（菜单栏 App，配合 AsusSMC） |
 | TheHackintosher | [akom1976](https://github.com/akom1976/TheHackintosher) | 原生 macOS 诊断 App：Intel/AMD 黑苹果七模块硬件扫描 + 修复建议 |
+| hackperfect | [riftaway7-code](https://github.com/riftaway7-code/hackperfect) | 终端诊断工具：自动扫描驱动 / USB 端口 / OC 配置 / 图形 / 电池睡眠，修复被固件隐藏的 USB 端口与低电量模式 |
 | oneclickmac | [nathanaellbc](https://github.com/nathanaellbc/oneclickmac) | Windows 端一键安装 macOS：检查硬件 / 下载系统 / 写 OpenCore U 盘 |
 | Nullmoth-Liberator-Manual-Install | [Litemint09](https://github.com/Litemint09/Nullmoth-Liberator-Manual-Install) | NullMoth Golden Gate 手动安装脚本 |
 | AirportMarvell | [Xiufeng-dev](https://github.com/Xiufeng-dev/AirportMarvell) | Marvell AVASTAR 88W8897 原生 Wi-Fi 驱动：Surface Pro 4 实测，按 macOS 12–26 分版构建（PCIe 11ab:2b38） |

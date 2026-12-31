@@ -1,3 +1,10 @@
+- 2026年 12月 31日
+  - 新增机型（笔记本）：
+    - Lenovo ThinkBook 14+ 2025 锐龙版 (21VR)（lcy0828 / Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8 / MacBookPro16,1，config.plist 已脱敏，双屏 120Hz 零崩溃实测）
+  - 更新驱动 & 工具：
+    - RedNavi（Helemen7 仓库迁移至 rednavi-devs/RedNavi ★46：RDNA3 Navi 32/33 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan RADV + Metal，实验性 Beta 需 SIP 关闭）
+    - hackperfect（riftaway7-code / 终端诊断工具：扫描驱动 / USB 端口 / OpenCore 配置 / 图形 / 电池睡眠，修复被固件隐藏的 USB 端口与低电量模式）
+
 - 2026年 12月 30日
   - 新增机型（笔记本）：
     - ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控 / OC 配置，睡眠待补 SSDT）

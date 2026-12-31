@@ -1114,3 +1114,11 @@ Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记（已脱敏�
 <!-- 以下为 12月27日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 27 and earlier are archived in Changelog.md -->
 - 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）	- Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
 Lilu 插件，原生 Metal/OpenGL/Vulkan（可切 paravirtual GPU）	Lilu plugin, native Metal/OpenGL/Vulkan (paravirtual GPU optional)
+- 新增机型（笔记本）：Lenovo ThinkBook 14+ 2025 锐龙版（21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8）	- New laptop model: Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8)
+- 更新驱动：RedNavi 仓库迁移至 rednavi-devs（RDNA3 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan + Metal）	- Driver update: RedNavi repository moved to rednavi-devs (RDNA3 RX 7800 XT / 7700 XT / 7600 native display + Vulkan + Metal)
+- 新增驱动 & 工具：hackperfect（终端诊断：扫描驱动 / USB 端口 / OC 配置，修复隐藏 USB 端口）	- New driver & tool: hackperfect (terminal diagnostics: scans drivers / USB ports / OC config, fixes hidden USB ports)
+<!-- 以下为 12月28日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 28 and earlier are archived in Changelog.md -->
+Lenovo ThinkBook 14+ 2025 锐龙版 (21VR)	Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR)
+Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8（双屏 120Hz，config.plist 已脱敏）	Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8 (dual-screen 120Hz, config.plist sanitized)
+原生显示 + Vulkan (RADV) + Metal，实验性 Beta（需 SIP 关闭）；原 Helemen7 仓库已迁移	Native display + Vulkan (RADV) + Metal, experimental Beta (SIP must be disabled); former Helemen7 repository relocated
+终端诊断工具：自动扫描驱动 / USB 端口 / OC 配置 / 图形 / 电池睡眠，修复被固件隐藏的 USB 端口与低电量模式	Terminal diagnostic tool: auto-scans drivers / USB ports / OC config / graphics / battery & sleep, fixes USB ports hidden by firmware and low power mode
