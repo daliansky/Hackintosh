@@ -1,3 +1,37 @@
+- 2027年 1月 1日
+  - 新增机型（笔记本）：
+    - Acer Chromebook 715 CB715-1W（tankoki / i5-8250U / UHD 620 / MrChromebox coreboot / KblAVSAudio / Sequoia 15.8.5）
+    - Acer Aspire Lite AL15-41（777abhishek / Ryzen 7 5700U / Radeon / NootedRed 0.9.0 / RTL8851BE / Tahoe 26.7.5，睡眠与 iMessage 不可靠）
+    - Acer Aspire 8730G 2008（SlightlySuperior94 / 18.4" 老平台 OpenCore Legacy）
+    - Acer Aspire 5920G 2007（SlightlySuperior94 / Mac OS X 10.4 → macOS 26 Tahoe）
+    - Acer Nitro V15 ANV15-51（LucasRibeiro36 / UHD WhateverXe + RTX 3050 nullmoth 3.4.1 / Sequoia 15.8.4）
+    - ASUS TUF Gaming F15 FX506HC（iamstarboyyy Tahoe 26.7.3 + eun0115 Sequoia 15.8.5 / i5-11400H / UHD 620 + RTX 3050 / MacBookPro16,2）
+    - ASUS ZenBook UX333FN（denizkaldirimci / i7-8565U / UHD 620 / MX150 / Sonoma 14.8）
+    - ASUS 天选 6 Pro FA608PM（RivYayoi / Ryzen 9 8940HX / Radeon 610M + RTX 5060 双屏镜像 / RTL8852CE / Tahoe 26.7.5 / OC 1.0.9）
+    - ASUS ZenBook Pro Duo 15 OLED UX582（magnaprog / i9-10980HK / UHD 630 + RTX 3070 屏蔽 / ScreenPad Plus / Tahoe 26.7.5）
+    - HP 14 Meteor Lake（Sujith-datta / Core Ultra 7 155H / Intel Arc 核显 / Tahoe 26.7.5 桌面可达，无硬件加速，实验记录）
+    - 荣耀 MagicBook Pro 14 2025 FMB-P（ChinaBingJiang / Core Ultra 5 225H / Arc 130T / 3120×2080 OLED 120Hz / Tahoe 26.7.5 / OC 1.0.8）
+    - Lenovo IdeaPad 320（Long0823-1 / i5-8250U / UHD 620 / ALC230 / macOS 26 Tahoe / MacBookPro15,2）
+    - Lenovo Yoga Slim 7-13ACN05 82CY（nostalfinals / macOS Sequoia，进行中）
+    - Lenovo Y7000 2019 i5-9300F（bppec / GTX 1650 / AC 9560 / NullMoth 3.3 / Tahoe 26.7.5，个人实机归档）
+    - Lenovo ThinkBook 16p G6 IAX 2025 Intel（okk788 / Core Ultra 7 255HX / RTX 5060 / 1401 3.4.1 / Tahoe 26.7.5 / OC 1.0.9 派生）
+    - Lenovo 小新 14 IAH8 83BF（3324572 / i5-12450H / UHD 46A3 / WhateverXe 线性保护补丁 / OC 1.0.8）
+    - 机械革命 星耀14 255（yuyufeimike-commits / Ryzen 7 H 255 / Radeon 780M / PhxNativeMetal v79 / 120Hz / Tahoe 26.7.3 / OC 1.0.8）
+  - 新增其它机型（ARM）：
+    - Acer Swift 14 AI（zhitongblog / 骁龙 X Elite X1E-78-100 / macOS 27 裸机 bring-up，基于 sqlsec/Snapdragon-Hackintosh）
+    - Surface X2（teyuu5757 / 骁龙 X2 Elite / 纯原生 EL2 / macOS 27）
+  - 新增台式机：
+    - ASUS ROG Ally RC71L 掌机（0xAnch0r / Ryzen Z1 Extreme / Radeon 780M / Tahoe 26.7.5 / OC 1.0.8，实验机）
+    - 尔英 G660I ITX i9-12900HK（ispace-top / RX 5500XT / AX210 / Sequoia 15.6.1 / OC 1.0.5）
+  - 补充链接（笔记本 / 平板 / 台式机）：
+    - Surface Pro 4（xiaoliutalk / macOS 15 Sequoia + AirportMarvell 整合 EFI）
+    - Mechrevo S1（xiaoliutalk / macOS Monterey beta ~ Catalina）
+    - 小米平板 7 / POCO Pad X1 uke（TongHuaQWQ/UniXNU-uke-macOS / 原生 16 KiB 页 macOS 27.3）
+    - ASRock B450M Pro4（Dr-Dreams / Ryzen 5 3500 + RX 5500 XT / Sequoia 15.8.1 / OC 1.0.8 / MacPro7,1）
+    - Gigabyte Z390 Gaming X（raycool / i7-9700K + RX 5500 XT / Sequoia 15.8.5 / OC 1.0.4 / iMac19,1）
+    - 联想 Yoga Slim 7x（Snapdragon）（ZoroHasaky / Dell Latitude 7455 移植文档）
+    - MSI GF63-10（RicardoSync / i5-10500H / UHD 630 / Sequoia 15.8.5 / OC 1.0.8）
+
 - 2026年 12月 31日
   - 新增机型（笔记本）：
     - Lenovo ThinkBook 14+ 2025 锐龙版 (21VR)（lcy0828 / Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8 / MacBookPro16,1，config.plist 已脱敏，双屏 120Hz 零崩溃实测）

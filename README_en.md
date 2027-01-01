@@ -10,8 +10,12 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
+- New laptop models: Acer Chromebook 715, ASUS TUF F15 FX506HC, Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / Xiaoxin 14 IAH8, Mechrevo Xingyao14 255, HONOR MagicBook Pro 14 2025 and 16 more
+- Added links (laptops / tablets): Surface Pro 4 (Sequoia + AirportMarvell), Mechrevo S1, Xiaomi Pad 7 uke (UniXNU 16K pages), ASRock B450M Pro4, Gigabyte Z390 Gaming X, Yoga Slim 7x (Dell Latitude 7455 port) and more
+- New desktops: ASUS ROG Ally RC71L handheld (Tahoe), Ering G660I ITX i9-12900HK (Sequoia)
+- December 31 update
 - New laptop model: Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8)
 - Driver update: RedNavi repository moved to rednavi-devs (RDNA3 RX 7800 XT / 7700 XT / 7600 native display + Vulkan + Metal)
 - New driver & tool: hackperfect (terminal diagnostics: scans drivers / USB ports / OC config, fixes hidden USB ports)
@@ -19,12 +23,9 @@ Last updated: December 31, 2026
 - New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
 - Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
 - Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
-- December 29 update
-- New laptops: MECHREVO Jiaolong 16 Pro (Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1), Metaphyuni MetawiseBook 7840H (Ryzen 7 7840H / Radeon 780M / Tahoe 26)
-- Link added (laptops): Lenovo Yoga Slim 7x 83ED (Snapdragon X1E, UniXNU EFI + Wave 5B Adreno Metal V2 and other enhancement kits)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 28 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 29 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -184,6 +185,11 @@ Laptops
 | Acer A315-55G	|[Link](https://github.com/tkkinn/opencore-a315-55g)	|		|		|
 | Acer Aspire VX15	|[Link](https://github.com/dongcodebmt/VX5-591G-OpenCore)	|		|		|
 | Acer Swift 5 SF514-53T | [Link](https://github.com/loktoto/Acer-Mac-EFI) |  | i7-8565U / UHD 620 / AC 9560 / Sequoia 15.8.3 / OC 1.0.9 |
+| Acer Chromebook 715 (CB715-1W) | [Link](https://github.com/tankoki/Acer-Chromebook715-Hackintosh) | | i5-8250U / UHD 620 / MrChromebox coreboot / KblAVSAudio / Sequoia 15.8.5 |
+| Acer Aspire Lite AL15-41 | [Link](https://github.com/777abhishek/acer-al15-41-hackintosh) | | Ryzen 7 5700U / Radeon / NootedRed 0.9.0 / RTL8851BE / Tahoe 26.7.5 (sleep and iMessage unreliable) |
+| Acer Aspire 8730G (2008) | [Link](https://github.com/SlightlySuperior94/Acer-Aspire-8730G-Legacy-Hackintosh) | | 18.4" 2008 old platform / OpenCore + custom drivers Legacy Hackintosh |
+| Acer Aspire 5920G (2007) | [Link](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh) | | 2007 old platform / Mac OS X 10.4 Tiger → macOS 26 Tahoe |
+| Acer Nitro V15 ANV15-51 | [Link](https://github.com/LucasRibeiro36/acer-nitro-anv15-51-hackintosh) | | Intel UHD (WhateverXe) + RTX 3050 (nullmoth 3.4.1) hybrid / Sequoia 15.8.4 / custom kext |
 | Hackintosh | [Link](https://github.com/daliansky/Hackintosh) |  |  |
 
 ### ASUS
@@ -358,6 +364,10 @@ Laptops
 | ASUS Vivobook 14 X1404ZA | [Link](https://github.com/380holic/x1404za-efi-hackintosh) | | i5-1235U Alder Lake / Iris Xe 1536MB (WhateverXe 0.7.0 patched + Graphics 0.4.0 / Metal 2) / AppleALC layout 41 / MT7902 WTLWireless + SimpleMtkBtFw/Patcher + BlueToolFixup / macOS version not stated in README / MacBookPro16,2 |
 | ASUS ExpertBook B1 B1403CVA | [Link](https://github.com/qtungnui07/core-5-120u-hackintosh) | | Core 5 120U (2P+8E)/ Iris Xe 1536MB (WhateverXe 0.9.0 patched + Graphics 0.4.6 + XeVP9 / Metal 2)/ CpuTopologyRebuild + ctrsmt=full + CPUFriend 1.3.0 / ALC256 layout 48 (SimpleHDA 1.0.3)/ AX211 itlwm 2.3.0 + HeliPort / PixArt ASUP1200 I2C / Sequoia 15.8.5 & Tahoe 26.7.5 / MacBookPro16,2 |
 | ASUS Vivobook 15 OLED K3502ZA | [Link](https://github.com/rongchuan17/ASUS-K3502ZA-Hackintosh) | | NootedGreen v32 baseline ASUS-K3502ZA-20261223-v32 / ForbiddenItlwm / Tahoe 26.7.1 (25G241) / MacBookPro16,2 (CPU/GPU not stated in README) |
+| ASUS TUF Gaming F15 FX506HC | [Link](https://github.com/iamstarboyyy/FX506HC-Tahoe) [Link](https://github.com/eun0115/TUF-Gaming-F15-FX506HC-Hackintosh) | | i5-11400H / UHD 620 + RTX 3050 / Tahoe 26.7.3 + Sequoia 15.8.5 / MacBookPro16,2 |
+| ASUS ZenBook UX333FN | [Link](https://github.com/denizkaldirimci/ASUS-Zenbook-UX333FN-Hackintosh) | | i7-8565U / UHD 620 / MX150 / Sonoma 14.8 |
+| ASUS Tianxuan 6 Pro FA608PM | [Link](https://github.com/RivYayoi/FA608PM-Hackintosh-Drivers) | | Ryzen 9 8940HX / Radeon 610M + RTX 5060 dual-screen mirroring / RTL8852CE / Tahoe 26.7.5 / OC 1.0.9 |
+| ASUS ZenBook Pro Duo 15 OLED UX582 | [Link](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh) | | i9-10980HK / UHD 630 + RTX 3070 (disabled to save power) / ScreenPad Plus / Tahoe 26.7.5 |
 
 ### DELL
 
@@ -784,6 +794,7 @@ Laptops
 | HP Pavilion x360 14-dh1xxx | [Link](https://github.com/dulithdivisekara/hp-pavilion-x360-14-dh1xxx-opencore-efi) | | i5-10210U / Ventura 13.7.8 / OC 1.0.8 / Ubuntu dual boot |
 | HP Pavilion dv5-1170el | [Link](https://github.com/matti157/osx-snow-leopard-on-hp-DV5) | | Snow Leopard 10.6.8 / Intel 5100 Wi-Fi / JMicron SD / Clover legacy boot (installer occasionally crashes, reboot required) |
 | Compaq Presario CQ42-160TU | [Link](https://github.com/bruhmeme1234/Compaq-Presario-CQ42-160TU-Hackintosh) | | i7 M 620 (Arrandale) / Iron Lake no Metal / 4+4GB DDR3 1066 / AR5B95 / ALC270 alcid=3 / RTL8103E / external VGA/HDMI unusable |
+| HP 14 (Meteor Lake) | [Link](https://github.com/Sujith-datta/HP-14-Meteor-Lake-Hackintosh) | | Core Ultra 7 155H / Intel Arc iGPU / Tahoe 26.7.5 desktop reachable (no hardware acceleration, experimental log) |
 
 ### Huawei
 
@@ -818,6 +829,7 @@ Laptops
 | Huawei MateBook X Pro 2021 (MACHD-WFE9Q) | [Link](https://github.com/MoeOxygen/MACHD-WFE9Q-Sequoia) | | i7-1165G7 / Iris Xe 96EU / Sequoia 15.8.3 / OC 1.0.9 |
 | Honor MagicBook Art 14 2025 | [Link](https://github.com/change-48/HONOR-MagicBook-Art-14-2025-Hackintosh) | | Ultra 7 255H / Arc 140T / 3120x2080 OLED / SMBIOS MacBookPro16,2 / Tahoe 26.7.3 |
 | Honor MagicBook Pro 14 2026 | [Link](https://github.com/LeiShens1/HONOR-MagicBook-Pro14-2026-Hackintosh) | | Core Ultra 5 338H / Sequoia 15.8.3 |
+| Honor MagicBook Pro 14 2025 (FMB-P) | [Link](https://github.com/ChinaBingJiang/HONOR-MagicBook-Pro-14-2025-Hackintosh) | | Core Ultra 5 225H / Arc 130T / 3120×2080 OLED 120Hz / Tahoe 26.7.5 / OC 1.0.8 / MacBookPro16,2 |
 
 ### Lenovo
 
@@ -1088,6 +1100,11 @@ Laptops
 | Lenovo Qitian A7400 AIO | [Link](https://github.com/fushuqian/Hackintosh-for-Lenovo-A7400-AIO-PC) | | Motherboard 15133-1 H110 / i3-6100 / HD 530 / ALC235 / BCM4360 / Monterey 12.7.6 / OC 1.0.8 / iMac17,1 |
 | ThinkBook 16 G5+ APO (21J2) | [Link](https://github.com/asdf12303116/Lenove-ThinkBook-G5-APO-Hackintosh) | | R7 7840H / 780M 1002:15BF / Tahoe 26.6.2 / OC 1.0.8 / MacBookPro16,1 / RTL8168 wired only / audio, Wi-Fi/Bluetooth, battery, sleep not enabled |
 | Xiaoxin Pro 14 2021 (82GH) | [Link](https://github.com/fujione/xiaoxin-pro14-2021-hackintosh) | | i5-1135G7 / Iris Xe 8086:9A49 / AX201 / SK Hynix BC711 512GB / Tahoe 26.7.4 / OC 1.0.8 / MacBookPro16,2 / SMBIOS must be replaced |
+| Lenovo IdeaPad 320 | [Link](https://github.com/Long0823-1/IdeaPad-320-Hackintosh) | | i5-8250U / UHD 620 / ALC230 / ELAN0611 / macOS 26 Tahoe / MacBookPro15,2 |
+| Lenovo Yoga Slim 7-13ACN05 (82CY) | [Link](https://github.com/nostalfinals/Lenovo-82CY-Hackintosh) | | macOS Sequoia (in progress, AI-assisted) |
+| Lenovo Y7000 2019 (i5-9300F) | [Link](https://github.com/bppec/Lenovo-Y7000-2019-Hackintosh) | | i5-9300F no iGPU / GTX 1650 / AC 9560 / NullMoth 3.3 / Tahoe 26.7.5 (owner's machine archive) |
+| Lenovo ThinkBook 16p G6 IAX (2025 Intel) | [Link](https://github.com/okk788/ThinkBook-16p-1401-Hackintosh) | | Core Ultra 7 255HX / RTX 5060 / 1401 3.4.1 / Tahoe 26.7.5 / OC 1.0.9 derived |
+| Lenovo Xiaoxin 14 IAH8 (83BF) | [Link](https://github.com/3324572/Lenovo-Xiaoxin14-IAH8-Hackintosh) | | i5-12450H / UHD 46A3 / WhateverXe linear plane guard patch / OC 1.0.8 |
 
 ### LG
 
@@ -1114,7 +1131,7 @@ Laptops
 | Mechrevo Z2 Air          | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo X8ti            | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo X8ti Plus       | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
-| Mechrevo S1              | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh) [Link](https://github.com/lgs3137/MR_S1-macOS) | [Link](https://github.com/lgs3137/MR_S1-macOS/tree/master/Install) | I5-8250U/I7-8550u Mx150             |
+| Mechrevo S1              | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh) [Link](https://github.com/lgs3137/MR_S1-macOS) [Link](https://github.com/xiaoliutalk/Mechrevo_S1_Hackintosh) | [Link](https://github.com/lgs3137/MR_S1-macOS/tree/master/Install) | I5-8250U/I7-8550u Mx150             |
 | Mechrevo S1              | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | I5-8265U/I7-8565u Mx250             |
 | Mechrevo X2              | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo S1 PLUS         | [Link](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
@@ -1137,6 +1154,7 @@ Laptops
 | MECHREVO Jiaolong 16 Pro | [Link](https://github.com/Dream-Jiaozi/Jiaolong16Pro-Hackintosh) | | Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC config & hardware notes (sanitized) |
 | Mechrevo Wujie 15X (8745HS) | [Link](https://github.com/Fffdmin/MECHREVO-WUJIE15X-8745HS-Hackintosh) | | 8745HS / Radeon 780M |
 | Mechrevo Hengyue E14 | [Link](https://github.com/GeekZed/Mechrevo-E14-i7-13620H-Hackintosh) | | i7-13620H / Tahoe 26 |7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1 (config reference pack, not a complete EFI) |
+| Mechrevo Xingyao14 255 | [Link](https://github.com/yuyufeimike-commits/MECHREVO-Xingyao14-255-780M-macOS-Tahoe-Hackintosh) | | Ryzen 7 H 255 / Radeon 780M / PhxNativeMetal v79 / 120Hz / Tahoe 26.7.3 / OC 1.0.8 |
 
 ### MSI
 
@@ -1153,7 +1171,7 @@ Laptops
 | MSI GF63                  | [Link](https://github.com/oscarrock/hackintosh-msi-gf63-thin-9SC)                                                                                                                                         |                                                                                      |                 |
 | MSI GF63 8RD | [Link](https://github.com/yasinerarslan/GF63.8RD.Hackintosh.OpenCore) | | |
 | MSI GF63 9SCSR 846VN | [Link](https://github.com/estherowo/MSI-GF63-9SCSR-846VN-OpenCore) | | |
-| MSI GF63-10               | [Link](https://github.com/rohanbojja/MSI-GF-63-10)                                                                                                                                                        |                                                                                      |                 |
+| MSI GF63-10               | [Link](https://github.com/rohanbojja/MSI-GF-63-10) [Link](https://github.com/RicardoSync/hackintosh-msi-gf63-opencore)                                                                                                                                                        |                                                                                      |                 |
 | MSI GF63 thin 9sc         | [Link](https://github.com/LongBody/EFi-Hackintosh-MSi-GF63-thin-9sc)                                                                                                                                      |                                                                                      |                 |
 | MSI GF63 Thin 9RCX        | [Link](https://github.com/Tetovsk1/MSI-GF63-9RCX-Tahoe-EFI) | | i5-1035G7 / UHD 630 / Wi-Fi / BT / AirDrop / Handoff / macOS Tahoe 26.7.3 / OC 1.0.8 |
 | MSI GF63 Thin 9SCXR | [Link](https://github.com/rahulhingve/Hackintosh-MSI-GF63-Thin-9SCXR-Tahoe-NullMoth) [Link](https://github.com/rahulhingve/Hackintosh-Msi-GF63-Thin-9SCXR-Sonoma) | | i7-9750H / UHD 630 + GTX 1650 Max-Q (NullMoth 3.4.1 / Metal 4)/ SimpleHDA 1.0.3 / Tahoe 26.7.4 / MacBookPro16,1 |
@@ -1325,7 +1343,7 @@ Laptops
 | Main Z690 | [Link](https://github.com/adambaylin21/EFI-Hackintosh) |  |  |
 | LIFEBOOK U939 | [Link](https://github.com/Acheng-0552/Fujitsu-LIFEBOOK-U939-B-Hackintosh) |  | OpenCore | i5-8265U |
 | Surface Pro 3                                       |                                                                                                                                    |                                                                                                              |                                                     |
-| Surface Pro 4                                       | [Link](https://github.com/Neil-Steven/SurfacePro4-Hackintosh) [Link](https://github.com/bigsadan/surface-pro-4-hackintosh-10.14.3) [Link](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur) | [Link](https://github.com/Neil-Steven/SurfacePro4-Hackintosh/blob/master/README.md) [Link](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur/blob/master/README.md)                         | surfacePro 4                                        |
+| Surface Pro 4                                       | [Link](https://github.com/Neil-Steven/SurfacePro4-Hackintosh) [Link](https://github.com/bigsadan/surface-pro-4-hackintosh-10.14.3) [Link](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur) [Link](https://github.com/xiaoliutalk/Surface_Pro_4_Hackintosh) | [Link](https://github.com/Neil-Steven/SurfacePro4-Hackintosh/blob/master/README.md) [Link](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur/blob/master/README.md)                         | surfacePro 4                                        |
 | Surface Pro 6                                       | [Link](https://github.com/molie34/Surface-Pro-6-macOS) [Link](https://github.com/stefanospin7/surface-pro-6-hackintosh-tahoe)                                                                             | [Guide](https://github.com/molie34/Surface-Pro-6-macOS)                                                       |                                                     |
 | Surface Pro 9 | [Link](https://github.com/gavish124/Surface-Pro-9-Hackintosh) | | Iris Xe + patched WhateverXe 0.8.5 / AirportItlwm early build / Tahoe 26.7.1 |
 | Surface Pro 11 (Intel) | [Link](https://github.com/SForeKeeper/BigSurf-OSS) | | 120Hz internal screen + VRR / Tahoe (iGPU driver collection BigSurf) |
@@ -1393,12 +1411,14 @@ Laptops
 | Microsoft Surface Laptop 4 | [Link](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Bootloader built on Windows, Tahoe / S0ix patches |
 | Unowhy Y13 | [Link](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake accel / Mojave |
 | TECNO MEGABOOK T15DA | [Link](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7 (NootedRed 0.8.10)/ Sequoia 15.6.1 |
-| Lenovo Yoga Slim 7x (Snapdragon X Elite) | [Link](https://github.com/sqlsec/Snapdragon-Hackintosh) [Link](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [Link](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) | | Snapdragon X Elite Oryon 12-core / Adreno X1-85 / boot macOS 27.3 directly from UEFI (ARM Hackintosh) |
+| Lenovo Yoga Slim 7x (Snapdragon X Elite) | [Link](https://github.com/sqlsec/Snapdragon-Hackintosh) [Link](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [Link](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) [Link](https://github.com/ZoroHasaky/Hackintosh-Latitude-7455) | | Snapdragon X Elite Oryon 12-core / Adreno X1-85 / boot macOS 27.3 directly from UEFI (ARM Hackintosh) |
 | Metaphyuni MetawiseBook (7840H) | [Link](https://github.com/beiqi7/METAPHYUNI-MetawiseBook-7840H-Hackintosh) | | Ryzen 7 7840H / Radeon 780M / Tahoe 26 / OC 1.0.8 |
 | ASUS Vivobook 14 Snapdragon X1407QA | [Link](https://github.com/FlintyLemming/snapdragon-hackintosh-x1) | | Snapdragon X (Adreno X1-85 lineage) / macOS 27.3 direct UEFI boot |
 | Snapdragon 8 Elite tablet | [Link](https://github.com/mccding/Snapdragon8Elite-Hackintosh) | | Snapdragon 8 Elite tablet / macOS 27 native zero-translation Metal |
 | Axioo Hype 7 AMD X8 | [Link](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3 (RembrandtGPU + RBAMDFramebuffer)/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |
 | Eve V 2017 | [Link](https://github.com/widmonstertony/Eve-V-2017-Hackintosh) | | Core m3-7Y30 / HD 615 / 8GB / 2880×1920 internal display (logical 1440×960 60Hz) / Metal 3 / SecureBootModel=Disabled / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
+| Acer Swift 14 AI (Snapdragon X Elite) | [Link](https://github.com/zhitongblog/acer-swift14-ai-hackintosh) | | Snapdragon X Elite X1E-78-100 / 32GB / macOS 27 bare-metal bring-up (based on sqlsec/Snapdragon-Hackintosh) |
+| Surface X2 (Snapdragon X2 Elite) | [Link](https://github.com/teyuu5757/Surface-X2-Hackintosh) | | Snapdragon X2 Elite / pure native EL2 (XNU runs directly on EL2, no hypervisor) / macOS 27 |
 
 
 #### NVIDIA models (laptops)
@@ -1469,7 +1489,7 @@ Laptops
 | Xiaomi Pad 5 (nabu) | [Link](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / XNU built via GitHub Actions |
 | OPPO Pad Mini (OPD2515)iPadOS arm64e | [Link](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e (UniXNU Format-2) |
 | Lenovo Legion Y700 Gen 4 (TB322FU) | [Link](https://github.com/miaoyu114514-coder/Y700-macOS) | | SM8750P / touch · dual USB-C · audio · backlight |
-| Xiaomi Pad 7 / POCO Pad X1 (uke) | [Link](https://github.com/TongHuaQWQ/macOS-ForUke) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
+| Xiaomi Pad 7 / POCO Pad X1 (uke) | [Link](https://github.com/TongHuaQWQ/macOS-ForUke) [Link](https://github.com/TongHuaQWQ/UniXNU-uke-macOS) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
 | Xiaomi Pad 7S Pro (violin / XRING O1) | [Link](https://github.com/liang1228/UniXNU-violin) | | XRING O1 / UniXNU port |
 | Xiaomi Pad 6 Max 14 (pad6max / yudi) | [Link](https://github.com/a414339491-source/xiaomi-pad6max-macos) | | SM8475 / Adreno 730 / 120Hz / macOS 27.3 |
 | OnePlus Pad 4 (iceland / SM8850) | [Link](https://github.com/mzakamin-hub/UniXNU-iceland) | | SM8850 / macOS 27.3 |
@@ -1550,7 +1570,7 @@ macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, na
 | AMD Vanilla OpenCore               | [Link](https://github.com/AMD-OSX/AMD_Vanilla)               | [Link](https://blog.csdn.net/qq_43547885/article/details/105687341) | Generic AMD install patches                                             |
 | AMD Ryzen install guide                 | [Link](https://github.com/MrNegativeTW/Ryzen-Hackintosh-Tutorial) [Link](https://github.com/doesprintfwork/Intel-AMD-Hackintosh-Guide) | [Link](https://mtwstudio.gitbook.io/ryzentosh/)              | Works with `10.12` `10.13` `10.14`                                |
 | ASRock B450 Gaming-ITX/ac          | [Link](https://github.com/LemoFire/OpenCore-ASRock-B450-Gaming-ITX-ac) |                                                              |                                                              |
-| ASRock B450M Pro4                  | [Link](https://github.com/dr03m/ASRock-B450M-Pro4-USB-Patch) |                                                              |                                                              |
+| ASRock B450M Pro4                  | [Link](https://github.com/dr03m/ASRock-B450M-Pro4-USB-Patch) [Link](https://github.com/Dr-Dreams/ASROCK-B450M-PRO4-HACKINTOSH) |                                                              |                                                              |
 | ASRock B450M Steel Legend          | [Link](https://github.com/marcustut/Hackintosh)              |                                                              |                                                              |
 | ASRock B660M ITX-AC          | [Link](https://github.com/TalkMu/OpenCore-ASRock-B660m-ITX-AC)                                                            |                                                              |                                                              |
 | ASRock Fatal1ty B450 Gaming K4     | [Link](https://github.com/X-c0d3/EFI_Opencore_Catalina)      |                                                              |                                                              |
@@ -1882,7 +1902,7 @@ macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, na
 | Gigabyte Z390 I Aorus Pro WiFi  | [Link](https://github.com/vfalanis/opencore-aorus-z390i-pro-wifi) [Link](https://github.com/WJingC/Gigabyte-Z390-I-Hackintosh-OpenCore) |                                                              |                                                              |
 | Gigabyte Z390 M Gaming          | [Link](https://github.com/tspng/gigabyte-z390-m-gaming-hackintosh) |                                                              | Gigabyte Z390m<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 gaming            |                                                              | Xiaohui's own build: i5-9600K RX580 2304SP mining card                           | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
-| Gigabyte Z390 Gaming X          | [Link](https://github.com/wqh0109663/Gigabyte-Z390-Gaming-X-Hackintosh) [Link](https://github.com/L0ngxhn/hackintosh-GIGABYTE-Z390-GAMING-X) |                                                              | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
+| Gigabyte Z390 Gaming X          | [Link](https://github.com/wqh0109663/Gigabyte-Z390-Gaming-X-Hackintosh) [Link](https://github.com/L0ngxhn/hackintosh-GIGABYTE-Z390-GAMING-X) [Link](https://github.com/raycool/Gigabyte-Z390-Gaming-X-Hackintosh-I7-9700K-SAPPHIRE-5500XT) |                                                              | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 M                 | [Link](https://github.com/xxiaofeng132/Gigabyte-Z390M-Gaming-Hackintosh) |                                                              | Gigabyte Z390m-gaming<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 Ultra             | [Link](https://github.com/mrpaulphan/gigabyte-z390-ultra-master-hackintosh) |                                                              | Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390-UD                | [Link](https://github.com/kong-git/Z390-OC-UHD630) [Link](https://github.com/kong-git/Z390-UD-RX580)<br />[Link](https://github.com/shayinqi/Hackintosh-opencore-giga-z390ud-efi-5700xt) |                                                              | OpenCore iGPU / RX580 dGPU<br />Recommended Wi-Fi card: [BCM94360CD](https://hackintosher.taobao.com) |
@@ -2206,6 +2226,8 @@ macOS projects on ARM single-board machines such as Raspberry Pi (bare metal, na
 | i7-9700KF + ASUS B360-G Gaming | [Link](https://github.com/elieserme/hackintosh) | | RX 6600XT / 32GB / OC 1.0.8 / Tahoe 26.7.3 / SMBIOS MacPro7,1 |
 | X99-D3 (Xeon E5-2673 v3 + Radeon Pro VII) | [Link](https://github.com/shilongzhou/X99-D3_EFI) | | Sequoia 15.4.1 / OC REL-108 (RapidEFI setup) / BCM94360 / ALC897 |
 | Gigabyte H81M-S2PV | [Link](https://github.com/blu5krins/hackintosh-tahoe-h81m-s2pv) | | Tahoe 26.3 / OC 1.0.5 / Win10 dual boot / FileVault preboot fix |
+| ASUS ROG Ally RC71L (handheld) | [Link](https://github.com/0xAnch0r/ROG-ALLY-HACKINTOSH) | | Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8 (experimental, Metal 3) |
+| Ering G660I ITX i9-12900HK | [Link](https://github.com/ispace-top/Hackintosh-EFI-Erying-12900hk-ITX-AX210-RX5500XT) | | i9-12900HK / RX 5500XT / AX210 / Sequoia 15.6.1 / OC 1.0.5 |
 
 ## Hardware compatibility list
 

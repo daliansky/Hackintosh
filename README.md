@@ -10,8 +10,12 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2026年12月31日
+更新日期：2027年1月1日
 
+- 新增机型（笔记本）：Acer Chromebook 715、ASUS TUF F15 FX506HC、Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / 小新 14 IAH8、机械革命星耀14 255、HONOR MagicBook Pro 14 2025 等 16 款
+- 补充链接（笔记本 / 平板）：Surface Pro 4（Sequoia + AirportMarvell）、Mechrevo S1、小米平板 7 uke（UniXNU 16K 页）、ASRock B450M Pro4、Gigabyte Z390 Gaming X、Yoga Slim 7x（Dell Latitude 7455 移植）等
+- 新增台式机：ASUS ROG Ally RC71L 掌机（Tahoe）、尔英 G660I ITX i9-12900HK（Sequoia）
+- 以下为 12月31日 更新
 - 新增机型（笔记本）：Lenovo ThinkBook 14+ 2025 锐龙版（21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8）
 - 更新驱动：RedNavi 仓库迁移至 rednavi-devs（RDNA3 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan + Metal）
 - 新增驱动 & 工具：hackperfect（终端诊断：扫描驱动 / USB 端口 / OC 配置，修复隐藏 USB 端口）
@@ -19,12 +23,9 @@
 - 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
 - 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
 - 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）
-- 以下为 12月29日 更新
-- 新增机型（笔记本）：机械革命蛟龙 16 Pro（Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1）、玄派玄智星墨影 MetawiseBook 7840H（Ryzen 7 7840H / Radeon 780M / Tahoe 26）
-- 补充链接（笔记本）：联想 Yoga Slim 7x 83ED（Snapdragon X1E，UniXNU EFI + Wave 5B Adreno Metal V2 等配套增强套件）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月28日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月29日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -184,6 +185,11 @@
 | Acer A315-55G	|[链接](https://github.com/tkkinn/opencore-a315-55g)	|		|		|
 | Acer Aspire VX15	|[链接](https://github.com/dongcodebmt/VX5-591G-OpenCore)	|		|		|
 | Acer Swift 5 SF514-53T | [链接](https://github.com/loktoto/Acer-Mac-EFI) |  | i7-8565U / UHD 620 / AC 9560 / Sequoia 15.8.3 / OC 1.0.9 |
+| Acer Chromebook 715 (CB715-1W) | [链接](https://github.com/tankoki/Acer-Chromebook715-Hackintosh) | | i5-8250U / UHD 620 / MrChromebox coreboot / KblAVSAudio / Sequoia 15.8.5 |
+| Acer Aspire Lite AL15-41 | [链接](https://github.com/777abhishek/acer-al15-41-hackintosh) | | Ryzen 7 5700U / Radeon / NootedRed 0.9.0 / RTL8851BE / Tahoe 26.7.5（睡眠、iMessage 不可靠） |
+| Acer Aspire 8730G (2008) | [链接](https://github.com/SlightlySuperior94/Acer-Aspire-8730G-Legacy-Hackintosh) | | 18.4" 2008 老平台 / OpenCore + 自研驱动 Legacy 黑苹果 |
+| Acer Aspire 5920G (2007) | [链接](https://github.com/SlightlySuperior94/Acer-Aspire-5920G-Legacy-Hackintosh) | | 2007 老平台 / Mac OS X 10.4 Tiger → macOS 26 Tahoe |
+| Acer Nitro V15 ANV15-51 | [链接](https://github.com/LucasRibeiro36/acer-nitro-anv15-51-hackintosh) | | Intel UHD（WhateverXe）+ RTX 3050（nullmoth 3.4.1）混合 / Sequoia 15.8.4 / 自研 kext |
 | Hackintosh | [链接](https://github.com/daliansky/Hackintosh) |  |  |
 
 ### Asus 华硕
@@ -358,6 +364,10 @@
 | ASUS Vivobook 14 X1404ZA | [链接](https://github.com/380holic/x1404za-efi-hackintosh) | | i5-1235U Alder Lake / Iris Xe 1536MB（WhateverXe 0.7.0 patched + Graphics 0.4.0 / Metal 2）/ AppleALC layout 41 / MT7902 WTLWireless + SimpleMtkBtFw/Patcher + BlueToolFixup / macOS 版本 README 未注明 / MacBookPro16,2 |
 | ASUS ExpertBook B1 B1403CVA | [链接](https://github.com/qtungnui07/core-5-120u-hackintosh) | | Core 5 120U（2P+8E）/ Iris Xe 1536MB（WhateverXe 0.9.0 patched + Graphics 0.4.6 + XeVP9 / Metal 2）/ CpuTopologyRebuild + ctrsmt=full + CPUFriend 1.3.0 / ALC256 layout 48（SimpleHDA 1.0.3）/ AX211 itlwm 2.3.0 + HeliPort / PixArt ASUP1200 I2C / Sequoia 15.8.5 & Tahoe 26.7.5 / MacBookPro16,2 |
 | ASUS Vivobook 15 OLED K3502ZA | [链接](https://github.com/rongchuan17/ASUS-K3502ZA-Hackintosh) | | NootedGreen v32 基线 ASUS-K3502ZA-20261223-v32 / ForbiddenItlwm / Tahoe 26.7.1（25G241）/ MacBookPro16,2（CPU/GPU README 未注明） |
+| ASUS TUF Gaming F15 FX506HC | [链接](https://github.com/iamstarboyyy/FX506HC-Tahoe) [链接](https://github.com/eun0115/TUF-Gaming-F15-FX506HC-Hackintosh) | | i5-11400H / UHD 620 + RTX 3050 / Tahoe 26.7.3 + Sequoia 15.8.5 / MacBookPro16,2 |
+| ASUS ZenBook UX333FN | [链接](https://github.com/denizkaldirimci/ASUS-Zenbook-UX333FN-Hackintosh) | | i7-8565U / UHD 620 / MX150 / Sonoma 14.8 |
+| ASUS 天选 6 Pro FA608PM | [链接](https://github.com/RivYayoi/FA608PM-Hackintosh-Drivers) | | Ryzen 9 8940HX / Radeon 610M + RTX 5060 双屏镜像 / RTL8852CE / Tahoe 26.7.5 / OC 1.0.9 |
+| ASUS ZenBook Pro Duo 15 OLED UX582 | [链接](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh) | | i9-10980HK / UHD 630 + RTX 3070（屏蔽省电）/ ScreenPad Plus / Tahoe 26.7.5 |
 
 ### DELL 戴尔
 
@@ -784,6 +794,7 @@
 | HP Pavilion x360 14-dh1xxx | [链接](https://github.com/dulithdivisekara/hp-pavilion-x360-14-dh1xxx-opencore-efi) | | i5-10210U / Ventura 13.7.8 / OC 1.0.8 / Ubuntu 双系统 |
 | HP Pavilion dv5-1170el | [链接](https://github.com/matti157/osx-snow-leopard-on-hp-DV5) | | Snow Leopard 10.6.8 / Intel 5100 Wi-Fi / JMicron SD / Clover 传统引导（安装盘偶发崩溃需重启） |
 | Compaq Presario CQ42-160TU | [链接](https://github.com/bruhmeme1234/Compaq-Presario-CQ42-160TU-Hackintosh) | | i7 M 620（Arrandale）/ Iron Lake 无 Metal / 4+4GB DDR3 1066 / AR5B95 / ALC270 alcid=3 / RTL8103E / 外接 VGA·HDMI 不可用 |
+| HP 14（Meteor Lake） | [链接](https://github.com/Sujith-datta/HP-14-Meteor-Lake-Hackintosh) | | Core Ultra 7 155H / Intel Arc 核显 / Tahoe 26.7.5 桌面可达（无硬件加速，实验记录） |
 
 ### Huawei 华为
 
@@ -818,6 +829,7 @@
 | Huawei MateBook X Pro 2021 (MACHD-WFE9Q) | [链接](https://github.com/MoeOxygen/MACHD-WFE9Q-Sequoia) | | i7-1165G7 / Iris Xe 96EU / Sequoia 15.8.3 / OC 1.0.9 |
 | 荣耀 MagicBook Art 14 2025 | [链接](https://github.com/change-48/HONOR-MagicBook-Art-14-2025-Hackintosh) | | Ultra 7 255H / Arc 140T / 3120x2080 OLED / SMBIOS MacBookPro16,2 / Tahoe 26.7.3 |
 | 荣耀 MagicBook Pro 14 2026 | [链接](https://github.com/LeiShens1/HONOR-MagicBook-Pro14-2026-Hackintosh) | | Core Ultra 5 338H / Sequoia 15.8.3 |
+| 荣耀 MagicBook Pro 14 2025 (FMB-P) | [链接](https://github.com/ChinaBingJiang/HONOR-MagicBook-Pro-14-2025-Hackintosh) | | Core Ultra 5 225H / Arc 130T / 3120×2080 OLED 120Hz / Tahoe 26.7.5 / OC 1.0.8 / MacBookPro16,2 |
 
 ### Lenovo 联想
 
@@ -1088,6 +1100,11 @@
 | Lenovo 启天 A7400 AIO | [链接](https://github.com/fushuqian/Hackintosh-for-Lenovo-A7400-AIO-PC) | | 主板 15133-1 H110 / i3-6100 / HD 530 / ALC235 / BCM4360 / Monterey 12.7.6 / OC 1.0.8 / iMac17,1 |
 | ThinkBook 16 G5+ APO (21J2) | [链接](https://github.com/asdf12303116/Lenove-ThinkBook-G5-APO-Hackintosh) | | R7 7840H / 780M 1002:15BF / Tahoe 26.6.2 / OC 1.0.8 / MacBookPro16,1 / 仅 RTL8168 有线 / 未启用声卡、Wi-Fi/蓝牙、电池、睡眠 |
 | 小新 Pro 14 2021 (82GH) | [链接](https://github.com/fujione/xiaoxin-pro14-2021-hackintosh) | | i5-1135G7 / Iris Xe 8086:9A49 / AX201 / SK Hynix BC711 512GB / Tahoe 26.7.4 / OC 1.0.8 / MacBookPro16,2 / 必须替换 SMBIOS |
+| Lenovo IdeaPad 320 | [链接](https://github.com/Long0823-1/IdeaPad-320-Hackintosh) | | i5-8250U / UHD 620 / ALC230 / ELAN0611 / macOS 26 Tahoe / MacBookPro15,2 |
+| Lenovo Yoga Slim 7-13ACN05 (82CY) | [链接](https://github.com/nostalfinals/Lenovo-82CY-Hackintosh) | | macOS Sequoia（进行中，AI 辅助） |
+| Lenovo Y7000 2019 (i5-9300F) | [链接](https://github.com/bppec/Lenovo-Y7000-2019-Hackintosh) | | i5-9300F 无核显 / GTX 1650 / AC 9560 / NullMoth 3.3 / Tahoe 26.7.5（个人实机归档） |
+| Lenovo ThinkBook 16p G6 IAX (2025 Intel) | [链接](https://github.com/okk788/ThinkBook-16p-1401-Hackintosh) | | Core Ultra 7 255HX / RTX 5060 / 1401 3.4.1 / Tahoe 26.7.5 / OC 1.0.9 派生 |
+| Lenovo 小新 14 IAH8 (83BF) | [链接](https://github.com/3324572/Lenovo-Xiaoxin14-IAH8-Hackintosh) | | i5-12450H / UHD 46A3 / WhateverXe 线性保护补丁 / OC 1.0.8 |
 
 ### LG
 
@@ -1114,7 +1131,7 @@
 | Mechrevo Z2 Air          | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo X8ti            | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo X8ti Plus       | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
-| Mechrevo S1              | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh) [链接](https://github.com/lgs3137/MR_S1-macOS) | [链接](https://github.com/lgs3137/MR_S1-macOS/tree/master/Install) | I5-8250U/I7-8550u Mx150             |
+| Mechrevo S1              | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh) [链接](https://github.com/lgs3137/MR_S1-macOS) [链接](https://github.com/xiaoliutalk/Mechrevo_S1_Hackintosh) | [链接](https://github.com/lgs3137/MR_S1-macOS/tree/master/Install) | I5-8250U/I7-8550u Mx150             |
 | Mechrevo S1              | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | I5-8265U/I7-8565u Mx250             |
 | Mechrevo X2              | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
 | Mechrevo S1 PLUS         | [链接](https://github.com/cmbs2019/Mechrevo-Hackintosh)                                                |                                                                    | i7-8750H/i5-8300H GTX1050ti/GTX1060 |
@@ -1137,6 +1154,7 @@
 | 机械革命 蛟龙 16 Pro | [链接](https://github.com/Dream-Jiaozi/Jiaolong16Pro-Hackintosh) | | Ryzen 7 H255 + RTX 5050 / Sequoia 15.8.1 / OC 配置与硬件笔记（已脱敏） |
 | 机械革命 无界 15X (8745HS) | [链接](https://github.com/Fffdmin/MECHREVO-WUJIE15X-8745HS-Hackintosh) | | 8745HS / Radeon 780M |
 | 机械革命 恒悦 E14 | [链接](https://github.com/GeekZed/Mechrevo-E14-i7-13620H-Hackintosh) | | i7-13620H / Tahoe 26 |7922 / ALC256 / Sequoia 15.8.1 / MacPro7,1（配置参考包，非完整 EFI） |
+| 机械革命 星耀14 255 | [链接](https://github.com/yuyufeimike-commits/MECHREVO-Xingyao14-255-780M-macOS-Tahoe-Hackintosh) | | Ryzen 7 H 255 / Radeon 780M / PhxNativeMetal v79 / 120Hz / Tahoe 26.7.3 / OC 1.0.8 |
 
 ### MSI 微星
 
@@ -1153,7 +1171,7 @@
 | MSI GF63                  | [链接](https://github.com/oscarrock/hackintosh-msi-gf63-thin-9SC)                                                                                                                                         |                                                                                      |                 |
 | MSI GF63 8RD | [链接](https://github.com/yasinerarslan/GF63.8RD.Hackintosh.OpenCore) | | |
 | MSI GF63 9SCSR 846VN | [链接](https://github.com/estherowo/MSI-GF63-9SCSR-846VN-OpenCore) | | |
-| MSI GF63-10               | [链接](https://github.com/rohanbojja/MSI-GF-63-10)                                                                                                                                                        |                                                                                      |                 |
+| MSI GF63-10               | [链接](https://github.com/rohanbojja/MSI-GF-63-10) [链接](https://github.com/RicardoSync/hackintosh-msi-gf63-opencore)                                                                                                                                                        |                                                                                      |                 |
 | MSI GF63 thin 9sc         | [链接](https://github.com/LongBody/EFi-Hackintosh-MSi-GF63-thin-9sc)                                                                                                                                      |                                                                                      |                 |
 | MSI GF63 Thin 9RCX        | [链接](https://github.com/Tetovsk1/MSI-GF63-9RCX-Tahoe-EFI) | | i5-1035G7 / UHD 630 / Wi-Fi / BT / AirDrop / Handoff / macOS Tahoe 26.7.3 / OC 1.0.8 |
 | MSI GF63 Thin 9SCXR | [链接](https://github.com/rahulhingve/Hackintosh-MSI-GF63-Thin-9SCXR-Tahoe-NullMoth) [链接](https://github.com/rahulhingve/Hackintosh-Msi-GF63-Thin-9SCXR-Sonoma) | | i7-9750H / UHD 630 + GTX 1650 Max-Q（NullMoth 3.4.1 / Metal 4）/ SimpleHDA 1.0.3 / Tahoe 26.7.4 / MacBookPro16,1 |
@@ -1325,7 +1343,7 @@
 | Main Z690 | [链接](https://github.com/adambaylin21/EFI-Hackintosh) |  |  |
 | LIFEBOOK U939 | [链接](https://github.com/Acheng-0552/Fujitsu-LIFEBOOK-U939-B-Hackintosh) |  | OpenCore | i5-8265U |
 | Surface Pro 3                                       |                                                                                                                                    |                                                                                                              |                                                     |
-| Surface Pro 4                                       | [链接](https://github.com/Neil-Steven/SurfacePro4-Hackintosh) [链接](https://github.com/bigsadan/surface-pro-4-hackintosh-10.14.3) [链接](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur) | [链接](https://github.com/Neil-Steven/SurfacePro4-Hackintosh/blob/master/README.md) [链接](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur/blob/master/README.md)                         | surfacePro 4                                        |
+| Surface Pro 4                                       | [链接](https://github.com/Neil-Steven/SurfacePro4-Hackintosh) [链接](https://github.com/bigsadan/surface-pro-4-hackintosh-10.14.3) [链接](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur) [链接](https://github.com/xiaoliutalk/Surface_Pro_4_Hackintosh) | [链接](https://github.com/Neil-Steven/SurfacePro4-Hackintosh/blob/master/README.md) [链接](https://github.com/Afanyiyu/surface-pro-4-hackintosh-big-sur/blob/master/README.md)                         | surfacePro 4                                        |
 | Surface Pro 6                                       | [链接](https://github.com/molie34/Surface-Pro-6-macOS) [链接](https://github.com/stefanospin7/surface-pro-6-hackintosh-tahoe)                                                                             | [教程](https://github.com/molie34/Surface-Pro-6-macOS)                                                       |                                                     |
 | Surface Pro 9 | [链接](https://github.com/gavish124/Surface-Pro-9-Hackintosh) | | Iris Xe + patched WhateverXe 0.8.5 / AirportItlwm 尝鲜版 / Tahoe 26.7.1 |
 | Surface Pro 11 (Intel) | [链接](https://github.com/SForeKeeper/BigSurf-OSS) | | 120Hz 内屏 + VRR / Tahoe（核显驱动合集 BigSurf） |
@@ -1393,12 +1411,14 @@
 | Microsoft Surface Laptop 4 | [链接](https://github.com/Rulez777/Surface-Laptop-4-Tahoe-Hackintosh) | | Windows 下制作引导，Tahoe / S0ix 补丁 |
 | Unowhy Y13 | [链接](https://github.com/3CatSpam/mojave-unowhy-y13) | | Celeron N4120 / UHD 600 / GeminiLake 加速 / Mojave |
 | TECNO MEGABOOK T15DA | [链接](https://github.com/Valed01/TECNO-MEGABOOK-T15DA-Hackintosh) | | Ryzen 5 5560U / Vega 7（NootedRed 0.8.10）/ Sequoia 15.6.1 |
-| 联想 Yoga Slim 7x（Snapdragon X Elite） | [链接](https://github.com/sqlsec/Snapdragon-Hackintosh) [链接](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [链接](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) | | 骁龙 X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3（ARM 黑苹果） |
+| 联想 Yoga Slim 7x（Snapdragon X Elite） | [链接](https://github.com/sqlsec/Snapdragon-Hackintosh) [链接](https://github.com/Humboldt-Zh/Snapdragon-Hackintosh-iCloud-Fix) [链接](https://github.com/iicto/Lenovo-Yoga-Slim-7x-83ED-X1E-macOS27-Hackintosh) [链接](https://github.com/ZoroHasaky/Hackintosh-Latitude-7455) | | 骁龙 X Elite Oryon 12 核 / Adreno X1-85 / UEFI 直启 macOS 27.3（ARM 黑苹果） |
 | 玄派玄智星墨影 MetawiseBook (7840H) | [链接](https://github.com/beiqi7/METAPHYUNI-MetawiseBook-7840H-Hackintosh) | | Ryzen 7 7840H / Radeon 780M / Tahoe 26 / OC 1.0.8 |
 | 华硕无畏 14 骁龙版 X1407QA | [链接](https://github.com/FlintyLemming/snapdragon-hackintosh-x1) | | 骁龙 X (Adreno X1-85 同源) / macOS 27.3 UEFI 直接启动 |
 | 骁龙 8 至尊版平板 | [链接](https://github.com/mccding/Snapdragon8Elite-Hackintosh) | | 骁龙 8 Elite 平板 / macOS 27 原生零转译 Metal |
 | Axioo Hype 7 AMD X8 | [链接](https://github.com/ItzNeyruu/hype7amdx8-hackintosh) | | Ryzen 7 6800H / Radeon 680M Metal 3（RembrandtGPU + RBAMDFramebuffer）/ MT7921 / Tahoe 26.7.3 / MacBookPro16,2 |
 | Eve V 2017 | [链接](https://github.com/widmonstertony/Eve-V-2017-Hackintosh) | | Core m3-7Y30 / HD 615 / 8GB / 2880×1920 内屏（逻辑 1440×960 60Hz）/ Metal 3 / SecureBootModel=Disabled / OC 1.0.8 / Tahoe 26.7.4 / MacBookPro16,2 |
+| Acer Swift 14 AI（骁龙 X Elite） | [链接](https://github.com/zhitongblog/acer-swift14-ai-hackintosh) | | 骁龙 X Elite X1E-78-100 / 32GB / macOS 27 裸机 bring-up（基于 sqlsec/Snapdragon-Hackintosh） |
+| Surface X2（骁龙 X2 Elite） | [链接](https://github.com/teyuu5757/Surface-X2-Hackintosh) | | 骁龙 X2 Elite / 纯原生 EL2（XNU 直接跑 EL2，无虚拟机监控器）/ macOS 27 |
 
 
 #### NVIDIA 机型（笔记本）
@@ -1469,7 +1489,7 @@
 | 小米平板 5（nabu） | [链接](https://github.com/Lux12138/unixnu-nabu) | | SM8250-AC / Adreno 660 / GitHub Actions 构建 XNU |
 | OPPO Pad Mini（OPD2515）iPadOS arm64e | [链接](https://github.com/nansi00/UniXNU-opd2515) | | SM8845P / iPadOS 27 arm64e（UniXNU Format-2） |
 | 联想拯救者 Y700 四代（TB322FU） | [链接](https://github.com/miaoyu114514-coder/Y700-macOS) | | SM8750P / 触控·双 USB-C·音频·背光 |
-| 小米平板 7 / POCO Pad X1（uke） | [链接](https://github.com/TongHuaQWQ/macOS-ForUke) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
+| 小米平板 7 / POCO Pad X1（uke） | [链接](https://github.com/TongHuaQWQ/macOS-ForUke) [链接](https://github.com/TongHuaQWQ/UniXNU-uke-macOS) | | SM7675 / Adreno 732 / 16K macOS 27.3 |
 | 小米平板 7S Pro（violin / XRING O1） | [链接](https://github.com/liang1228/UniXNU-violin) | | XRING O1 / UniXNU 移植 |
 | 小米平板 6 Max 14（pad6max / yudi） | [链接](https://github.com/a414339491-source/xiaomi-pad6max-macos) | | SM8475 / Adreno 730 / 120Hz / macOS 27.3 |
 | 一加平板 4（iceland / SM8850） | [链接](https://github.com/mzakamin-hub/UniXNU-iceland) | | SM8850 / macOS 27.3 |
@@ -1550,7 +1570,7 @@
 | AMD Vanilla OpenCore               | [链接](https://github.com/AMD-OSX/AMD_Vanilla)               | [链接](https://blog.csdn.net/qq_43547885/article/details/105687341) | AMD 通用安装补丁                                             |
 | AMD Ryzen 安装教程                 | [链接](https://github.com/MrNegativeTW/Ryzen-Hackintosh-Tutorial) [链接](https://github.com/doesprintfwork/Intel-AMD-Hackintosh-Guide) | [链接](https://mtwstudio.gitbook.io/ryzentosh/)              | 适用于`10.12` `10.13` `10.14`                                |
 | ASRock B450 Gaming-ITX/ac          | [链接](https://github.com/LemoFire/OpenCore-ASRock-B450-Gaming-ITX-ac) |                                                              |                                                              |
-| ASRock B450M Pro4                  | [链接](https://github.com/dr03m/ASRock-B450M-Pro4-USB-Patch) |                                                              |                                                              |
+| ASRock B450M Pro4                  | [链接](https://github.com/dr03m/ASRock-B450M-Pro4-USB-Patch) [链接](https://github.com/Dr-Dreams/ASROCK-B450M-PRO4-HACKINTOSH) |                                                              |                                                              |
 | ASRock B450M Steel Legend          | [链接](https://github.com/marcustut/Hackintosh)              |                                                              |                                                              |
 | ASRock B660M ITX-AC          | [链接](https://github.com/TalkMu/OpenCore-ASRock-B660m-ITX-AC)                                                            |                                                              |                                                              |
 | ASRock Fatal1ty B450 Gaming K4     | [链接](https://github.com/X-c0d3/EFI_Opencore_Catalina)      |                                                              |                                                              |
@@ -1882,7 +1902,7 @@
 | Gigabyte Z390 I Aorus Pro WiFi  | [链接](https://github.com/vfalanis/opencore-aorus-z390i-pro-wifi) [链接](https://github.com/WJingC/Gigabyte-Z390-I-Hackintosh-OpenCore) |                                                              |                                                              |
 | Gigabyte Z390 M Gaming          | [链接](https://github.com/tspng/gigabyte-z390-m-gaming-hackintosh) |                                                              | 技嘉 Z390m<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 gaming            |                                                              | 小辉自用: i5-9600k RX580 2304sp 矿                           | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
-| Gigabyte Z390 Gaming X          | [链接](https://github.com/wqh0109663/Gigabyte-Z390-Gaming-X-Hackintosh) [链接](https://github.com/L0ngxhn/hackintosh-GIGABYTE-Z390-GAMING-X) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
+| Gigabyte Z390 Gaming X          | [链接](https://github.com/wqh0109663/Gigabyte-Z390-Gaming-X-Hackintosh) [链接](https://github.com/L0ngxhn/hackintosh-GIGABYTE-Z390-GAMING-X) [链接](https://github.com/raycool/Gigabyte-Z390-Gaming-X-Hackintosh-I7-9700K-SAPPHIRE-5500XT) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 M                 | [链接](https://github.com/xxiaofeng132/Gigabyte-Z390M-Gaming-Hackintosh) |                                                              | 技嘉 Z390m-gaming<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390 Ultra             | [链接](https://github.com/mrpaulphan/gigabyte-z390-ultra-master-hackintosh) |                                                              | 网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
 | Gigabyte Z390-UD                | [链接](https://github.com/kong-git/Z390-OC-UHD630) [链接](https://github.com/kong-git/Z390-UD-RX580)<br />[链接](https://github.com/shayinqi/Hackintosh-opencore-giga-z390ud-efi-5700xt) |                                                              | OpenCore 核显/RX580 独显<br />网卡推荐：[BCM94360CD](https://hackintosher.taobao.com) |
@@ -2206,6 +2226,8 @@
 | i7-9700KF + ASUS B360-G Gaming | [链接](https://github.com/elieserme/hackintosh) | | RX 6600XT / 32GB / OC 1.0.8 / Tahoe 26.7.3 / SMBIOS MacPro7,1 |
 | X99-D3（Xeon E5-2673 v3 + Radeon Pro VII） | [链接](https://github.com/shilongzhou/X99-D3_EFI) | | Sequoia 15.4.1 / OC REL-108（RapidEFI 方案）/ BCM94360 / ALC897 |
 | Gigabyte H81M-S2PV | [链接](https://github.com/blu5krins/hackintosh-tahoe-h81m-s2pv) | | Tahoe 26.3 / OC 1.0.5 / Win10 双系统 / FileVault preboot 修复 |
+| ASUS ROG Ally RC71L（掌机） | [链接](https://github.com/0xAnch0r/ROG-ALLY-HACKINTOSH) | | Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8（实验机，Metal 3） |
+| 尔英 G660I ITX i9-12900HK | [链接](https://github.com/ispace-top/Hackintosh-EFI-Erying-12900hk-ITX-AX210-RX5500XT) | | i9-12900HK / RX 5500XT / AX210 / Sequoia 15.6.1 / OC 1.0.5 |
 
 ## 硬件兼容列表
 

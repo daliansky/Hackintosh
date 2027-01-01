@@ -1122,3 +1122,26 @@ Lenovo ThinkBook 14+ 2025 锐龙版 (21VR)	Lenovo ThinkBook 14+ 2025 Ryzen Editi
 Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8（双屏 120Hz，config.plist 已脱敏）	Ryzen 7 H 255 / Radeon 780M / 3072×1920 120Hz / Tahoe 26.7.4 / OC 1.0.8 (dual-screen 120Hz, config.plist sanitized)
 原生显示 + Vulkan (RADV) + Metal，实验性 Beta（需 SIP 关闭）；原 Helemen7 仓库已迁移	Native display + Vulkan (RADV) + Metal, experimental Beta (SIP must be disabled); former Helemen7 repository relocated
 终端诊断工具：自动扫描驱动 / USB 端口 / OC 配置 / 图形 / 电池睡眠，修复被固件隐藏的 USB 端口与低电量模式	Terminal diagnostic tool: auto-scans drivers / USB ports / OC config / graphics / battery & sleep, fixes USB ports hidden by firmware and low power mode
+- 新增机型（笔记本）：Acer Chromebook 715、ASUS TUF F15 FX506HC、Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / 小新 14 IAH8、机械革命星耀14 255、HONOR MagicBook Pro 14 2025 等 16 款	- New laptop models: Acer Chromebook 715, ASUS TUF F15 FX506HC, Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / Xiaoxin 14 IAH8, Mechrevo Xingyao14 255, HONOR MagicBook Pro 14 2025 and 16 more
+- 补充链接（笔记本 / 平板）：Surface Pro 4（Sequoia + AirportMarvell）、Mechrevo S1、小米平板 7 uke（UniXNU 16K 页）、ASRock B450M Pro4、Gigabyte Z390 Gaming X、Yoga Slim 7x（Dell Latitude 7455 移植）等	- Added links (laptops / tablets): Surface Pro 4 (Sequoia + AirportMarvell), Mechrevo S1, Xiaomi Pad 7 uke (UniXNU 16K pages), ASRock B450M Pro4, Gigabyte Z390 Gaming X, Yoga Slim 7x (Dell Latitude 7455 port) and more
+- 新增台式机：ASUS ROG Ally RC71L 掌机（Tahoe）、尔英 G660I ITX i9-12900HK（Sequoia）	- New desktops: ASUS ROG Ally RC71L handheld (Tahoe), Ering G660I ITX i9-12900HK (Sequoia)
+<!-- 以下为 12月29日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 29 and earlier are archived in Changelog.md -->
+Ryzen 7 5700U / Radeon / NootedRed 0.9.0 / RTL8851BE / Tahoe 26.7.5（睡眠、iMessage 不可靠）	Ryzen 7 5700U / Radeon / NootedRed 0.9.0 / RTL8851BE / Tahoe 26.7.5 (sleep and iMessage unreliable)
+18.4" 2008 老平台 / OpenCore + 自研驱动 Legacy 黑苹果	18.4" 2008 old platform / OpenCore + custom drivers Legacy Hackintosh
+2007 老平台 / Mac OS X 10.4 Tiger → macOS 26 Tahoe	2007 old platform / Mac OS X 10.4 Tiger → macOS 26 Tahoe
+Intel UHD（WhateverXe）+ RTX 3050（nullmoth 3.4.1）混合 / Sequoia 15.8.4 / 自研 kext	Intel UHD (WhateverXe) + RTX 3050 (nullmoth 3.4.1) hybrid / Sequoia 15.8.4 / custom kext
+ASUS 天选 6 Pro FA608PM	ASUS Tianxuan 6 Pro FA608PM
+Ryzen 9 8940HX / Radeon 610M + RTX 5060 双屏镜像 / RTL8852CE / Tahoe 26.7.5 / OC 1.0.9	Ryzen 9 8940HX / Radeon 610M + RTX 5060 dual-screen mirroring / RTL8852CE / Tahoe 26.7.5 / OC 1.0.9
+i9-10980HK / UHD 630 + RTX 3070（屏蔽省电）/ ScreenPad Plus / Tahoe 26.7.5	i9-10980HK / UHD 630 + RTX 3070 (disabled to save power) / ScreenPad Plus / Tahoe 26.7.5
+Core Ultra 7 155H / Intel Arc 核显 / Tahoe 26.7.5 桌面可达（无硬件加速，实验记录）	Core Ultra 7 155H / Intel Arc iGPU / Tahoe 26.7.5 desktop reachable (no hardware acceleration, experimental log)
+macOS Sequoia（进行中，AI 辅助）	macOS Sequoia (in progress, AI-assisted)
+i5-9300F 无核显 / GTX 1650 / AC 9560 / NullMoth 3.3 / Tahoe 26.7.5（个人实机归档）	i5-9300F no iGPU / GTX 1650 / AC 9560 / NullMoth 3.3 / Tahoe 26.7.5 (owner's machine archive)
+Core Ultra 7 255HX / RTX 5060 / 1401 3.4.1 / Tahoe 26.7.5 / OC 1.0.9 派生	Core Ultra 7 255HX / RTX 5060 / 1401 3.4.1 / Tahoe 26.7.5 / OC 1.0.9 derived
+i5-12450H / UHD 46A3 / WhateverXe 线性保护补丁 / OC 1.0.8	i5-12450H / UHD 46A3 / WhateverXe linear plane guard patch / OC 1.0.8
+Acer Swift 14 AI（骁龙 X Elite）	Acer Swift 14 AI (Snapdragon X Elite)
+骁龙 X Elite X1E-78-100 / 32GB / macOS 27 裸机 bring-up（基于 sqlsec/Snapdragon-Hackintosh）	Snapdragon X Elite X1E-78-100 / 32GB / macOS 27 bare-metal bring-up (based on sqlsec/Snapdragon-Hackintosh)
+Surface X2（骁龙 X2 Elite）	Surface X2 (Snapdragon X2 Elite)
+骁龙 X2 Elite / 纯原生 EL2（XNU 直接跑 EL2，无虚拟机监控器）/ macOS 27	Snapdragon X2 Elite / pure native EL2 (XNU runs directly on EL2, no hypervisor) / macOS 27
+ASUS ROG Ally RC71L（掌机）	ASUS ROG Ally RC71L (handheld)
+Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8（实验机，Metal 3）	Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8 (experimental, Metal 3)
+尔英 G660I ITX i9-12900HK	Ering G660I ITX i9-12900HK
