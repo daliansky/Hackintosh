@@ -10,8 +10,13 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: January 1, 2027
+Last updated: January 2, 2027
 
+- New laptop models: none
+- Added link: RedmiBook Pro 14 2024 macOS 26 Tahoe share repository (Core Ultra 5 125H / full EFI + XeGfx PostInstall)
+- New desktops: none
+- New drivers & tools: none
+- January 1 update
 - New laptop models: Acer Chromebook 715, ASUS TUF F15 FX506HC, Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / Xiaoxin 14 IAH8, Mechrevo Xingyao14 255, HONOR MagicBook Pro 14 2025 and 16 more
 - Added links (laptops / tablets): Surface Pro 4 (Sequoia + AirportMarvell), Mechrevo S1, Xiaomi Pad 7 uke (UniXNU 16K pages), ASRock B450M Pro4, Gigabyte Z390 Gaming X, Yoga Slim 7x (Dell Latitude 7455 port) and more
 - New desktops: ASUS ROG Ally RC71L handheld (Tahoe), Ering G660I ITX i9-12900HK (Sequoia)
@@ -19,13 +24,9 @@ Last updated: January 1, 2027
 - New laptop model: Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8)
 - Driver update: RedNavi repository moved to rednavi-devs (RDNA3 RX 7800 XT / 7700 XT / 7600 native display + Vulkan + Metal)
 - New driver & tool: hackperfect (terminal diagnostics: scans drivers / USB ports / OC config, fixes hidden USB ports)
-- December 30 update
-- New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
-- Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
-- Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
 
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 29 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 30 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -1309,7 +1310,7 @@ Laptops
 | Redmi G               | [Link](https://github.com/Xhichn/Hackbook_Redmi_G)                                                                                      |                                                                                                             |                                                                                                             |
 | RedmiBook 14 enhanced edition   | [Link](https://github.com/haoey/-)                                                                                                      |                                                                                                             |                                                                                                             |
 | RedmiBook 14 (i7-12700H) | [Link](https://github.com/lipangza/Hackintosh-RedmiBook14-12700H) | | macOS 26.7.3 Tahoe |
-| RedmiBook Pro 14 2024 | [Link](https://github.com/TingFeng121/redmibook-pro14-2024-hackintosh-efi) | | Core Ultra 5 125H / boot + Wi-Fi + BT working |
+| RedmiBook Pro 14 2024 | [Link](https://github.com/TingFeng121/redmibook-pro14-2024-hackintosh-efi) [Link](https://github.com/h3354/redmibook-pro14-2024-hackintosh-tahoe) | | Core Ultra 5 125H / boot + Wi-Fi + BT working |
 | RedmiBook14II | [Link](https://github.com/codeMauguin/RedmiBook14II-i5-1035G1-EFI) | | i5-1035G1 |
 | Xiaomi Redmibook 16  | [Link](https://github.com/elishevatavori/Xiaomi-Redmibook-16-Hackintosh)                                                                |                                                                                                             | i7-1065G7                                                                                                   |
 | Redmibook 14 XMA1901-AI | [Link](https://github.com/THLIVSQAZ/Redmibook14-XMA1901-AI-OpenCore) |            | i5-8250u|

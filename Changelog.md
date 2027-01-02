@@ -1,3 +1,7 @@
+- 2027年 1月 2日
+  - 补充链接（笔记本）：
+    - RedmiBook Pro 14 2024（h3354 / Core Ultra 5 125H / 7D55 / macOS 26 Tahoe 26.7.5 / 完整 OpenCore 1.0.9 EFI + XeGfx PostInstall 系统侧安装包；追加至原行发布地址列）
+
 - 2027年 1月 1日
   - 新增机型（笔记本）：
     - Acer Chromebook 715 CB715-1W（tankoki / i5-8250U / UHD 620 / MrChromebox coreboot / KblAVSAudio / Sequoia 15.8.5）
