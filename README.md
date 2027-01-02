@@ -10,8 +10,12 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2027年1月1日
+更新日期：2027年1月2日
 
+- 新增机型（笔记本）：Dell Latitude 3300、Dell Vostro 16 5630、联想小新 Pad Pro GT 13（TB378FC，ARM 平板）等 3 款
+- 补充链接（笔记本）：Lenovo ideapad 330-15IKB、Lenovo Legion 5 15ARH05 / R7000 2020、ASUS ROG 幻16 GU603ZM、Razer Blade Stealth 2018
+- 新增驱动 & 工具：ninpia（AMD Phoenix 780M Clean-Room 全栈）、pascal-macos（NVIDIA MX250 无头 Metal）
+- 以下为 1月1日 更新
 - 新增机型（笔记本）：Acer Chromebook 715、ASUS TUF F15 FX506HC、Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / 小新 14 IAH8、机械革命星耀14 255、HONOR MagicBook Pro 14 2025 等 16 款
 - 补充链接（笔记本 / 平板）：Surface Pro 4（Sequoia + AirportMarvell）、Mechrevo S1、小米平板 7 uke（UniXNU 16K 页）、ASRock B450M Pro4、Gigabyte Z390 Gaming X、Yoga Slim 7x（Dell Latitude 7455 移植）等
 - 新增台式机：ASUS ROG Ally RC71L 掌机（Tahoe）、尔英 G660I ITX i9-12900HK（Sequoia）
@@ -19,13 +23,8 @@
 - 新增机型（笔记本）：Lenovo ThinkBook 14+ 2025 锐龙版（21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8）
 - 更新驱动：RedNavi 仓库迁移至 rednavi-devs（RDNA3 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan + Metal）
 - 新增驱动 & 工具：hackperfect（终端诊断：扫描驱动 / USB 端口 / OC 配置，修复隐藏 USB 端口）
-- 以下为 12月30日 更新
-- 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
-- 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
-- 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）
-
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月29日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月30日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -571,6 +570,8 @@
 | Dell Precision 5520 | [链接](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh) |  | OC 1.0.8 / Win+macOS+Ubuntu 三系统 / MacBookPro16,4 |
 | Dell Inspiron 15 5510 | [链接](https://github.com/ClaudevanAndrade/Dell-Inspiron-5510-Hackintosh) | | i7-11390H Tiger Lake-H35 / Iris Xe 8086:9A49 + MX450 10DE:1F97 / 32GB / ALC236 layout 69（AppleALC + SimpleHDA）/ WhateverXe 0.9.0 Custom Dell V5.4 + Graphics 0.4.6 + NullMoth/NVOffload / Goodix 1.0.0 指纹（非 Touch ID）/ CNVi 8086:A0F0 / OC 1.0.8 / Tahoe 26.7.3（25G342）/ MacBookPro16,2（仅文档与补丁，不含 EFI） |
 | Dell Precision 3551 | [链接](https://github.com/becoolio/Precision-3551-Hackintosh) | | i5-10400H Comet Lake-H / UHD 630 fb 0x3EA50009（Metal 3）/ 32GB DDR4-2933 / ALC236 layout 11（alcid=11 -igfxblr）/ I219-LM + CNVi / PrecisionHID I2C 触控板 / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1 |
+| Dell Latitude 3300 | [链接](https://github.com/tyom1ch/Dell-3300-Hackintosh-EFI) | | i5-8265U / UHD 620 / ALC236 / CNVi / Sequoia 15.8.5 / OC 1.0.6 / MacBookPro15,2 |
+| Dell Vostro 16 5630 | [链接](https://github.com/stonecoble97-arch/Dell-Vostro-5630-Hackintosh) | | i7-1360P / Iris Xe / Tahoe / 内置数字麦克风修复 + SMBIOS 生成脚本 |
 | Inspiron 3505 | [链接](https://github.com/zimboU73/inspiron3505mac) | | R5 3450U / Vega 8 2GB / 8GB DDR4 / macOS 12 Monterey / MacBookPro16,2 / Experimental |
 
 ### Gigabyte 技嘉
@@ -869,7 +870,7 @@
 | Lenovo IdeaPad 3 15ALC6 | [链接](https://github.com/mariolandossa/hackintosh_EFI) | | AMD Ryzen 7 5700U |
 | Lenovo IdeaPad 3 Gaming 15ACH6 | [链接](https://github.com/GitNell/Lenovo-IdeaPad-3-15ACH6-Hackintosh) | | AMD Ryzen / Tahoe |
 | Lenovo IdeaPad 3 15IIL05 (81WE) | [链接](https://github.com/emiliano-webpages-bit/lenovo-ideapad-3-15iil05-hackintosh-tahoe) | | i7-1065G7 / Iris Plus G7 / ALC230 / AX201 ForbiddenItlwm / Tahoe 26.7.4（SIP 全开，cursor-fix + 摄像头修复） |
-| Lenovo Legion R7000 2020 / Legion 5 15ARH05 | [链接](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H) | | Ryzen 7 4800H |
+| Lenovo Legion R7000 2020 / Legion 5 15ARH05 | [链接](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H) [链接](https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020) | | Ryzen 7 4800H / GTX 1650 独显直连（Sequoia + Tahoe，OC 1.0.9 dev，ForbiddenItlwm AWDL） |
 | Lenovo IdeaPad Flex 5 14ITL05 | [链接](https://github.com/nerdjb/lenovo-flex5-14itl05-tahoe) [链接](https://github.com/nerdjb/opencore-flex5-14itl05) [链接](https://github.com/nerdjb/lenovo-flex5-hackintosh) | | i5-1135G7 / Iris Xe 80EU / Tahoe |
 | Lenovo Yoga 920 (80Y7) | [链接](https://github.com/isaacmateosv/OpenCoreTahoe26.7.3Lenovo80y7) | | Tahoe 26.7.3 / 触屏 / 自动旋转 |
 | Lenovo Yoga 14s 2021 AMD | [链接](https://github.com/iicto/Lenovo-Yoga-14s-2021-AMD-Hackintosh) | | Ryzen 7 4800H / Sequoia 增强套件 |
@@ -879,7 +880,7 @@
 | Lenovo Ideapad 310-14IKB           | [链接](https://github.com/29satnam/LenovoHackintosh)         | [链接](https://github.com/29satnam/LenovoHackintosh/blob/master/README.md) |                                                              |
 | Lenovo Ideapad 320-14IKB           | [链接](https://github.com/Ab2774/Lenovo-IdeaPad-320-14-IKB-Hackintosh)         | [链接](https://github.com/Ab2774/Lenovo-IdeaPad-320-14-IKB-Hackintosh/blob/master/README.md) |                                                              |
 | Lenovo Ideapad 330-15ICH           | [链接](https://github.com/Baio1977/EFI-Varie-Hackintosh/tree/main/EFI%20Laptop%20/LENOVO/Lenovo%20ideapad%20330-15ICH%20-%20i5%208300H%20-%20GTX%201050) |                                                              |                                                              |
-| Lenovo Ideapad 330-15IKB           |                                                              |                                                              |                                                              |
+| Lenovo Ideapad 330-15IKB | [链接](https://github.com/AleIonica-txt/ideapad-330-hackintosh) | | i7-8550U / UHD 620 / QCA9377 原卡可用 / Sonoma 14.8.10 / OC 1.0.8 |
 | Lenovo Ideapad 320-15ISK           | [链接](https://github.com/gajjartejas/Lenovo-Ideapad-320-15ISK-Laptop-Hackintosh) |                                                              |                                                              |
 | Lenovo IdeaPad 320S 14IKB          | [链接](https://github.com/quocanh1204/EFI-320s)              |                                                              |                                                              |
 | Lenovo IdeaPad 320-14 IKB | [链接](https://github.com/Budhycc/Lenovo-IdeaPad-320-14-IKB-Hackintosh) | | i7-7567U (Kaby Lake) / HD 620 (WhateverGreen + device-id spoof) / Ventura（双系统） |
@@ -1213,7 +1214,7 @@
 | 机型名称                           | 发布地址                                                     | 教程地址                                                     | 备注                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Razer Blade 15 Base Model          | [链接](https://github.com/DocSystem/razerbladehackintosh) [链接](https://github.com/Mother-FKR/RazerBlade15-Base-Model-Hackintosh_macOS_Big_Sur) | [链接](https://github.com/Mother-FKR/RazerBlade15-Base-Model-Hackintosh_macOS_Big_Sur) | 链接 2 支持`Big Sur`                                         |
-| Razer Blade Stealth 雷蛇灵刃潜行版 | [链接](https://github.com/widmonstertony/razer-blade-stealth-hackintosh) |                                                              |                                                              |
+| Razer Blade Stealth 雷蛇灵刃潜行版 | [链接](https://github.com/widmonstertony/razer-blade-stealth-hackintosh) [链接](https://github.com/widmonstertony/Razer-Blade-Stealth-2018-Hackintosh) | | i7-8550U / UHD 620 / 2018 款 Mojave 配置（换 BCM94352Z 后全功能） |
 | Razer Blade 15 Advanced            | [链接](https://github.com/doanhmaple/Razer-Blade-15-Advanced-2018-Hackintosh) [链接](https://github.com/Errrneist/Hackintosh-Razer-Blade-Advanced) |                                                              | i7-8750H 网卡推荐：[DW1820A](https://hackintosher.taobao.com) |
 | Razer_Blade_Advanced_early_2019    | [链接](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |                                                              | [链接](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |
 | Razer Blade 17 Pro 2020            | [链接](https://github.com/steelbrain/razer-blade-17-pro-2020-hackintosh) |                                                              |                                                              |
@@ -1436,7 +1437,7 @@
 | Razer Blade 18 | [jixx-choi](https://github.com/jixx-choi/Razer-Blade-18-2024-Hackintosh) | RTX 4080 | macOS Tahoe |
 | Acer Nitro V15 | [ravaloot](https://github.com/ravaloot/Acer-Nitro-V15-Hackintosh) | RTX 4050 | AMD Ryzen / NullMoth 2.5.4 + NMIntelFB / Metal |
 | Razer Blade 16 (2023) | [widmonstertony](https://github.com/widmonstertony/Razer-Blade-16-Hackintosh) | RTX 4090 Laptop | i9-13950HX / macOS Tahoe 26.7.1 |
-| ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) [链接](https://github.com/ARMINCHEN789/Rog-Zephyrus-M16-GU603ZM-Hackintosh) | RTX 3060 | 幻16 / Sequoia |
+| ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) [链接](https://github.com/ARMINCHEN789/Rog-Zephyrus-M16-GU603ZM-Hackintosh) [链接](https://github.com/bo1uo-L/ROG-Zephyrus-M16-GU603ZM-Hackintosh) | RTX 3060 | 幻16 / Sequoia；bo1uo-L：i7-12700H / 独显直连 165Hz / Tahoe 26.7.5 / Metal 4 |
 | OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) [Game-5040](https://github.com/Game-5040/hackintosh-hp-8f06-macos26) | RTX 5060 / 5070 | Ryzen 9 9955HX / Tahoe |
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
 | Dell G15 5530 | [rodgod-rr](https://github.com/rodgod-rr/Dell-G15-5530-Hackintosh) | RTX 4050 | i5-13450HX / Tahoe |
@@ -1506,6 +1507,7 @@
 | 小米平板 6 Max 14（yudi）UniXNU | [链接](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
 | 联想拯救者 Y700 二代（TB320FC） | [链接](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | 联想小新 Pad Pro GT（TB710FU）双启 | [链接](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 双启 |
+| 联想小新 Pad Pro GT 13（TB378FC） | [链接](https://github.com/liub33960-svg/xiaoxin-gt13-tb378fc-macos) | | SM8750P / Adreno 830 / macOS 27.3.1（26C91）原生 + 80 GiB 原厂 ZUXOS 双系统 / TurnipMetal v1.3.0 |
 | OPPO Pad 5 Pro（OPD2511） | [链接](https://github.com/qqraise/OPPO-Pad-5-Pro-macOS) | | SM8850P / Adreno 840 / 13.2" 3392×2400 144Hz / macOS 27.3 源码移植（Format 2，零二进制） |
 | 小米平板 7 Pro（muyu） | [链接](https://github.com/yehua123-oos/UniXNU-muyu-pad7pro-verynew) | | SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e（Metal 桌面 + Wi-Fi 已验证） |
 | 联想拯救者 Y700 一代（TB-9707F） | [链接](https://github.com/Atu12138/UniXNU-tb9707f) | | SM8250-AC 骁龙 870 / iPadOS 17.7.11 / UFS 双系统 128GB 双槽 |
@@ -2392,6 +2394,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | Radeon 680M RembrandtGfx | [wzh4869](https://github.com/wzh4869/Radeon-680M-Hackintosh) | 680M（Rembrandt，rev 02/c7）| 源码快照+兼容补丁+测试工具，Tahoe 26.7.2 / 25G332 / 内屏 120Hz |
 | Radeonized（Rembrandt 上游） | [FranciumOS-org](https://github.com/FranciumOS-org/Radeonized) | 680M / 660M（Rembrandt，1002:1681）| 官方 kext + Lilu 插件 + Framebuffer 三件套，Sequoia / Tahoe，MIT |
 | 660M Metal | [rthh21](https://github.com/rthh21/660m-Metal) | Radeon 660M（Rembrandt）| Lilu 插件，让 Navi 23 驱动栈跑在 660M 上，Tahoe 26.7 / OC 1.0.8 |
+| ninpia（全栈） | [lhdswl](https://github.com/lhdswl/ninpia) | 780M / 760M / 740M（Phoenix / Hawk Point）| Clean-Room MIT 全栈驱动：内核调度 + ProMotion DRR + 视频，Tahoe 26.x |
 | Strix Point Radeon | [Shrewdzl](https://github.com/Shrewdzl/strix-point-radeon-macos) | Radeon 880M / 890M（Strix Point
 | hackbook-radeon | [aalmamunsikder](https://github.com/aalmamunsikder/hackbook-radeon) | RX 6000 系列 | 免费 macOS 显卡驱动 |，RDNA 3.5）| preview 阶段，AI 辅助生成，实验性 |
 
@@ -2402,6 +2405,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | GPD Win Max 2 | [caoshiyuan0211](https://github.com/caoshiyuan0211-blip/winmax2-2022-6800u-hackintosh) | Ryzen 7 6800U | 680M | Sequoia / Metal |
 | NucBox M8 | [youngminz](https://github.com/youngminz/m8-hackintosh) | Ryzen 5 6650H | 660M | RembrandtGfx / Metal |
 | ADVAN Workmate 1405 | [Budhycc](https://github.com/Budhycc/ADVAN-Workmate-1405) [OC 1.0.8 版](https://github.com/Budhycc/ADVAN-Workmate-1405-Ryzen5-3500U-OpenCore-HackinTosh) | Ryzen 5 3500U | Vega 8 | NootedRed 0.9.0 / Sequoia 15.8.3 / SMBIOS MacBookPro16,3 / 另附 OC 1.0.8 版（README 残留未解决冲突标记） |
+| ADVAN Workplus 1701 | [madesukradi00](https://github.com/madesukradi00/AdvanWorkplus-Hackintosh) [GeZaM8](https://github.com/GeZaM8/hackintosh-advan-workplus) | Ryzen 5 6600H | Radeon 660M | 660m-Metal / MT7922 / Tahoe 26.7 |
 | ThinkPad T495s | [vluncasu](https://github.com/vluncasu/ThinkPad-T495s-macOS) | Ryzen 7 3700U | Vega 10 | NootedRed |
 | Ryzen 5700U | [luuconghoangnam](https://github.com/luuconghoangnam/hckintosh_AMD_MacOS13) | Ryzen 7 5700U | 核显 | NootedRed |
 | MECHREVO 无界15XA | [QiRanChenk](https://github.com/QiRanChenk/MECHREVO-WUJIE15XA-8745HS-Hackintosh) | Ryzen 7 8745HS | 780M | macOS Tahoe |
@@ -2477,6 +2481,7 @@ NVIDIA GPU 通过 NullMoth / nvidia-macos-driver 驱动在 Hackintosh 上实现 
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Hackintosh 上的 Touch-ID 支持（客户端） |
 | SimpleNvGpu | [ItzVyral](https://github.com/ItzVyral/SimpleNvGpu) | RTX 5070 Ti（Blackwell）实验驱动：IOKit kext + Metal→Vulkan 层 / macOS 26 |
 | GT 710 Kepler Tahoe | [leonardo221](https://github.com/leonardo221/gt710-kepler-tahoe) | GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass 配置（葡语指南） |
+| MX250 Pascal Metal | [nerimoe](https://github.com/nerimoe/pascal-macos) | MX250 (GP108) | 无头 Metal 计算 / 离屏渲染，Sequoia / Tahoe（单机实验） |
 | intel-mac-cuda | [buyddy](https://github.com/buyddy/intel-mac-cuda) | Intel Mac / 黑苹果上用 NVIDIA RTX 跑 CUDA 本地模型：kext + 用户态固件服务 + macuda 分支（llama.cpp / whisper.cpp / stable-diffusion.cpp），v0.2.2 |
 | ToshLLM | [engeldlgado](https://github.com/engeldlgado/toshllm) ★299 | Intel Mac + AMD 独显原生跑本地大模型（SwiftUI + Metal 加速，修 A 卡输出损坏与 PCIe 权重读取慢），macOS 14+ |
 | ToshLLM Metal 分支 | [Simonoonn](https://github.com/Simonoonn/toshllm-metal) | 上游个人分支：AMD 平台黑苹果（R5 3600 + RX 6800 16GB）本地视频生成 MiniMax-H3 / Wan 2.2 5B，全中文界面 |

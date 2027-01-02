@@ -1,3 +1,18 @@
+- 2027年 1月 2日
+  - 新增机型（笔记本）：
+    - Dell Latitude 3300（tyom1ch / i5-8265U / UHD 620 / ALC236 / CNVi / Sequoia 15.8.5 / OC 1.0.6 / MacBookPro15,2）
+    - Dell Vostro 16 5630（stonecoble97-arch / i7-1360P / Iris Xe / macOS Tahoe / 内置数字麦克风修复 + SMBIOS 生成脚本）
+  - 新增其它机型（ARM 平板）：
+    - 联想小新 Pad Pro GT 13 TB378FC（liub33960-svg / SM8750P 骁龙 8 至尊版 / Adreno 830 / macOS 27.3.1 26C91 原生 + 80 GiB 原厂 ZUXOS 双系统 / TurnipMetal v1.3.0）
+  - 补充链接（笔记本）：
+    - Lenovo ideapad 330-15IKB（AleIonica-txt / i7-8550U / UHD 620 / QCA9377 原卡可用 / Sonoma 14.8.10 / OC 1.0.8）
+    - Lenovo Legion R7000 2020 / Legion 5 15ARH05（Emilelu / Ryzen 7 4800H + GTX 1650 独显直连 / Sequoia + Tahoe / OC 1.0.9 dev / ForbiddenItlwm AWDL）
+    - ASUS ROG 幻16 GU603ZM（bo1uo-L / i7-12700H / RTX 3060 独显直连 165Hz / Tahoe 26.7.5 / Metal 4）
+    - Razer Blade Stealth 2018（widmonstertony / i7-8550U / UHD 620 / Mojave 配置，换 BCM94352Z 后全功能）
+  - 新增驱动 & 工具：
+    - ninpia（lhdswl / AMD Phoenix / Hawk Point 780M / 760M / 740M / Clean-Room MIT 全栈：内核调度 + ProMotion DRR + 视频 / Tahoe 26.x）
+    - pascal-macos（nerimoe / NVIDIA MX250 GP108 / 无头 Metal 计算 + 离屏渲染 / Sequoia / Tahoe）
+    - ADVAN Workplus 1701 参考机型（madesukradi00 + GeZaM8 / Ryzen 5 6600H / Radeon 660M / 660m-Metal / MT7922 / Tahoe 26.7）
 - 2027年 1月 1日
   - 新增机型（笔记本）：
     - Acer Chromebook 715 CB715-1W（tankoki / i5-8250U / UHD 620 / MrChromebox coreboot / KblAVSAudio / Sequoia 15.8.5）

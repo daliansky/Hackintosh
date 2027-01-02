@@ -10,8 +10,12 @@
 <details>
 <summary>Changelog</summary>
 
-Last updated: January 1, 2027
+Last updated: January 2, 2027
 
+- New laptop models: Dell Latitude 3300, Dell Vostro 16 5630, Lenovo Xiaoxin Pad Pro GT 13 (TB378FC, ARM tablet), etc. — 3 models
+- Added links (laptops): Lenovo ideapad 330-15IKB, Lenovo Legion 5 15ARH05 / R7000 2020, ASUS ROG Zephyrus M16 GU603ZM, Razer Blade Stealth 2018
+- New driver & tool: ninpia (AMD Phoenix 780M Clean-Room full-stack), pascal-macos (NVIDIA MX250 headless Metal)
+- December 1 update
 - New laptop models: Acer Chromebook 715, ASUS TUF F15 FX506HC, Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / Xiaoxin 14 IAH8, Mechrevo Xingyao14 255, HONOR MagicBook Pro 14 2025 and 16 more
 - Added links (laptops / tablets): Surface Pro 4 (Sequoia + AirportMarvell), Mechrevo S1, Xiaomi Pad 7 uke (UniXNU 16K pages), ASRock B450M Pro4, Gigabyte Z390 Gaming X, Yoga Slim 7x (Dell Latitude 7455 port) and more
 - New desktops: ASUS ROG Ally RC71L handheld (Tahoe), Ering G660I ITX i9-12900HK (Sequoia)
@@ -19,13 +23,8 @@ Last updated: January 1, 2027
 - New laptop model: Lenovo ThinkBook 14+ 2025 Ryzen Edition (21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8)
 - Driver update: RedNavi repository moved to rednavi-devs (RDNA3 RX 7800 XT / 7700 XT / 7600 native display + Vulkan + Metal)
 - New driver & tool: hackperfect (terminal diagnostics: scans drivers / USB ports / OC config, fixes hidden USB ports)
-- December 30 update
-- New laptop models: ThinkPad T480s Touchscreen Edition (afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C touchscreen)
-- Added links (ARM tablets): Lenovo Legion Y700 Gen 5 TB323FU (simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal)
-- Driver update: RX4Darwin/AMDRadeonRDNA4 (RDNA4 full line with native Metal / OpenGL / Vulkan, Lilu plugin)
-
 <!-- Collapsed log keeps only the last 3 days; full history in Changelog.md below -->
-<!-- Entries from Dec 29 and earlier are archived in Changelog.md -->
+<!-- Entries from Dec 30 and earlier are archived in Changelog.md -->
 
 Full changelog: [Changelog](./Changelog.md)
 
@@ -571,6 +570,8 @@ Laptops
 | Dell Precision 5520 | [Link](https://github.com/GUNNERSx/Dell-Precision5520-hackintosh) |  | OC 1.0.8 / Win+macOS+Ubuntu triple boot / MacBookPro16,4 |
 | Dell Inspiron 15 5510 | [Link](https://github.com/ClaudevanAndrade/Dell-Inspiron-5510-Hackintosh) | | i7-11390H Tiger Lake-H35 / Iris Xe 8086:9A49 + MX450 10DE:1F97 / 32GB / ALC236 layout 69 (AppleALC + SimpleHDA) / WhateverXe 0.9.0 Custom Dell V5.4 + Graphics 0.4.6 + NullMoth/NVOffload / Goodix 1.0.0 fingerprint (not Touch ID) / CNVi 8086:A0F0 / OC 1.0.8 / Tahoe 26.7.3 (25G342) / MacBookPro16,2 (docs and patches only, no EFI included) |
 | Dell Precision 3551 | [Link](https://github.com/becoolio/Precision-3551-Hackintosh) | | i5-10400H Comet Lake-H / UHD 630 fb 0x3EA50009 (Metal 3) / 32GB DDR4-2933 / ALC236 layout 11 (alcid=11 -igfxblr) / I219-LM + CNVi / PrecisionHID I2C touchpad / OC 1.0.9 / Sequoia 15.8.3 / MacBookPro16,1 |
+| Dell Latitude 3300 | [Link](https://github.com/tyom1ch/Dell-3300-Hackintosh-EFI) | | i5-8265U / UHD 620 / ALC236 / CNVi / Sequoia 15.8.5 / OC 1.0.6 / MacBookPro15,2 |
+| Dell Vostro 16 5630 | [Link](https://github.com/stonecoble97-arch/Dell-Vostro-5630-Hackintosh) | | i7-1360P / Iris Xe / Tahoe / built-in digital microphone fix + SMBIOS generation script |
 | Inspiron 3505 | [Link](https://github.com/zimboU73/inspiron3505mac) | | R5 3450U / Vega 8 2GB / 8GB DDR4 / macOS 12 Monterey / MacBookPro16,2 / Experimental |
 
 ### Gigabyte
@@ -869,7 +870,7 @@ Laptops
 | Lenovo IdeaPad 3 15ALC6 | [Link](https://github.com/mariolandossa/hackintosh_EFI) | | AMD Ryzen 7 5700U |
 | Lenovo IdeaPad 3 Gaming 15ACH6 | [Link](https://github.com/GitNell/Lenovo-IdeaPad-3-15ACH6-Hackintosh) | | AMD Ryzen / Tahoe |
 | Lenovo IdeaPad 3 15IIL05 (81WE) | [Link](https://github.com/emiliano-webpages-bit/lenovo-ideapad-3-15iil05-hackintosh-tahoe) | | i7-1065G7 / Iris Plus G7 / ALC230 / AX201 ForbiddenItlwm / Tahoe 26.7.4 (SIP fully on, cursor-fix + camera fix) |
-| Lenovo Legion R7000 2020 / Legion 5 15ARH05 | [Link](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H) | | Ryzen 7 4800H |
+| Lenovo Legion R7000 2020 / Legion 5 15ARH05 | [Link](https://github.com/Emilelu/Hackintosh-EFI-Lenovo-Legion-R7000-2020-Legion5-15ARH05-Ryzen-7-4800H) [Link](https://github.com/Emilelu/Hackintosh-EFI-Legion5-15ARH05-R7000-2020) | | Ryzen 7 4800H / GTX 1650 dGPU-only (Sequoia + Tahoe, OC 1.0.9 dev, ForbiddenItlwm AWDL) |
 | Lenovo IdeaPad Flex 5 14ITL05 | [Link](https://github.com/nerdjb/lenovo-flex5-14itl05-tahoe) [Link](https://github.com/nerdjb/opencore-flex5-14itl05) [Link](https://github.com/nerdjb/lenovo-flex5-hackintosh) | | i5-1135G7 / Iris Xe 80EU / Tahoe |
 | Lenovo Yoga 920 (80Y7) | [Link](https://github.com/isaacmateosv/OpenCoreTahoe26.7.3Lenovo80y7) | | Tahoe 26.7.3 / touchscreen / auto-rotate |
 | Lenovo Yoga 14s 2021 AMD | [Link](https://github.com/iicto/Lenovo-Yoga-14s-2021-AMD-Hackintosh) | | Ryzen 7 4800H / Sequoia enhancement kit |
@@ -879,7 +880,7 @@ Laptops
 | Lenovo Ideapad 310-14IKB           | [Link](https://github.com/29satnam/LenovoHackintosh)         | [Link](https://github.com/29satnam/LenovoHackintosh/blob/master/README.md) |                                                              |
 | Lenovo Ideapad 320-14IKB           | [Link](https://github.com/Ab2774/Lenovo-IdeaPad-320-14-IKB-Hackintosh)         | [Link](https://github.com/Ab2774/Lenovo-IdeaPad-320-14-IKB-Hackintosh/blob/master/README.md) |                                                              |
 | Lenovo Ideapad 330-15ICH           | [Link](https://github.com/Baio1977/EFI-Varie-Hackintosh/tree/main/EFI%20Laptop%20/LENOVO/Lenovo%20ideapad%20330-15ICH%20-%20i5%208300H%20-%20GTX%201050) |                                                              |                                                              |
-| Lenovo Ideapad 330-15IKB           |                                                              |                                                              |                                                              |
+| Lenovo Ideapad 330-15IKB | [Link](https://github.com/AleIonica-txt/ideapad-330-hackintosh) | | i7-8550U / UHD 620 / QCA9377 original card works / Sonoma 14.8.10 / OC 1.0.8 |
 | Lenovo Ideapad 320-15ISK           | [Link](https://github.com/gajjartejas/Lenovo-Ideapad-320-15ISK-Laptop-Hackintosh) |                                                              |                                                              |
 | Lenovo IdeaPad 320S 14IKB          | [Link](https://github.com/quocanh1204/EFI-320s)              |                                                              |                                                              |
 | Lenovo IdeaPad 320-14 IKB | [Link](https://github.com/Budhycc/Lenovo-IdeaPad-320-14-IKB-Hackintosh) | | i7-7567U (Kaby Lake) / HD 620 (WhateverGreen + device-id spoof) / Ventura (dual-boot) |
@@ -1213,7 +1214,7 @@ Laptops
 | Model                           | Repository                                                     | Guide                                                     | Notes                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Razer Blade 15 Base Model          | [Link](https://github.com/DocSystem/razerbladehackintosh) [Link](https://github.com/Mother-FKR/RazerBlade15-Base-Model-Hackintosh_macOS_Big_Sur) | [Link](https://github.com/Mother-FKR/RazerBlade15-Base-Model-Hackintosh_macOS_Big_Sur) | Link 2 supports `Big Sur`                                         |
-| Razer Blade Stealth | [Link](https://github.com/widmonstertony/razer-blade-stealth-hackintosh) |                                                              |                                                              |
+| Razer Blade Stealth | [Link](https://github.com/widmonstertony/razer-blade-stealth-hackintosh) [Link](https://github.com/widmonstertony/Razer-Blade-Stealth-2018-Hackintosh) | | i7-8550U / UHD 620 / 2018 Mojave config (full features after swapping to BCM94352Z) |
 | Razer Blade 15 Advanced            | [Link](https://github.com/doanhmaple/Razer-Blade-15-Advanced-2018-Hackintosh) [Link](https://github.com/Errrneist/Hackintosh-Razer-Blade-Advanced) |                                                              | i7-8750H Recommended Wi-Fi card: [DW1820A](https://hackintosher.taobao.com) |
 | Razer_Blade_Advanced_early_2019    | [Link](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |                                                              | [Link](https://github.com/stonevil/Razer_Blade_Advanced_early_2019_Hackintosh) |
 | Razer Blade 17 Pro 2020            | [Link](https://github.com/steelbrain/razer-blade-17-pro-2020-hackintosh) |                                                              |                                                              |
@@ -1436,7 +1437,7 @@ Laptops
 | Razer Blade 18 | [jixx-choi](https://github.com/jixx-choi/Razer-Blade-18-2024-Hackintosh) | RTX 4080 | macOS Tahoe |
 | Acer Nitro V15 | [ravaloot](https://github.com/ravaloot/Acer-Nitro-V15-Hackintosh) | RTX 4050 | AMD Ryzen / NullMoth 2.5.4 + NMIntelFB / Metal |
 | Razer Blade 16 (2023) | [widmonstertony](https://github.com/widmonstertony/Razer-Blade-16-Hackintosh) | RTX 4090 Laptop | i9-13950HX / macOS Tahoe 26.7.1 |
-| ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) [Link](https://github.com/ARMINCHEN789/Rog-Zephyrus-M16-GU603ZM-Hackintosh) | RTX 3060 | Zephyrus M16 / Sequoia |
+| ROG GU603ZM | [pubglite55](https://github.com/pubglite55/ROG-GU603ZM-Hackintosh) [Link](https://github.com/ARMINCHEN789/Rog-Zephyrus-M16-GU603ZM-Hackintosh) [Link](https://github.com/bo1uo-L/ROG-Zephyrus-M16-GU603ZM-Hackintosh) | RTX 3060 | Zephyrus M16 / Sequoia; bo1uo-L: i7-12700H / dGPU-only 165Hz / Tahoe 26.7.5 / Metal 4 |
 | OMEN 8f06 | [xiaoyizpast](https://github.com/xiaoyizpast/Hackintosh-OMEN-8f06) [Game-5040](https://github.com/Game-5040/hackintosh-hp-8f06-macos26) | RTX 5060 / 5070 | Ryzen 9 9955HX / Tahoe |
 | MECHREVO GM5AR5E | [jiangshi27](https://github.com/jiangshi27-source/MECHREVO-JiguangE-SeriesGM5AR5E-macOS15-EFI) | RTX 4050 | i5-12450H / Sequoia |
 | Dell G15 5530 | [rodgod-rr](https://github.com/rodgod-rr/Dell-G15-5530-Hackintosh) | RTX 4050 | i5-13450HX / Tahoe |
@@ -1506,6 +1507,7 @@ Laptops
 | Xiaomi Pad 6 Max 14 (yudi) UniXNU | [Link](https://github.com/Jones119/UniXNU-yudi) | | SM8475 / Adreno 730 |
 | Lenovo Legion Y700 Gen 2 (TB320FC) | [Link](https://github.com/epiloguess/UniXNU-asphalt) | | SM8475 / macOS 27.3 |
 | Lenovo Xiaoxin Pad Pro GT (TB710FU) dual boot | [Link](https://github.com/ZHUYAOXI/tb710fu-dualboot) | | SM8650Q-AB / Android 16 + macOS 27.3 dual boot |
+| LenovoXiaoxin Pad Pro GT 13 (TB378FC) | [Link](https://github.com/liub33960-svg/xiaoxin-gt13-tb378fc-macos) | | SM8750P / Adreno 830 / macOS 27.3.1 (26C91) native + 80 GiB stock ZUXOS dual system / TurnipMetal v1.3.0 |
 | OPPO Pad 5 Pro (OPD2511) | [Link](https://github.com/qqraise/OPPO-Pad-5-Pro-macOS) | | SM8850P / Adreno 840 / 13.2" 3392x2400 144Hz / macOS 27.3 source-only port (Format 2, zero binaries) |
 | Xiaomi Pad 7 Pro (muyu) | [Link](https://github.com/yehua123-oos/UniXNU-muyu-pad7pro-verynew) | | SM8635 / Adreno 735 / iPadOS 27.0.1 arm64e (Metal desktop + Wi-Fi verified) |
 | Lenovo Legion Y700 Gen 1 (TB-9707F) | [Link](https://github.com/Atu12138/UniXNU-tb9707f) | | SM8250-AC Snapdragon 870 / iPadOS 17.7.11 / 128GB dual-slot UFS dual-boot |
@@ -2392,6 +2394,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | Radeon 680M RembrandtGfx | [wzh4869](https://github.com/wzh4869/Radeon-680M-Hackintosh) | 680M (Rembrandt,rev 02/c7)| Source snapshot + compatibility patches + test tools, Tahoe 26.7.2 / 25G332 / 120Hz internal display |
 | Radeonized (upstream for Rembrandt) | [FranciumOS-org](https://github.com/FranciumOS-org/Radeonized) | 680M / 660M (Rembrandt,1002:1681)| Official kext + Lilu plugin + Framebuffer trio, Sequoia / Tahoe, MIT |
 | 660M Metal | [rthh21](https://github.com/rthh21/660m-Metal) | Radeon 660M (Rembrandt)| Lilu plugin that runs the Navi 23 driver stack on the 660M, Tahoe 26.7 / OC 1.0.8 |
+| ninpia (full-stack) | [lhdswl](https://github.com/lhdswl/ninpia) | 780M / 760M / 740M (Phoenix / Hawk Point)| Clean-Room MIT full-stack driver: kernel scheduling + ProMotion DRR + video, Tahoe 26.x |
 | Strix Point Radeon | [Shrewdzl](https://github.com/Shrewdzl/strix-point-radeon-macos) | Radeon 880M / 890M (Strix Point
 | hackbook-radeon | [aalmamunsikder](https://github.com/aalmamunsikder/hackbook-radeon) | RX 6000 series | Free macOS graphics driver |,RDNA 3.5)| preview stage, AI-assisted, experimental |
 
@@ -2402,6 +2405,7 @@ Metal / WindowServer / OpenGL / OpenCL
 | GPD Win Max 2 | [caoshiyuan0211](https://github.com/caoshiyuan0211-blip/winmax2-2022-6800u-hackintosh) | Ryzen 7 6800U | 680M | Sequoia / Metal |
 | NucBox M8 | [youngminz](https://github.com/youngminz/m8-hackintosh) | Ryzen 5 6650H | 660M | RembrandtGfx / Metal |
 | ADVAN Workmate 1405 | [Budhycc](https://github.com/Budhycc/ADVAN-Workmate-1405) [OC 1.0.8 Edition](https://github.com/Budhycc/ADVAN-Workmate-1405-Ryzen5-3500U-OpenCore-HackinTosh) | Ryzen 5 3500U | Vega 8 | NootedRed 0.9.0 / Sequoia 15.8.3 / SMBIOS MacBookPro16,3 / also includes the OC 1.0.8 edition (unresolved conflict marker left over in the README) |
+| ADVAN Workplus 1701 | [madesukradi00](https://github.com/madesukradi00/AdvanWorkplus-Hackintosh) [GeZaM8](https://github.com/GeZaM8/hackintosh-advan-workplus) | Ryzen 5 6600H | Radeon 660M | 660m-Metal / MT7922 / Tahoe 26.7 |
 | ThinkPad T495s | [vluncasu](https://github.com/vluncasu/ThinkPad-T495s-macOS) | Ryzen 7 3700U | Vega 10 | NootedRed |
 | Ryzen 5700U | [luuconghoangnam](https://github.com/luuconghoangnam/hckintosh_AMD_MacOS13) | Ryzen 7 5700U | iGPU | NootedRed |
 | MECHREVO Wujie15XA | [QiRanChenk](https://github.com/QiRanChenk/MECHREVO-WUJIE15XA-8745HS-Hackintosh) | Ryzen 7 8745HS | 780M | macOS Tahoe |
@@ -2477,6 +2481,7 @@ NVIDIA GPUs get Metal acceleration on Hackintosh through the NullMoth / nvidia-m
 | hack-touchid | [hackintosh-user](https://github.com/hackintosh-user/hack-touchid) | Touch ID support on Hackintosh (client) |
 | SimpleNvGpu | [ItzVyral](https://github.com/ItzVyral/SimpleNvGpu) | Experimental RTX 5070 Ti (Blackwell) driver: IOKit kext + Metal→Vulkan layer / macOS 26 |
 | GT 710 Kepler Tahoe | [leonardo221](https://github.com/leonardo221/gt710-kepler-tahoe) | GT 710 2GB Kepler / Metal 2 / Tahoe 26.7.3 / AMFIPass config (Portuguese guide) |
+| MX250 Pascal Metal | [nerimoe](https://github.com/nerimoe/pascal-macos) | MX250 (GP108) | Headless Metal compute / off-screen rendering, Sequoia / Tahoe (single-machine experiment) |
 | intel-mac-cuda | [buyddy](https://github.com/buyddy/intel-mac-cuda) | Run CUDA local models on NVIDIA RTX under an Intel Mac / Hackintosh: kext + userspace firmware service + macuda branch (llama.cpp / whisper.cpp / stable-diffusion.cpp), v0.2.2 |
 | ToshLLM | [engeldlgado](https://github.com/engeldlgado/toshllm) ★299 | Native local LLM inference on an Intel Mac + AMD dGPU (SwiftUI + Metal acceleration, fixes garbled output and slow PCIe weight reads on AMD cards), macOS 14+ |
 | ToshLLM Metal branch | [Simonoonn](https://github.com/Simonoonn/toshllm-metal) | Personal fork of upstream: local video generation on an AMD Hackintosh (R5 3600 + RX 6800 16GB) with MiniMax-H3 / Wan 2.2 5B, fully Chinese UI |

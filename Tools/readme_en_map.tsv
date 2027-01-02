@@ -1145,3 +1145,16 @@ Surface X2（骁龙 X2 Elite）	Surface X2 (Snapdragon X2 Elite)
 ASUS ROG Ally RC71L（掌机）	ASUS ROG Ally RC71L (handheld)
 Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8（实验机，Metal 3）	Ryzen Z1 Extreme / Radeon 780M / 16GB / Tahoe 26.7.5 / OC 1.0.8 (experimental, Metal 3)
 尔英 G660I ITX i9-12900HK	Ering G660I ITX i9-12900HK
+- 新增机型（笔记本）：Dell Latitude 3300、Dell Vostro 16 5630、联想小新 Pad Pro GT 13（TB378FC，ARM 平板）等 3 款	- New laptop models: Dell Latitude 3300, Dell Vostro 16 5630, Lenovo Xiaoxin Pad Pro GT 13 (TB378FC, ARM tablet), etc. — 3 models
+- 补充链接（笔记本）：Lenovo ideapad 330-15IKB、Lenovo Legion 5 15ARH05 / R7000 2020、ASUS ROG 幻16 GU603ZM、Razer Blade Stealth 2018	- Added links (laptops): Lenovo ideapad 330-15IKB, Lenovo Legion 5 15ARH05 / R7000 2020, ASUS ROG Zephyrus M16 GU603ZM, Razer Blade Stealth 2018
+- 新增驱动 & 工具：ninpia（AMD Phoenix 780M Clean-Room 全栈）、pascal-macos（NVIDIA MX250 无头 Metal）	- New driver & tool: ninpia (AMD Phoenix 780M Clean-Room full-stack), pascal-macos (NVIDIA MX250 headless Metal)
+<!-- 以下为 12月30日 及更早更新，完整历史见 Changelog.md -->	<!-- Entries from Dec 30 and earlier are archived in Changelog.md -->
+i7-1360P / Iris Xe / Tahoe / 内置数字麦克风修复 + SMBIOS 生成脚本	i7-1360P / Iris Xe / Tahoe / built-in digital microphone fix + SMBIOS generation script
+Ryzen 7 4800H / GTX 1650 独显直连（Sequoia + Tahoe，OC 1.0.9 dev，ForbiddenItlwm AWDL）	Ryzen 7 4800H / GTX 1650 dGPU-only (Sequoia + Tahoe, OC 1.0.9 dev, ForbiddenItlwm AWDL)
+i7-8550U / UHD 620 / QCA9377 原卡可用 / Sonoma 14.8.10 / OC 1.0.8	i7-8550U / UHD 620 / QCA9377 original card works / Sonoma 14.8.10 / OC 1.0.8
+i7-8550U / UHD 620 / 2018 款 Mojave 配置（换 BCM94352Z 后全功能）	i7-8550U / UHD 620 / 2018 Mojave config (full features after swapping to BCM94352Z)
+幻16 / Sequoia；bo1uo-L：i7-12700H / 独显直连 165Hz / Tahoe 26.7.5 / Metal 4	Zephyrus M16 / Sequoia; bo1uo-L: i7-12700H / dGPU-only 165Hz / Tahoe 26.7.5 / Metal 4
+SM8750P / Adreno 830 / macOS 27.3.1（26C91）原生 + 80 GiB 原厂 ZUXOS 双系统 / TurnipMetal v1.3.0	SM8750P / Adreno 830 / macOS 27.3.1 (26C91) native + 80 GiB stock ZUXOS dual system / TurnipMetal v1.3.0
+ninpia（全栈）	ninpia (full-stack)
+Clean-Room MIT 全栈驱动：内核调度 + ProMotion DRR + 视频，Tahoe 26.x	Clean-Room MIT full-stack driver: kernel scheduling + ProMotion DRR + video, Tahoe 26.x
+无头 Metal 计算 / 离屏渲染，Sequoia / Tahoe（单机实验）	Headless Metal compute / off-screen rendering, Sequoia / Tahoe (single-machine experiment)
