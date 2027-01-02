@@ -10,8 +10,13 @@
 <details>
 <summary>更新日志</summary>
 
-更新日期：2027年1月1日
+更新日期：2027年1月2日
 
+- 新增机型（笔记本）：无
+- 补充链接：RedmiBook Pro 14 2024 新增 macOS 26 Tahoe 分享库（Core Ultra 5 125H / 完整 EFI + XeGfx PostInstall）
+- 新增台式机：无
+- 新增驱动 & 工具：无
+- 以下为 1月1日 更新
 - 新增机型（笔记本）：Acer Chromebook 715、ASUS TUF F15 FX506HC、Lenovo IdeaPad 320 / Yoga Slim 7-13ACN05 / Y7000 2019 / ThinkBook 16p G6 IAX / 小新 14 IAH8、机械革命星耀14 255、HONOR MagicBook Pro 14 2025 等 16 款
 - 补充链接（笔记本 / 平板）：Surface Pro 4（Sequoia + AirportMarvell）、Mechrevo S1、小米平板 7 uke（UniXNU 16K 页）、ASRock B450M Pro4、Gigabyte Z390 Gaming X、Yoga Slim 7x（Dell Latitude 7455 移植）等
 - 新增台式机：ASUS ROG Ally RC71L 掌机（Tahoe）、尔英 G660I ITX i9-12900HK（Sequoia）
@@ -19,13 +24,9 @@
 - 新增机型（笔记本）：Lenovo ThinkBook 14+ 2025 锐龙版（21VR / Ryzen 7 H 255 / Radeon 780M / Tahoe 26.7.4 / OC 1.0.8）
 - 更新驱动：RedNavi 仓库迁移至 rednavi-devs（RDNA3 RX 7800 XT / 7700 XT / 7600 原生显示 + Vulkan + Metal）
 - 新增驱动 & 工具：hackperfect（终端诊断：扫描驱动 / USB 端口 / OC 配置，修复隐藏 USB 端口）
-- 以下为 12月30日 更新
-- 新增机型（笔记本）：ThinkPad T480s 触控版（afh21-21 / i5-8350U / UHD 620 / OpCore-Simplify / I2C 触控）
-- 补充链接（ARM 平板）：联想拯救者 Y700 五代 TB323FU（simonpham / SM8850P / macOS 27.3 / Adreno 840 Metal）
-- 更新驱动：RX4Darwin/AMDRadeonRDNA4（RDNA4 全系原生 Metal / OpenGL / Vulkan，Lilu 插件）
 
 <!-- 折叠块只保留最近 3 天，完整历史见下方 Changelog.md -->
-<!-- 以下为 12月29日 及更早更新，完整历史见 Changelog.md -->
+<!-- 以下为 12月30日 及更早更新，完整历史见 Changelog.md -->
 
 完整的更新日志：[更新日志](./Changelog.md)
 
@@ -1309,7 +1310,7 @@
 | 红米 G               | [链接](https://github.com/Xhichn/Hackbook_Redmi_G)                                                                                      |                                                                                                             |                                                                                                             |
 | Redmibook14 增强版   | [链接](https://github.com/haoey/-)                                                                                                      |                                                                                                             |                                                                                                             |
 | RedmiBook 14 (i7-12700H) | [链接](https://github.com/lipangza/Hackintosh-RedmiBook14-12700H) | | macOS 26.7.3 Tahoe |
-| RedmiBook Pro 14 2024 | [链接](https://github.com/TingFeng121/redmibook-pro14-2024-hackintosh-efi) | | Core Ultra 5 125H / 启动+WiFi+BT 正常 |
+| RedmiBook Pro 14 2024 | [链接](https://github.com/TingFeng121/redmibook-pro14-2024-hackintosh-efi) [链接](https://github.com/h3354/redmibook-pro14-2024-hackintosh-tahoe) | | Core Ultra 5 125H / 启动+WiFi+BT 正常 |
 | RedmiBook14II | [链接](https://github.com/codeMauguin/RedmiBook14II-i5-1035G1-EFI) | | i5-1035G1 |
 | Xiaomi Redmibook 16  | [链接](https://github.com/elishevatavori/Xiaomi-Redmibook-16-Hackintosh)                                                                |                                                                                                             | i7-1065G7                                                                                                   |
 | Redmibook 14 XMA1901-AI | [链接](https://github.com/THLIVSQAZ/Redmibook14-XMA1901-AI-OpenCore) |            | i5-8250u|

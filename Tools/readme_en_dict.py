@@ -138,16 +138,16 @@ MONTHS = ["", "January", "February", "March", "April", "May", "June",
 
 
 def _localize_dates(text: str) -> str:
-    """2026年12月6日 -> December 6, 2026；12月5日 更新 -> December 5 update。"""
+    """2026年12月6日 -> December 6, 2026；12月5日 更新 -> December 5 update；1月1日 更新 -> January 1 update。"""
     def full(m):
         y, mo, d = m.group(1), int(m.group(2)), m.group(3)
         return "Last updated: %s %s, %s" % (MONTHS[mo], d, y)
 
     def part(m):
-        return "December %s update" % m.group(1)
+        return "%s %s update" % (MONTHS[int(m.group(1))], m.group(2))
 
     text = re.sub(r"^更新日期：(\d+)年(\d+)月(\d+)日$", full, text)
-    return re.sub(r"^- 以下为 \d+月(\d+)日 更新$", lambda m: "- " + part(m), text)
+    return re.sub(r"^- 以下为 (\d+)月(\d+)日 更新$", lambda m: "- " + part(m), text)
 
 
 def _load() -> dict:
