@@ -837,6 +837,7 @@
 | 机型名称                           | 发布地址                                                     | 教程地址                                                     | 备注                                                         |
 | ---------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Lenovo XiaoXin Pro 16 IHU 2021 (82L9) | [链接](https://github.com/iUrsa/OC-EFI-for-XiaoXin-Pro-16IHU-2021) | | i5-11300H / Iris Xe 9A49 / WhateverXe 0.8.6 / ALC257 / AX201 / OC 1.0.8 / MacBookPro16,2 |
+| Lenovo Legion 5 15ARH7H (82RD) | [链接](https://github.com/Ce1lo/Lenovo-Legion-5-15ARH7H-Hackintosh) | | Ryzen 5 6600H / RTX 3060 Laptop 6GB Metal 4 (NVDriver) + Radeon 660M (Radeonized) 双 GPU 切换 / Tahoe 26.7.4 / S0ix D3cold / 原生 PWM 亮度 / AX210 AWDL / [LegionToolkit-macOS](https://github.com/Ce1lo/LegionToolkit-macOS) |
 | I2000 | [链接](https://github.com/runofftheearth/lenovo-xiaoxinI2000-hackintosh-Catalina) |  | i7-5500U |
 | i510210u | [链接](https://github.com/unknxwnwxrld/Thinkpad-e15-i510210u-hackintosh) |  | i510210u |
 | Lenovo B50-80 80EW | [链接](https://github.com/moneaalhad/LenovoB50.80_Hackintosh) |  |  |
